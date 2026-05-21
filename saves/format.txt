@@ -205,7 +205,7 @@ FLAGS 901 to 929: set to 1 after prologue, also seem to be tied to generic dunge
 [...]
 
 FLAG 993: Tenshi recruit hint (set to 1 on rock interaction) (set to 2 on rock destroy)
-FLAG 994: ???
+FLAG 994: Suika recruit hint (set to 1 on rock interaction) (set to 2 on rock destroy)
 FLAG 995: Satori recruit hint (set to 1 on rock interaction) (set to 2 on rock destroy)
 FLAG 996: ???
 FLAG 997: Rin recruit hint (set to 1 on rock interaction) (set to 2 on rock destroy)
@@ -832,7 +832,7 @@ FLAG 6201: 3F Inner Relay unlock
 > Battleground of the Unforgiven 3F Event Flags
 
 FLAG 6210: First visit cutscene (set to 1 after 6010)
-FLAG 6211: ??? (set to 1 after 6010)
+FLAG 6211: Yuugi boss fight (set to 1 after 6010) (70, 73)
 FLAG 6212: ??? (set to 1 after 6010)
 FLAG 6213: ??? (set to 1 after 6010)
 

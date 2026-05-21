@@ -1944,6 +1944,127 @@ Improved Infinites (Mat):
 (Requires Keine)
 - 051 Oni Panties [Kasen 23% -> 43.2%]
 
+=======================================================================
+=== Sakuya - Prison of the Solitary Midboss ===
+=======================================================================
+
+Characters: Yuugi / Suika (Requires Alice)
+
+Dream Souls (Suffering x3) [+1 Amber-Wave1-A]:
+- No change, all can be recruited
+
+Dream Souls (Fragile x2) [+1 Amber-Wave1-B]:
+- No change, all can be recruited
+
+Dream Souls (Unforgiven x2) [+1 Amber-Wave2-A] [+1 Keine]:
+- No change, all can be recruited
+
+Dream Souls (Solitude x1) [+1 Amber-Wave3-A]:
+- No change, all can be recruited
+
+Dream Souls (Paradise x0) [+2 Amber-Wave4-A]:
+- No change, all can be recruited
+
+Renko spells:
+- Rakshasa's Fervor
+
+Awakenings:
+- 069 Form of Blades x1 [Yuugi 28.8%]
+(
+  Requires 6 points out of 12 below:
+    - (3) Keine
+    - (3) Nitori
+    - (2) Aya
+    - (2) Use 5 souls
+    - (1) Keine or Aya and 8 amber chests
+    - (1) Keine and Nitori and Suwako and Amber-Wave4-E
+)
+- 075 Embodiment of All [85 achievements] (update)
+(Requires Nitori)
+- Yuugi can reach level 4
+
+Subequips:
+- 015 Shuten Douji's Armband x1 [Yuugi 86.4%]
+- 105 Manly Dragon Clothes x1 [Yuugi 9%]
+(Requires Keine)
+- 128 Victory Cry x1 [Lunatic-11]
+
+Materials:
+- 052 Sturdy Oni Horn x1 [Yuugi 14.4%]
+
+Specials:
+(
+  Requires 1 point out of 12 below:
+    - (3) Keine
+    - (3) Nitori
+    - (2) Aya
+    - (2) Use 5 souls
+    - (1) Keine or Aya and 8 amber chests
+    - (1) Keine and Nitori and Suwako and Amber-Wave4-E
+)
+- Dream Amber Key x1 [80 achievements] (update)
+(
+  Requires 11 points out of 12 below:
+    - (3) Keine
+    - (3) Nitori
+    - (2) Aya
+    - (2) Use 5 souls
+    - (1) Keine or Aya and 8 amber chests
+    - (1) Keine and Nitori and Suwako and Amber-Wave4-E
+)
+- Dream Amber Key x1 [90 achievements] (update)
+
+Dream Amber chests:
+- 11 new characters, 0 new subs, 1 new mats, 7 locked chests (30/36, 129/138, 67/75, 29/30)
+  - 1 new character (Unforgiven if Keine)
+  - 1 new character (Suika if Alice)
+  - 1 new subequip (Juicy Queenbeet if Keine)
+  - 1 new subequip (Crest of the Lunatic Moon if Keine)
+  - 1 new subequip (Ouroboros Loop if Keine OR Amber-Wave2-F) (redundant)
+  - 2 new material (Remnants if Mokou/Kokoro)
+(Requires Aya OR Keine OR 5 souls)
+- 11 new characters, 0 new subs, 1 new mats, 8 locked chests (30/36, 129/138, 67/75, 30/30)
+(Requires Aya)
+- 11 new characters, 0 new subs, 2 new mats, 11 locked chests (30/36, 129/138, 68/75, 33/30)
+(Requires Keine)
+- 13 new characters, 3 new subs, 2 new mats, 13 locked chests (32/36, 132/138, 68/75, 35/30)
+  - 6 new subequip (Craft 126, 130, 131, 132, 135, 136 if Nitori and Suwako) (2 redundant)
+    - 130 uses 4 of 6 limited Gensokyo Fragment
+    - 131 uses 2 of 6 limited Gensokyo Fragment
+    - 132 uses 2 of 6 limited Gensokyo Fragment
+    - 136 uses 2 of 6 limited Gensokyo Fragment
+  - 1 new material (Remnants if Flandre)
+(Requires Keine AND Aya)
+- 13 new characters, 3 new subs, 2 new mats, 16 locked chests (32/36, 132/138, 68/75, 38/30)
+- Can open every non-obsolete chest (15 required)
+(Requires Keine AND Aya AND Nitori AND Suwako AND Amber-Wave4-E)
+- 13 new characters, 3 new subs, 2 new mats, 17 locked chests (32/36, 132/138, 68/75, 39/30)
+
+Achievements (1 / 79) [+12]:
+- 006 Defeat Yuugi
+(Requires using 5 souls, used to be 6) [+2]
+- 015 24 allies
+- 031 24 allies 300 BP
+(Requires Keine OR Aya OR 5 souls and 8 amber chests, used to be 6 souls) [+1]
+- 081 30 locked treasures
+
+New Infinites (Main):
+(Requires Keine)
+- 069 Form of Blades [Yuugi 28.8%]
+
+Improved Infinites (Sub):
+(Requires Keine)
+- 015 Shuten Douji's Armband [Yuugi 14.4% -> 86.4%]
+- 105 Manly Dragon Clothes [Yuugi 3.6% -> 9%]
+
+Improved Infinites (Mat):
+(Requires Keine)
+- 052 Sturdy Oni Horn [Yuugi 12.9% -> 14.4%]
+
+=======================================================================
+=== Eirin - Prison of the Solitary 2F / 3F ===
+=======================================================================
+
 >< Reference
 
 - 008 Master's Emblem x2 [Amber-Wave1-D x2] (unfarmable until Kasen shortcut, ??? otherwise)
@@ -1962,7 +2083,6 @@ Improved Infinites (Mat):
 - 079 Gensokyo Fragment x5 [Amber-Wave4-E x5] (new until ???)
 - 080 Chaos Fragment x2 [Amber-Wave3-E x2] (new/unfarmable until Sakuya shortcut, ??? otherwise)
 
-- 006 Defeat Yuugi
 - 007 Defeat Eirin
 - 008 Defeat Yukari
 - 009 Defeat Sumireko
