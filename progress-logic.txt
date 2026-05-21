@@ -720,7 +720,7 @@ Achievements (0 / 72) [+6]:
     - (1) Aya/Patchouli/Rumia
     - (1) Nitori and uses limited Element Flask
 ) [+1]
-- 035 100 types of sub
+- 037 100 types of sub
 (
   Requires 3 points out of 5 below:
     - (2) Amber-Wave2-D
@@ -923,7 +923,7 @@ Dream Amber chests:
 - 5 new characters, 7 new subs, 4 new mats, 10 locked chests (14/24, 107/138, 44/60, 23/30)
 
 Achievements (2 / 74) [+4]:
-- 035 100 types of sub
+- 037 100 types of sub
 - 040 40 types of material
 (Requires Nitori, no longer requires 2 other unlocks) [+1]
 - 054 8 allies main rank 2
@@ -1788,3 +1788,14 @@ Improved Infinites (Sub):
 - 079 Gensokyo Fragment x2 [Amber-Wave3-E x2] (new until ???)
 - 079 Gensokyo Fragment x5 [Amber-Wave4-E x5] (new until ???)
 - 080 Chaos Fragment x2 [Amber-Wave3-E x2] (new/unfarmable until Sakuya shortcut, ??? otherwise)
+
+- 006 Defeat Yuugi
+- 007 Defeat Eirin
+- 008 Defeat Yukari
+- 009 Defeat Sumireko
+- 010 Defeat Moony
+- 016 36 allies
+- 017 48 allies
+- 042 75 types of material
+- 057 1 ally main rank 5
+- 079 300 treasures
