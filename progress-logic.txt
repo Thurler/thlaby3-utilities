@@ -532,7 +532,7 @@ Dream Amber chests:
 - 2 chests of wave 2 (B/C) are obsolete (0/2 = 2 total)
 
 Subequips (Dream Amber):
-- 004 Hero Gep's Potion x2 [Amber-Wave1-D x2] (new/unfarmable until Kogasa shortcut, ??? otherwise, cloneable by Marisa, craftable by Reimu)
+- 004 Hero Gep's Potion x2 [Amber-Wave1-D x2] (new/unfarmable until Kogasa shortcut, Yuugi otherwise, cloneable by Marisa, craftable by Reimu)
 - 008 Master's Emblem x2 [Amber-Wave1-D x2] (unfarmable until Kasen shortcut, ??? otherwise)
 - 012 Tokyo Metronome x2 [Amber-Wave1-D x2] (new/unfarmable until Kogasa)
 - 016 Diamond Edge x2 [Amber-Wave1-D x2]
@@ -1770,9 +1770,182 @@ Improved Infinites (Sub):
 === Yuugi - Battleground of the Unforgiven 2F / 3F ===
 =======================================================================
 
+Characters: Kasen
+
+Dream Souls (Suffering x3) [+1 Amber-Wave1-A]:
+- No change, all can be recruited
+
+Dream Souls (Fragile x2) [+1 Amber-Wave1-B]:
+- No change, all can be recruited
+
+Dream Souls (Unforgiven x2) [+1 Amber-Wave2-A] [+1 Keine]:
+- No change, all can be recruited
+
+Dream Souls (Solitude x1) [+1 Amber-Wave3-A]:
+- No change, all can be recruited
+
+Dream Souls (Paradise x0) [+2 Amber-Wave4-A]:
+- No change, all can be recruited
+
+Renko spells:
+- Memories of Atrocities and Remorse
+
+Awakenings:
+- 106 Gambler's Power x1 [Kasen 28.8%]
+(Requires Keine)
+- 055 Form of Blades x3 [Archive-BotU-3F-hF-h x3]
+(
+  Requires 7 points out of 12 below:
+    - (3) Keine
+    - (3) Nitori
+    - (2) Aya
+    - (2) Use 6 souls
+    - (1) Keine or Aya and 8 amber chests
+    - (1) Keine and Nitori and Suwako and Amber-Wave4-E
+)
+- 075 Embodiment of All [85 achievements] (update)
+(Requires Nitori)
+- Kasen can reach level 1
+
+Subequips:
+- 032 Immortal Salamander Scale x1 [Chest]
+- 037 Dragon's Breath x3 [Chest, Chest, Chest]
+- 038 Love Machine 3322 x2 [Chest, Locked Chest V - 3]
+- 051 Lucky Horseshoe x1 [Chest]
+- 052 Huscarl's Round Shield x1 [Locked Chest V - 3]
+- 076 Thief Gloves x3 [Chest x3]
+- 081 Mist Piercer x1 [Chest]
+- 085 Sea Hunter x2 [Chest x2]
+- 086 Sword, Sorcery & Smokepowder Barrel x2 [Chest, Chest]
+- 087 Phoenix's Arm x3 [Chest, Locked Chest V x2 - 3]
+- 091 Blood-Soaked Scoria x1 [Chest]
+- 096 Sublime Cap x1 [Chest]
+- 097 Summon Giga Disc x1 [Locked Chest V - 3]
+- 099 Make-or-Break EM Blade x1 [Chest]
+- 100 Temple Shooter Card x1 [Locked Chest U - 3]
+- 102 Battle Dress x3 [Chest, Locked Chest V - 3, Kasen 14.4%]
+- 106 Whirlwind Mixer Blade x1 [Locked Chest U - 3]
+- 108 Potion of Healing x1 [Chest]
+- 113 Double-Edged Spatha x1 [Kasen 5.7%]
+(Requires Keine)
+- 087 Phoenix's Arm x3 [Archive-BotU-2F-F x3]
+- 102 Battle Dress x1 [Archive-BotU-3F-F]
+- 121 Ouroboros Loop x1 [Archive-BotU-All]
+
+Materials:
+- 012 Star Sunstone x1 [Chest]
+- 015 Blue Moonstone x1 [Chest]
+- 051 Oni Panties [Kasen 43.2%]
+
+Specials:
+- Lockbox Key x2 [Chest, Chest]
+- Dream Soul of the Unforgiven x1 [Chest]
+- Dream of Hunting x1 [Chest]
+- Book of Guidance x1 [Chest]
+- Extra Atelier Tools x1 [Chest]
+(Requires Keine)
+- Extra Atelier Tools x1 [Bestiary-Rare15]
+- Dream Amber Key x1 [Lunatic-10]
+(
+  Requires 2 points out of 12 below:
+    - (3) Keine
+    - (3) Nitori
+    - (2) Aya
+    - (2) Use 6 souls
+    - (1) Keine or Aya and 8 amber chests
+    - (1) Keine and Nitori and Suwako and Amber-Wave4-E
+)
+- Dream Amber Key x1 [80 achievements] (update)
+(
+  Requires 12 points out of 12 below:
+    - (3) Keine
+    - (3) Nitori
+    - (2) Aya
+    - (2) Use 6 souls
+    - (1) Keine or Aya and 8 amber chests
+    - (1) Keine and Nitori and Suwako and Amber-Wave4-E
+)
+- Dream Amber Key x1 [90 achievements]
+
+Dream Amber chests:
+- 11 new characters, 0 new subs, 1 new mats, 7 locked chests (29/36, 129/138, 67/75, 29/30)
+  - 1 new character (Unforgiven if Keine)
+  - 1 new subequip (Juicy Queenbeet if Keine)
+  - 1 new subequip (Crest of the Lunatic Moon if Keine)
+  - 1 new subequip (Ouroboros Loop if Keine OR Amber-Wave2-F) (redundant)
+  - 2 new material (Remnants if Mokou/Kokoro)
+(Requires Aya OR Keine OR 6 souls)
+- 11 new characters, 0 new subs, 1 new mats, 8 locked chests (29/36, 129/138, 67/75, 30/30)
+(Requires Aya)
+- 11 new characters, 0 new subs, 2 new mats, 11 locked chests (29/36, 129/138, 68/75, 33/30)
+(Requires Keine)
+- 13 new characters, 3 new subs, 2 new mats, 13 locked chests (31/36, 132/138, 68/75, 35/30)
+  - 6 new subequip (Craft 126, 130, 131, 132, 135, 136 if Nitori and Suwako) (2 redundant)
+    - 130 uses 4 of 6 limited Gensokyo Fragment
+    - 131 uses 2 of 6 limited Gensokyo Fragment
+    - 132 uses 2 of 6 limited Gensokyo Fragment
+    - 136 uses 2 of 6 limited Gensokyo Fragment
+  - 1 new material (Remnants if Flandre)
+(Requires Keine AND Aya)
+- 13 new characters, 3 new subs, 2 new mats, 16 locked chests (31/36, 132/138, 68/75, 38/30)
+- Can open every non-obsolete chest (15 required)
+(Requires Keine AND Aya AND Nitori AND Suwako AND Amber-Wave4-E)
+- 13 new characters, 3 new subs, 2 new mats, 17 locked chests (31/36, 132/138, 68/75, 39/30)
+
+Achievements (1 / 78) [+12]:
+- 092 10 boss refight Hard/Lunatic
+(Requires using 6 souls, used to be 7) [+2]
+- 015 24 allies
+- 031 24 allies 300 BP
+(Requires Keine OR Aya OR 6 souls and 8 amber chests, used to be 10) [+1]
+- 081 30 locked treasures
+(Requires Keine AND Nitori AND Suwako AND Amber-Wave4-E) [+1]
+- 038 138 types of sub
+
+New Infinites (Main):
+(Requires Keine)
+- 106 Gambler's Power [Kasen 28.8%]
+
+New Infinites (Sub):
+(no longer requires Kogasa shortcut miniboss)
+- 004 Hero Gep's Potion [Ruby Elemental 7.5%]
+- 124 Death God's Rocket Launcher [Ruby Elemental 0.1%]
+(Requires shortcut miniboss)
+- 105 Manly Dragon Clothes [Hellfire Cerberus 3.6%]
+- 122 Mythical Cluster Rocket Rail [Indolent Power 4.3%]
+
+New Infinites (Mat):
+(Requires shortcut miniboss)
+- 069 Elemental Stained Glass [Dreaming Queen of Fire 9%]
+
+Improved Infinites (Sub):
+- 038 Love Machine 3322 [Blaze Golem 5.4% -> 5.7%]
+- 055 Dwarven Axe [Blaze Golem 8.6% -> 9.3%]
+- 088 Double-Barreled Boomstick [Battlefield Squad 6.4% -> 15.8%]
+- 091 Blood-Soaked Scoria [Battlefield Squad 6.4% -> 11.5%]
+(no longer requires Kogasa shortcut miniboss)
+- 037 Dragon's Breath [Ruby Elemental 11.5% -> 15.8%]
+(Requires shortcut miniboss)
+- 038 Love Machine 3322 [Dreaming Queen of Fire 5.7% -> 6.4%]
+- 112 Glaive of Pain [Hellfire Cerberus 0.3% -> 2.8%]
+- 124 Death God's Rocket Launcher [Dreaming Queen of Fire 0.1% -> 0.4%]
+(Requires Keine)
+- 091 Blood-Soaked Scoria [Reisen 11.5% -> 14.4%]
+- 102 Battle Dress [Kasen 1.4% -> 14.4%]
+
+Improved Infinites (Mat):
+- 066 Infuriated Coke [Blaze Golem 10.8% -> 14.4%]
+(Requires shortcut miniboss)
+- 015 Blue Moonstone [Indolent Power 36% -> 54%]
+- 016 Royal Blue Moonstone [Indolent Power 5.4% -> 9%]
+- 040 Dream Tree Sap [Indolent Power 15.8% -> 43.2%]
+(Requires Sakuya shortcut miniboss)
+- 016 Royal Blue Moonstone [World-Swallowing Blackness 9% -> 18%]
+(Requires Keine)
+- 051 Oni Panties [Kasen 23% -> 43.2%]
+
 >< Reference
 
-- 004 Hero Gep's Potion x2 [Amber-Wave1-D x2] (new/unfarmable until Kogasa shortcut, ??? otherwise, cloneable by Marisa, craftable by Reimu)
 - 008 Master's Emblem x2 [Amber-Wave1-D x2] (unfarmable until Kasen shortcut, ??? otherwise)
 - 032 Immortal Salamander Scale x2 [Amber-Wave1-D x2] (unfarmable until ???, cloneable by Marisa)
 - 046 Bangle of the Star Realm x2 [Amber-Wave1-E x2] (unfarmable until Kogasa shortcut, ??? otherwise)
