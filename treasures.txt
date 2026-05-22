@@ -630,3 +630,57 @@
 (Oiran's Lamentation x1) (100, 119)
 
 > Post-Sakuya
+
+[Locked-3] (
+  Coveted Ice Sword x1
+  Blue Chemistry Pack x1
+  Stomped Hoarfrost of the Tarnished x1
+  Unusual Box x1
+  Sublime Cap x1
+  Summon Giga Disc x1
+) (73, 37)
+[Locked-3] (
+  Lion's Pride x1
+  Death God's Rocket Launcher x1
+) (45, 67)
+(Blue Moonstone x1) (62, 40)
+(Frozen Eye x1) (40, 44)
+(Plague Doctor Mask x1) (92, 57)
+(Summon Giga Disc x1) (59, 58)
+(Joy Capsule x1) (72, 58)
+(Sublime Cap x1) (80, 58)
+(Star Sunstone x1) (41, 62)
+(Dream of Wisdom x1) (47, 70)
+(Stomped Hoarfrost of the Tarnished x1) (58, 71)
+(Lion's Pride x1) (57, 76)
+(Tokyo Metronome x1) (58, 81)
+(Venomfly's Scales x1) (41, 82)
+(Book of Beginnings x1) (57, 101)
+
+=======================================================================
+===== Prison of the Solitary - 3F =====
+=======================================================================
+
+[Locked-3] (
+  Flowing Dress x1
+  Bangle of the Star Realm x1
+  Venomfly's Scales x2
+  Plague Doctor Mask x1
+  Summon Giga Disc x1
+  Elysium System x1
+) (71, 54)
+(Lockbox Key x1) (97, 50)
+(Venomfly's Scales x1) (105, 58)
+(Summon Giga Disc x1) (91, 67)
+(Black Hole Ocarina x1) (54, 71)
+(Blue Chemistry Pack x1) (74, 74)
+(Star Sunstone x1) (92, 79)
+(Blue Moonstone x1) (79, 92)
+(Dream Soul of the Solitude x1) (101, 94)
+(Extra Atelier Tools x1) (82, 95)
+(Temple Shooter Card x1) (49, 97)
+(Book of Guidance x1) (71, 97)
+(Timekeeping Crystal Oscillator x1) (58, 105)
+(Elysium System x1) (90, 106)
+(Whirlwind Mixer Blade x1) (108, 108)
+(Dream of Protection x1) (90, 113)

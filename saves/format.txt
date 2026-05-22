@@ -204,10 +204,11 @@ FLAGS 901 to 929: set to 1 after prologue, also seem to be tied to generic dunge
 
 [...]
 
+FLAG 992: Yuyuko recruit hint (set to 1 on rock interaction) (set to 2 on rock destroy)
 FLAG 993: Tenshi recruit hint (set to 1 on rock interaction) (set to 2 on rock destroy)
 FLAG 994: Suika recruit hint (set to 1 on rock interaction) (set to 2 on rock destroy)
 FLAG 995: Satori recruit hint (set to 1 on rock interaction) (set to 2 on rock destroy)
-FLAG 996: ???
+FLAG 996: unused?
 FLAG 997: Rin recruit hint (set to 1 on rock interaction) (set to 2 on rock destroy)
 FLAG 998: Youmu recruit hint (set to 1 on rock interaction) (set to 2 on rock destroy)
 FLAG 999: Chen recruit hint (set to 1 on rock interaction) (set to 2 on rock destroy)
@@ -898,10 +899,35 @@ FLAG 7101: 2F Center Relay unlock
 > Prison of the Solitary 2F Event Flags
 
 FLAG 7110: First visit cutscene (set to 1 after 7010)
-FLAG 7111: ??? (set to 1 after 7010)
+FLAG 7111: Sakuya boss fight (set to 1 after 7010)
 
 > Prison of the Solitary 2F Treasure Flags
 
+FLAG 7176: Treasure after Sakuya (?)
+FLAG 7177: Treasure after Sakuya (?)
+FLAG 7178: Treasure after Sakuya (?)
+FLAG 7179: Treasure after Sakuya (?)
+FLAG 7180: Locked Treasure after Sakuya (
+  Coveted Ice Sword x1
+  Blue Chemistry Pack x1
+  Stomped Hoarfrost of the Tarnished x1
+  Unusual Box x1
+  Sublime Cap x1
+  Summon Giga Disc x1
+) (73, 37)
+FLAG 7181: Treasure after Sakuya (?)
+FLAG 7182: Treasure after Sakuya (?)
+FLAG 7183: Treasure after Sakuya (?)
+FLAG 7184: Locked Treasure after Sakuya (
+  Lion's Pride x1
+  Death God's Rocket Launcher x1
+) (45, 67)
+FLAG 7185: Treasure after Sakuya (?)
+FLAG 7186: Treasure after Sakuya (?)
+FLAG 7187: Treasure after Sakuya (?)
+FLAG 7188: Treasure after Sakuya (?)
+FLAG 7189: Treasure after Sakuya (?)
+FLAG 7190: Treasure after Sakuya (?)
 FLAG 7191: Treasure before Sakuya (?)
 FLAG 7192: Treasure before Sakuya (?)
 FLAG 7193: Treasure before Sakuya (?)
@@ -912,12 +938,43 @@ FLAG 7197: Treasure before Sakuya (?)
 FLAG 7198: Treasure before Sakuya (?)
 FLAG 7199: Treasure before Sakuya (?)
 
+> Prison of the Solitary 3F Relay Circles and Shortcuts
+
+FLAG 7200: 3F Relay unlock
+FLAG 7201: 3F Inner Relay unlock
+
 > Prison of the Solitary 3F Event Flags
 
-FLAG 7210: ??? (set to 1 after 7010)
+FLAG 7210: First visit cutscene (set to 1 after 7010)
 FLAG 7211: ??? (set to 1 after 7010)
-FLAG 7212: ??? (set to 1 after 7010)
+FLAG 7212: Yuyuko recruit cutscene (set to 1 after 7010) (62, 52)
 FLAG 7213: ??? (set to 1 after 7010)
+
+> Prison of the Solitary 3F Treasure Flags
+
+FLAG 7284: Treasure (?)
+FLAG 7285: Treasure (?)
+FLAG 7286: Treasure (?)
+FLAG 7287: Treasure (?)
+FLAG 7288: Treasure (?)
+FLAG 7289: Treasure (?)
+FLAG 7290: Treasure (?)
+FLAG 7291: Treasure (?)
+FLAG 7292: Treasure (?)
+FLAG 7293: Treasure (?)
+FLAG 7294: Treasure (?)
+FLAG 7295: Treasure (?)
+FLAG 7296: Locked Treasure (
+  Flowing Dress x1
+  Bangle of the Star Realm x1
+  Venomfly's Scales x2
+  Plague Doctor Mask x1
+  Summon Giga Disc x1
+  Elysium System x1
+) (71, 54)
+FLAG 7297: Treasure (?)
+FLAG 7298: Treasure (?)
+FLAG 7299: Treasure (?)
 
 ===== PGD FILE =====
 

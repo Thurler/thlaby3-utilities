@@ -1424,6 +1424,22 @@ class Solitary2F(Floor):
     TreasureCell(83, 107, ""),
     TreasureCell(107, 107, ""),
     TreasureCell(100, 119, ""),
+    StairsUpCell(44, 40),
+    LockedTreasureCell(73, 37, ""),
+    LockedTreasureCell(45, 67, ""),
+    TreasureCell(62, 40, ""),
+    TreasureCell(40, 44, ""),
+    TreasureCell(92, 57, ""),
+    TreasureCell(59, 58, ""),
+    TreasureCell(72, 58, ""),
+    TreasureCell(80, 58, ""),
+    TreasureCell(41, 62, ""),
+    TreasureCell(47, 70, ""),
+    TreasureCell(58, 71, ""),
+    TreasureCell(57, 76, ""),
+    TreasureCell(58, 81, ""),
+    TreasureCell(41, 82, ""),
+    TreasureCell(57, 101, ""),
   ]
 
   def __init__(self):
@@ -1431,6 +1447,32 @@ class Solitary2F(Floor):
 
 class Solitary3F(Floor):
   tiles = [
+    StairsDownCell(50, 50),
+    RelayCircleCell(52, 52),
+    RockCell(62, 54),
+    EventCell(62, 52, ""),
+    MiniBossCell(54, 62, ""),
+    WarpCell(52, 62, 94, 101),
+    WarpCell(94, 101, 52, 62),
+    ArrowCell(97, 102, "Right"),
+    RelayCircleCell(99, 99),
+    BossCell(95, 95, ""),
+    LockedTreasureCell(71, 54, ""),
+    TreasureCell(97, 50, ""),
+    TreasureCell(105, 58, ""),
+    TreasureCell(91, 67, ""),
+    TreasureCell(54, 71, ""),
+    TreasureCell(74, 74, ""),
+    TreasureCell(92, 79, ""),
+    TreasureCell(79, 92, ""),
+    TreasureCell(101, 94, ""),
+    TreasureCell(82, 95, ""),
+    TreasureCell(49, 97, ""),
+    TreasureCell(71, 97, ""),
+    TreasureCell(58, 105, ""),
+    TreasureCell(90, 106, ""),
+    TreasureCell(108, 108, ""),
+    TreasureCell(90, 113, ""),
   ]
 
   def __init__(self):
@@ -1532,10 +1574,10 @@ pixels = map_img.load()
 # floor = Fragile3F()
 # floor = Unforgiven1F()
 # floor = Unforgiven2F()
-floor = Unforgiven3F()
+# floor = Unforgiven3F()
 # floor = Solitary1F()
 # floor = Solitary2F()
-# floor = Solitary3F()
+floor = Solitary3F()
 # floor = Utopia1F()
 # floor = Utopia2F()
 # floor = Utopia3F()

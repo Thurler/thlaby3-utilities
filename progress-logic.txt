@@ -2065,6 +2065,32 @@ Improved Infinites (Mat):
 === Eirin - Prison of the Solitary 2F / 3F ===
 =======================================================================
 
+Characters: Sakuya / Yuyuko
+
+Dream Souls (Suffering x3) [+1 Amber-Wave1-A]:
+- No change, all can be recruited
+
+Dream Souls (Fragile x2) [+1 Amber-Wave1-B]:
+- No change, all can be recruited
+
+Dream Souls (Unforgiven x2) [+1 Amber-Wave2-A] [+1 Keine]:
+- No change, all can be recruited
+
+Dream Souls (Solitude x2) [+1 Amber-Wave3-A]:
+- No change, all can be recruited
+
+Dream Souls (Paradise x0) [+2 Amber-Wave4-A]:
+- No change, all can be recruited
+
+Renko spells:
+- Dream-Ticking Clock
+
+Specials:
+- Dream Amber Key x1 [80 achievements]
+
+Achievements (1 / 80) [+12]:
+- 079 300 treasures
+
 >< Reference
 
 - 008 Master's Emblem x2 [Amber-Wave1-D x2] (unfarmable until Kasen shortcut, ??? otherwise)
@@ -2091,4 +2117,27 @@ Improved Infinites (Mat):
 - 017 48 allies
 - 042 75 types of material
 - 057 1 ally main rank 5
-- 079 300 treasures
+
+(Requires Keine) [+3]
+- 033 15 boss refights
+- 034 50 boss refights
+- 090 24 mapping bonuses
+
+(Requires Nitori) [+3]
+- 054 8 allies main rank 2
+- 055 6 allies main rank 3
+- 056 3 allies main rank 4
+
+(Requires Aya) [+2]
+- 087 12 bestiary rewards
+- 088 36 bestiary rewards
+
+(Requires using 5 souls) [+2]
+- 015 24 allies
+- 031 24 allies 300 BP
+
+(Requires Keine OR Aya OR 5 souls and 8 amber chests) [+1]
+- 081 30 locked treasures
+
+(Requires Keine AND Nitori AND Suwako AND Amber-Wave4-E) [+1]
+- 038 138 types of sub
