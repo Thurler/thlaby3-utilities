@@ -188,6 +188,9 @@ FLAG 142: Suwako and Kanako recruit cutscene while in Dream Path (set to 1 after
 FLAG 143: Boss refight tutorial cutscene
 FLAG 144: Back to town after re-recruiting Reimu cutscene
 FLAG 145: New characters to save from nightmares cutscene (set to 1 after 144)
+FLAG 146: ???
+FLAG 147: ???
+FLAG 148: Back to town after re-recruiting Reisen, Yuugi, and Eirin cutscene
 
 [...]
 
@@ -204,6 +207,7 @@ FLAGS 901 to 929: set to 1 after prologue, also seem to be tied to generic dunge
 
 [...]
 
+FLAG 991: Kaguya recruit hint (set to 1 on rock interaction) (set to 2 on rock destroy)
 FLAG 992: Yuyuko recruit hint (set to 1 on rock interaction) (set to 2 on rock destroy)
 FLAG 993: Tenshi recruit hint (set to 1 on rock interaction) (set to 2 on rock destroy)
 FLAG 994: Suika recruit hint (set to 1 on rock interaction) (set to 2 on rock destroy)
@@ -946,9 +950,9 @@ FLAG 7201: 3F Inner Relay unlock
 > Prison of the Solitary 3F Event Flags
 
 FLAG 7210: First visit cutscene (set to 1 after 7010)
-FLAG 7211: ??? (set to 1 after 7010)
+FLAG 7211: Eirin boss fight (set to 1 after 7010) (95, 95)
 FLAG 7212: Yuyuko recruit cutscene (set to 1 after 7010) (62, 52)
-FLAG 7213: ??? (set to 1 after 7010)
+FLAG 7213: Shortcut miniboss (set to 1 after 7010) (54, 62)
 
 > Prison of the Solitary 3F Treasure Flags
 
@@ -975,6 +979,81 @@ FLAG 7296: Locked Treasure (
 FLAG 7297: Treasure (?)
 FLAG 7298: Treasure (?)
 FLAG 7299: Treasure (?)
+
+> Fleeting Phantasmagoric Utopia 1F Event Flags
+
+FLAG 8010: First visit cutscene (set to 1 after 148)
+FLAG 8011: 5 Gaps boss fight (set to 1 after 148) (41, 69)
+FLAG 8012: Red Orb pressed status (set to 1 after interacting) (66, 75)
+FLAG 8013: Green Orb pressed status (set to 1 after interacting) (66, 69)
+FLAG 8014: Blue Orb pressed status (set to 1 after interacting) (66, 63)
+FLAG 8015: ??? (set to 1 after 8010)
+FLAG 8016: ??? (set to 1 after 8010)
+
+> Fleeting Phantasmagoric Utopia 1F Treasure Flags
+
+FLAG 8090: Treasure (?)
+FLAG 8091: Treasure (?)
+FLAG 8092: Treasure (?)
+FLAG 8093: Treasure (?)
+FLAG 8094: Locked Treasure (
+  Twinkling Golden Strawberry x1
+  Make-or-Break EM Blade x1
+  Temple Shooter Card x1
+  838861 Casino Coins x1
+  Battle Dress x1
+  Joy Capsule x1
+) (53, 36)
+FLAG 8095: Treasure (?)
+FLAG 8096: Treasure (?)
+FLAG 8097: Treasure (?)
+FLAG 8098: Treasure (?)
+FLAG 8099: Treasure (?)
+
+> Fleeting Phantasmagoric Utopia 2F Relay Circles and Shortcuts
+
+FLAG 8100: 2F Relay unlock
+FLAG 8109: Shortcut before Byakuren
+
+> Fleeting Phantasmagoric Utopia 2F Event Flags
+
+FLAG 8110: First visit cutscene (set to 1 after 8010)
+FLAG 8111: Byakuren encounter cutscene (set to 1 after 8010) (75, 48)
+FLAG 8112: Byakuren fight preparation cutscene (set to 1 after 8010) (70, 70)
+FLAG 8113: Byakuren boss fight (set to 1 after 8010) (67, 67)
+
+> Fleeting Phantasmagoric Utopia 2F Treasure Flags
+
+FLAG 8184: Treasure (?)
+FLAG 8185: Locked Treasure (
+ Flying Machine x2
+ Yin-Yang Shift Stone x2
+ 838861 Casino Coins x1
+ Joy Capsule x1
+ Heavy EM Worm Cannon x1
+ Defense Staff x1
+) (122, 92)
+FLAG 8186: Treasure (?)
+FLAG 8187: Treasure (?)
+FLAG 8188: Treasure (?)
+FLAG 8189: Treasure (?)
+FLAG 8190: Treasure (?)
+FLAG 8191: Treasure (?)
+FLAG 8192: Treasure (?)
+FLAG 8193: Treasure (?)
+FLAG 8194: Treasure (?)
+FLAG 8195: Treasure (?)
+FLAG 8196: Treasure (?)
+FLAG 8197: Treasure (?)
+FLAG 8198: Treasure (?)
+FLAG 8199: Treasure (?)
+
+> Fleeting Phantasmagoric Utopia 3F Event Flags
+
+FLAG 8210: ??? (set to 1 after 8010)
+FLAG 8211: ??? (set to 1 after 8010)
+FLAG 8212: ??? (set to 1 after 8010)
+FLAG 8213: ??? (set to 1 after 8010)
 
 ===== PGD FILE =====
 

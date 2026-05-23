@@ -684,3 +684,57 @@
 (Elysium System x1) (90, 106)
 (Whirlwind Mixer Blade x1) (108, 108)
 (Dream of Protection x1) (90, 113)
+
+=======================================================================
+===== Fleeting Phantasmagoric Utopia - 1F =====
+=======================================================================
+
+[Locked-4] (
+  Twinkling Golden Strawberry x1
+  Make-or-Break EM Blade x1
+  Temple Shooter Card x1
+  838861 Casino Coins x1
+  Battle Dress x1
+  Joy Capsule x1
+) (53, 36)
+(Book of Guidance x1) (87, 36)
+(Blue Moonstone x2) (79, 47)
+(Joy Capsule x1) (116, 59)
+(Defense Staff x1) (38, 63)
+(Dream Soul of the Paradise-Yearning x2) (107, 69)
+(Extra Atelier Tools x1) (38, 78)
+(Star Sunstone x2) (79, 91)
+(Lockbox Key x1) (53, 102)
+(Dream of Energy x1) (87, 102)
+
+> Locked behind the 12 lunatic clears + map completion rocks
+
+(Divine Vessel x1) (20, 73)
+
+=======================================================================
+===== Fleeting Phantasmagoric Utopia - 2F =====
+=======================================================================
+
+[Locked-4] (
+ Flying Machine x2
+ Yin-Yang Shift Stone x2
+ 838861 Casino Coins x1
+ Joy Capsule x1
+ Heavy EM Worm Cannon x1
+ Defense Staff x1
+) (122, 92)
+(Yin-Yang Shift Stone x1) (50, 47)
+(Dream of Affection x1) (100, 47)
+(838861 Casino Coins x1) (66, 57)
+(Lockbox Key x1) (27, 58)
+(Spirit Barrier Sign x1) (122, 58)
+(Book of Beginnings x1) (80, 72)
+(Heavy EM Worm Cannon x1) (42, 75)
+(Phantasmagoria Pouch x1) (108, 75)
+(Book of Discipline x1) (70, 78)
+(Safety Googles x1) (84, 84)
+(Spirit Barrier Sign x1) (27, 92)
+(Flying Machine x1) (84, 93)
+(Star Sunstone x2) (50, 103)
+(Blue Moonstone x2) (100, 103)
+(Temple Shooter Card x1) (75, 105)

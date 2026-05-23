@@ -179,6 +179,20 @@ class MovableTileCell(IconCell):
   def __init__(self, x, y):
     super().__init__(x, y, self.icon, (cell_size * 1.6, cell_size * 1.6))
 
+# A cell that houses a movable tile that only moves horizontally
+class HorizontalMovableTileCell(IconCell):
+  icon = Image.open("./assets/horizontalmovabletile.png")
+
+  def __init__(self, x, y):
+    super().__init__(x, y, self.icon, (cell_size * 1.6, cell_size * 1.6))
+
+# A cell that houses a movable tile
+class VerticalMovableTileCell(IconCell):
+  icon = Image.open("./assets/verticalmovabletile.png")
+
+  def __init__(self, x, y):
+    super().__init__(x, y, self.icon, (cell_size * 1.6, cell_size * 1.6))
+
 # A cell that houses a puzzle reset tile
 class PuzzleResetCell(IconCell):
   icon = Image.open("./assets/puzzlereset.png")
@@ -1480,17 +1494,107 @@ class Solitary3F(Floor):
 
 class Utopia1F(Floor):
   tiles = [
+    RockCell(20, 66),
+    RockCell(17, 63),
+    RockCell(14, 66),
+    RockCell(13, 69),
+    RockCell(14, 72),
+    RockCell(17, 75),
+    TreasureCell(20, 73, ""),
+    HorizontalMovableTileCell(22, 69),
+    RockCell(36, 69),
+    StairsUpCell(38, 69),
+    HorizontalMovableTileCell(36, 66),
+    HorizontalMovableTileCell(36, 72),
+    BossCell(41, 69, ""),
+    MiniBossCell(42, 74, ""),
+    VerticalMovableTileCell(38, 73),
+    RockCell(43, 66),
+    EventCell(41, 64, ""),
+    HorizontalMovableTileCell(59, 97),
+    HorizontalMovableTileCell(59, 85),
+    HorizontalMovableTileCell(59, 53),
+    HorizontalMovableTileCell(59, 41),
+    VerticalMovableTileCell(64, 51),
+    BlueOrbCell(66, 63),
+    VerticalMovableTileCell(116, 70),
+    HorizontalMovableTileCell(114, 59),
+    HorizontalMovableTileCell(83, 69),
+    GreenOrbCell(66, 69),
+    VerticalMovableTileCell(64, 87),
+    RedOrbCell(66, 75),
+    LockedTreasureCell(53, 36, ""),
+    TreasureCell(87, 36, ""),
+    TreasureCell(79, 47, ""),
+    TreasureCell(116, 59, ""),
+    TreasureCell(38, 63, ""),
+    TreasureCell(107, 69, ""),
+    TreasureCell(38, 78, ""),
+    TreasureCell(79, 91, ""),
+    TreasureCell(53, 102, ""),
+    TreasureCell(87, 102, ""),
   ]
 
   def __init__(self):
-    super().__init__(8, 1, self.tiles)
+    super().__init__(8, 1, self.tiles, {"0": (0, 0, 0)})
 
 class Utopia2F(Floor):
   tiles = [
+    StairsDownCell(80, 80),
+    RelayCircleCell(75, 75),
+    HorizontalMovableTileCell(66, 75),
+    HorizontalMovableTileCell(84, 75),
+    HorizontalMovableTileCell(108, 58),
+    HorizontalMovableTileCell(108, 92),
+    HorizontalMovableTileCell(115, 75),
+    HorizontalMovableTileCell(106, 75),
+    HorizontalMovableTileCell(42, 58),
+    HorizontalMovableTileCell(42, 92),
+    HorizontalMovableTileCell(35, 75),
+    HorizontalMovableTileCell(44, 75),
+    MovableTileCell(76, 50),
+    MovableTileCell(74, 50),
+    MovableTileCell(73, 50),
+    MovableTileCell(76, 100),
+    MovableTileCell(77, 100),
+    EventCell(75, 48, ""),
+    WarpCell(75, 45, 70, 71),
+    WarpCell(71, 72, 73, 72),
+    WarpCell(73, 72, 71, 72),
+    VerticalMovableTileCell(75, 62),
+    VerticalMovableTileCell(79, 59),
+    HorizontalMovableTileCell(70, 58),
+    HorizontalMovableTileCell(58, 92),
+    HorizontalMovableTileCell(80, 92),
+    VerticalMovableTileCell(75, 88),
+    VerticalMovableTileCell(71, 91),
+    VerticalMovableTileCell(66, 85),
+    HorizontalMovableTileCell(83, 95),
+    VerticalMovableTileCell(84, 65),
+    HorizontalMovableTileCell(67, 55),
+    LockedTreasureCell(122, 92, ""),
+    TreasureCell(50, 47, ""),
+    TreasureCell(100, 47, ""),
+    TreasureCell(66, 57, ""),
+    TreasureCell(27, 58, ""),
+    TreasureCell(122, 58, ""),
+    TreasureCell(80, 72, ""),
+    TreasureCell(42, 75, ""),
+    TreasureCell(108, 75, ""),
+    TreasureCell(70, 78, ""),
+    TreasureCell(84, 84, ""),
+    TreasureCell(27, 92, ""),
+    TreasureCell(84, 93, ""),
+    TreasureCell(50, 103, ""),
+    TreasureCell(100, 103, ""),
+    TreasureCell(75, 105, ""),
+    EventCell(70, 70, ""),
+    BossCell(67, 67, ""),
+    StairsUpCell(64, 64),
   ]
 
   def __init__(self):
-    super().__init__(8, 2, self.tiles)
+    super().__init__(8, 2, self.tiles, {"0": (0, 0, 0), "45": (55, 228, 255)})
 
 class Utopia3F(Floor):
   tiles = [
@@ -1577,9 +1681,9 @@ pixels = map_img.load()
 # floor = Unforgiven3F()
 # floor = Solitary1F()
 # floor = Solitary2F()
-floor = Solitary3F()
+# floor = Solitary3F()
 # floor = Utopia1F()
-# floor = Utopia2F()
+floor = Utopia2F()
 # floor = Utopia3F()
 # floor = GreatNightmare1F()
 # floor = GreatNightmare2F()
