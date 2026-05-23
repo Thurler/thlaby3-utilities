@@ -716,12 +716,12 @@
 =======================================================================
 
 [Locked-4] (
- Flying Machine x2
- Yin-Yang Shift Stone x2
- 838861 Casino Coins x1
- Joy Capsule x1
- Heavy EM Worm Cannon x1
- Defense Staff x1
+  Flying Machine x2
+  Yin-Yang Shift Stone x2
+  838861 Casino Coins x1
+  Joy Capsule x1
+  Heavy EM Worm Cannon x1
+  Defense Staff x1
 ) (122, 92)
 (Yin-Yang Shift Stone x1) (50, 47)
 (Dream of Affection x1) (100, 47)

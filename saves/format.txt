@@ -1026,12 +1026,12 @@ FLAG 8113: Byakuren boss fight (set to 1 after 8010) (67, 67)
 
 FLAG 8184: Treasure (?)
 FLAG 8185: Locked Treasure (
- Flying Machine x2
- Yin-Yang Shift Stone x2
- 838861 Casino Coins x1
- Joy Capsule x1
- Heavy EM Worm Cannon x1
- Defense Staff x1
+  Flying Machine x2
+  Yin-Yang Shift Stone x2
+  838861 Casino Coins x1
+  Joy Capsule x1
+  Heavy EM Worm Cannon x1
+  Defense Staff x1
 ) (122, 92)
 FLAG 8186: Treasure (?)
 FLAG 8187: Treasure (?)
