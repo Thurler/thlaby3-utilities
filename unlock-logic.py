@@ -18,6 +18,7 @@ subs = [
   34, 36, 38, 55, 93, 96, 97, 109, 112, 114, 119, 128, 129, # Midbosses-Solitary
   107, 137, # Midbosses-Solitary with miniboss
   105, 122, # Yuugi with miniboss
+  134, # Eirin with miniboss
 ]
 mats = [
   1, 6, 14, 23, 33, 39, 41, 45, 59, # Cirno
@@ -36,6 +37,7 @@ mats = [
   4, 28, 52, 72, 80, # Midbosses-Solitary with miniboss
   74, 75, # Despair and Hope farming
   69, # Yuugi with miniboss
+  70, # Eirin with miniboss
 ]
 breaks = [1, 2, 3, 4, 5, 6, 7, 8] # Cirno
 specs = [
