@@ -533,19 +533,19 @@ Dream Amber chests:
 
 Subequips (Dream Amber):
 - 004 Hero Gep's Potion x2 [Amber-Wave1-D x2] (new/unfarmable until Kogasa shortcut, Yuugi otherwise, cloneable by Marisa, craftable by Reimu)
-- 008 Master's Emblem x2 [Amber-Wave1-D x2] (unfarmable until Kasen shortcut, ??? otherwise)
+- 008 Master's Emblem x2 [Amber-Wave1-D x2] (unfarmable until Kasen shortcut, Byakuren otherwise)
 - 012 Tokyo Metronome x2 [Amber-Wave1-D x2] (new/unfarmable until Kogasa)
 - 016 Diamond Edge x2 [Amber-Wave1-D x2]
 - 020 Gothic Plate Armor x2 [Amber-Wave1-D x2]
 - 024 Enigma Machine x2 [Amber-Wave1-D x2]
 - 028 Timekeeping Crystal Oscillator x2 [Amber-Wave1-D x2]
-- 032 Immortal Salamander Scale x2 [Amber-Wave1-D x2] (unfarmable until ???, cloneable by Marisa)
+- 032 Immortal Salamander Scale x2 [Amber-Wave1-D x2] (unfarmable until Byakuren, cloneable by Marisa)
 - 038 Love Machine 3322 x2 [Amber-Wave1-E x2] (new/unfarmable until Kogasa)
 - 040 Flowing Dress x2 [Amber-Wave1-E x2] (new/unfarmable until Marisa)
 - 042 Flying Machine x2 [Amber-Wave1-E x2] (new/unfarmable until Marisa)
 - 044 Last Leaf x2 [Amber-Wave1-E x2]
 - 046 Bangle of the Star Realm x2 [Amber-Wave1-E x2] (unfarmable until Kogasa shortcut, Eirin otherwise)
-- 048 Yin-Yang Shift Stone x2 [Amber-Wave1-E x2] (unfarmable until ???)
+- 048 Yin-Yang Shift Stone x2 [Amber-Wave1-E x2] (unfarmable until Byakuren)
 - 050 Coagulated Bloog Gem x2 [Amber-Wave1-E x2]
 - 052 Huscarl's Round Shield x2 [Amber-Wave1-E x2] (unfarmable until Kogasa)
 - 077 Momijihime x1 [Amber-Wave1-F] (unfarmable until Marisa)
@@ -553,15 +553,15 @@ Subequips (Dream Amber):
 - 106 Whirlwind Mixer Blade x1 [Amber-Wave1-F] (new/unfarmable until Marisa shortcut, Kogasa otherwise)
 - 116 Sun Shades x2 [Amber-Wave1-C x2] (new/unfarmable until Kogasa)
 - 119 Star Pendant x2 [Amber-Wave2-F x2] (new/unfarmable until Kogasa)
-- 121 Ouroboros Loop x1 [Amber-Wave2-F] (new until Marisa if Keine, ??? otherwise)
+- 121 Ouroboros Loop x1 [Amber-Wave2-F] (new until Marisa if Keine, Byakuren otherwise)
 
 Materials (Dream Amber):
 - 011 Sunstone x5 [Amber-Wave2-D x5]
 - 012 Star Sunstone x5 [Amber-Wave2-D x5]
-- 013 Lattice Sunstone x5 [Amber-Wave2-D x5] (new until ???)
+- 013 Lattice Sunstone x5 [Amber-Wave2-D x5] (new until Byakuren)
 - 014 Moonstone x5 [Amber-Wave2-D x5]
 - 015 Blue Moonstone x5 [Amber-Wave2-D x5] (new/unfarmable until Marisa)
-- 016 Royal Blue Moonstone x5 [Amber-Wave2-D x5] (new/unfarmable until Kasen shortcut, ??? otherwise)
+- 016 Royal Blue Moonstone x5 [Amber-Wave2-D x5] (new/unfarmable until Kasen shortcut, Byakuren otherwise)
 
 Specials (Dream Amber):
 - Dream Soul of the Suffering x1 [Amber-Wave1-A]
@@ -691,12 +691,12 @@ Dream Amber chests:
 
 Subequips (Dream Amber):
 - 126 Guiding Moonlight x1 [Amber-Wave3-F] (new/unfarmable until Sakuya midboss via craft, ??? otherwise)
-- 127 Aleksander's Magic Meteor x1 [Amber-Wave3-F] (new/unfarmable until Kasen shortcut, ??? otherwise)
+- 127 Aleksander's Magic Meteor x1 [Amber-Wave3-F] (new/unfarmable until Kasen shortcut, Byakuren otherwise)
 
 Materials (Dream Amber):
 - 071 Determination Polycrystal x40 [Amber-Wave3-D x40]
 - 074 Despair Crystal x20 [Amber-Wave3-D x20]
-- 079 Gensokyo Fragment x2 [Amber-Wave3-E x2] (new until ???)
+- 079 Gensokyo Fragment x2 [Amber-Wave3-E x2] (new/unfarmable until Byakuren shortcut, ??? otherwise)
 - 080 Chaos Fragment x2 [Amber-Wave3-E x2] (new/unfarmable until Sakuya shortcut, ??? otherwise)
 
 Specials (Dream Amber):
@@ -1355,6 +1355,7 @@ Awakenings:
 - Renko, Meiling, Nitori, Doremy, Chen, Hecatia, Youmu, Rin, Tenshi, Satori can reach level 4
 - Reimu, Maribel, Marisa, Koishi, Junko can reach level 4 using limited Ochimizu Flask
 (Requires Nitori and their unlocks)
+- Aya can reach level 3
 - Cirno, Wriggle, Momiji, Mokou, Kokoro can reach level 4
 - Alice, Patchouli, Keine, Ran, Iku, Suwako, Utsuho, Flandre can reach level 4 using limited Ochimizu Flask
 
@@ -1422,13 +1423,13 @@ Dream Amber chests:
   - 1 new material (Remnants if Flandre)
 
 Subequips (Dream Amber):
-- 134 Hero's Sword x1 [Amber-Wave4-C] (new/unfarmable until Eirin shortcut, ??? otherwise)
-- 135 Shining Hellstar x1 [Amber-Wave4-C] (new until Sakuya shortcut if Nitori and Suwako via craft, ??? otherwise)
+- 134 Hero's Sword x1 [Amber-Wave4-C] (new/unfarmable until Eirin shortcut, Byakuren otherwise)
+- 135 Shining Hellstar x1 [Amber-Wave4-C] (new until Sakuya shortcut if Nitori and Suwako via craft, craftable by Byakuren if Suwako, ??? otherwise)
 
 Materials (Dream Amber):
 - 072 Determination Monocrystal x30 [Amber-Wave4-D x30]
 - 075 Hope Crystal x30 [Amber-Wave4-D x30]
-- 079 Gensokyo Fragment x5 [Amber-Wave4-E x5] (new until ???)
+- 079 Gensokyo Fragment x5 [Amber-Wave4-E x5] (new/unfarmable until Byakuren shortcut, ??? otherwise)
 - 080 Chaos Fragment x5 [Amber-Wave4-F x5]
 
 Specials (Dream Amber):
@@ -1491,7 +1492,7 @@ New Infinites (Sub):
 - 032 Immortal Salamander Scale [Clone / Craft]
 (Requires Alice OR Nitori)
 - 048 Yin-Yang Shift Stone [Clone / Craft]
-(Required Nitori and Suwako)
+(Requires Nitori and Suwako)
 - 126 Guiding Moonlight [Craft]
 
 New Infinites (Mat):
@@ -2258,29 +2259,303 @@ Improved Infinites (Mat):
 (Requires Kokoro and Flandre)
 - 072 Determination Monocrystal [18% -> Remnant]
 
+=======================================================================
+=== Byakuren - Fleeting Phantasmagoric Utopia 1F / 2F ===
+=======================================================================
+
+Characters: Eirin / Kaguya (Requires Iku)
+
+Dream Souls (Suffering x3) [+1 Amber-Wave1-A]:
+- No change, all can be recruited
+
+Dream Souls (Fragile x2) [+1 Amber-Wave1-B]:
+- No change, all can be recruited
+
+Dream Souls (Unforgiven x2) [+1 Amber-Wave2-A] [+1 Keine]:
+- No change, all can be recruited
+
+Dream Souls (Solitude x2) [+1 Amber-Wave3-A]:
+- Mokou no longer requires limited Ochimizu Flask
+- All can be recruited
+
+Dream Souls (Paradise x2) [+2 Amber-Wave4-A]:
+- Suwako no longer requires Amber chests
+- All can be recruited
+
+Renko spells:
+- Full Serving of Hourai Drink
+- Solar Wind
+- Slaughtering Spirit Sword
+(Requires Keine)
+- Dragon God's Divine Protection
+
+Awakenings:
+- 076 Bearer of Poison x1 [Eirin 28.8%]
+(Requires Keine)
+- 060 Embodiment of Wind x3 [Archive-FPU-2F-h x3]
+- 066 Embodiment of Spirituality x3 [Archive-FPU-1F-h x3]
+(
+  Requires 4 points out of 14 below:
+    - (3) Keine
+    - (3) Nitori
+    - (2) Aya
+    - (2) Use 2 souls
+    - (1) 3 amber chests
+    - (1) Nitori and Suwako
+    - (1) Mokou and Kokoro and Flandre
+    - (1) Use 10 owned souls and 1 of Amber-Wave 1-A, 1-B, 2-A
+)
+- 075 Embodiment of All [85 achievements] (update)
+(Requires Nitori)
+- Aya, Kasen, Mystia, Eirin, Kaguya can reach level 4
+- Characters that needed Ochimizu Flask to reach level 4 are no longer limited
+
+Subequips:
+- 041 Safety Googles x1 [Chest]
+- 042 Flying Machine x3 [Chest, Locked Chest AA x2 - 4]
+- 047 Spirit Barrier Sign x2 [Chest, Chest]
+- 048 Yin-Yang Shift Stone x3 [Chest, Locked Chest AA x2 - 4]
+- 092 Coveted Ice Sword x1 [Eirin 43.2%]
+- 098 Twinkling Golden Strawberry x1 [Locked Chest Z - 4]
+- 099 Make-or-Break EM Blade x1 [Locked Chest Z - 4]
+- 100 Temple Shooter Card x2 [Chest, Locked Chest Z - 4]
+- 101 838861 Casino Coins x3 [Chest, Locked Chest Z - 4, Locked Chest AA - 4]
+- 102 Battle Dress x1 [Locked Chest Z - 4]
+- 103 Joy Capsule x3 [Chest, Locked Chest Z - 4, Locked Chest AA - 4]
+- 107 Heavy EM Worm Cannon x2 [Chest, Locked Chest AA - 4]
+- 108 Potion of Healing x1 [Eirin 14.4%]
+- 111 Defense Staff x2 [Chest, Locked Chest AA - 4]
+- 116 Sun Shades x1 [Eirin 3.6%]
+(Requires Aya)
+- 127 Aleksander's Magic Meteor x1 [Bestiary-Rare18]
+(Requires Keine)
+- 101 838861 Casino Coins x2 [Archive-FPU-1F-F x2]
+- 111 Defense Staff x1 [Archive-FPU-2F-F]
+- 133 Upwell Structure - Keepstar x1 [Lunatic-13]
+
+Materials:
+- 012 Star Sunstone x4 [Chest x2, Chest x2]
+- 015 Blue Moonstone x4 [Chest x2, Chest x2]
+(Requires Aya)
+- 016 Royal Blue Moonstone x1 [Bestiary-Reg16]
+(
+  Requires 14 points out of 14 below:
+    - (3) Keine
+    - (3) Nitori
+    - (2) Aya
+    - (2) Use 2 souls
+    - (1) 3 amber chests
+    - (1) Nitori and Suwako
+    - (1) Mokou and Kokoro and Flandre
+    - (1) Use 10 owned souls and 1 of Amber-Wave 1-A, 1-B, 2-A
+)
+- Gensokyo Fragment x3 [95 achievements x3]
+
+Specials:
+- Lockbox Key x2 [Chest, Chest]
+- Dream Soul of the Paradise-Yearning x2 [Chest x2]
+- Dream of Energy x1 [Chest]
+- Dream of Affection x1 [Chest]
+- Book of Guidance x1 [Chest]
+- Book of Discipline x1 [Chest]
+- Book of Beginnings x1 [Chest]
+- Extra Atelier Tools x1 [Chest]
+- Phantasmagoria Pouch x1 [Chest]
+(Requires Aya)
+- Lockbox Key x6 [Bestiary-Reg14 x6]
+- Extra Atelier Tools x1 [Bestiary-Reg15]
+- Book of Discipline x6 [Bestiary-Horde14 x6]
+(Requires Aya AND Keine)
+- Dream of Energy x3 [Bestiary-Rare19 x3]
+(
+  Requires 9 points out of 14 below:
+    - (3) Keine
+    - (3) Nitori
+    - (2) Aya
+    - (2) Use 2 souls
+    - (1) 3 amber chests
+    - (1) Nitori and Suwako
+    - (1) Mokou and Kokoro and Flandre
+    - (1) Use 10 owned souls and 1 of Amber-Wave 1-A, 1-B, 2-A
+)
+- Dream Amber Key x1 [90 achievements] (update)
+
+Dream Amber chests:
+- 2 chests of wave 1 (D/E), 2 of 2 (D/F), 1 of 3 (E), 1 of 4 (E) are obsolete (4/4/3/4 = 15 total)
+- 13 new characters, 0 new subs, 0 new mats, 8 locked chests (35/36, 133/138, 72/75, 35/30)
+  - 1 new character (Unforgiven if Keine)
+  - 1 new character (Suika if Alice)
+  - 1 new character (Kaguya if Iku)
+  - 2 new subequip if Keine (Juicy Queenbeet, Crest of the Lunatic Moon)
+  - 5 new subequip if Nitori and Suwako (Craft 126, 130, 135, 136, 139)
+    - 1 redundant with wave 3
+    - 1 redundant with wave 4
+    - 1 redundant with Keine
+  - 1 new subequip if Nitori and Suwako and Keine (140)
+  - 3 new material (Remnants if Mokou/Kokoro/Flandre)
+(Requires Aya)
+- 14 new characters, 0 new subs, 0 new mats, 11 locked chests (36/36, 133/138, 72/75, 38/30)
+- Can open every non-obsolete chest (9 required)
+(Requires Keine)
+- 16 new characters, 2 new subs, 0 new mats, 14 locked chests (38/36, 135/138, 72/75, 41/30)
+(Requires Keine AND Aya)
+- 16 new characters, 2 new subs, 0 new mats, 17 locked chests (38/36, 135/138, 72/75, 44/30)
+(Requires 90 achievements)
+- 16 new characters, 2 new subs, 0 new mats, 18 locked chests (38/36, 135/138, 72/75, 45/30)
+
+Achievements (1 / 81) [+14]:
+- 007 Defeat Eirin
+(Requires using 2 souls, used to be 3) [+2]
+- 015 24 allies
+- 031 24 allies 300 BP
+(Requires using 10 owned souls AND 1 of Amber-Wave 1-A, 1-B, 2-A, used to required Keine) [+1]
+- 016 36 allies
+(Requires Nitori AND Suwako, used to require Keine and Amber keys) [+1]
+- 038 138 types of sub
+(Requires Mokou AND Kokoro AND Flandre) [+1]
+- 042 75 types of material
+(Requires 3 amber chests, used to be 5) [+1]
+- 081 30 locked treasures
+
+New Infinites (Main):
+(Requires Keine)
+- 076 Bearer of Poison [Eirin 28.8%]
+
+New Infinites (Sub):
+- 121 Ouroboros Loop [Nightmare Glimpsed From the Gap 0.2%]
+- 132 Fallen Angel's Drug [Twinkling Nightmare Warden 0.1%]
+(no longer requires Nitori or Alice)
+- 032 Immortal Salamander Scale [Infant Power Dragon Clone / Craft -> 15.8%]
+- 048 Yin-Yang Shift Stone [Stirring Power Clone / Craft -> 6.4%]
+(no longer requires Kasen shortcut miniboss)
+- 008 Master's Emblem [Emissary of the Sun 28.8%]
+- 127 Aleksander's Magic Meteor [Untouchable Holystone 1%]
+(no longer requires Yuugi shortcut miniboss)
+- 105 Manly Dragon Clothes [Infant Power Dragon 2.1%]
+(no longer requires Eirin shortcut miniboss)
+- 134 Hero's Sword [Detestable Brightblade 0.7%]
+(Requires shortcut miniboss)
+- 131 PhobosGrail [One Who Judges 2.1%]
+(Requires Nitori AND Suwako)
+- 130 Supreme Snake Oil [Craft]
+- 135 Shining Hellstar [Craft]
+- 136 Creation Gem [Craft]
+(Requires Nitori AND Suwako AND Keine)
+- 139 Crest of the Lunatic Moon [Craft]
+- 140 Rumors of Gensokyo's Saviors [Craft]
+
+New Infinites (Mat):
+- 009 Ochimizu Flask [Purelight Kedama 11.5%]
+- 013 Lattice Sunstone [Utopia Band 12.9%]
+- 022 Stormy Imperial Topaz [Holy Swarm Premonition 7.5%]
+- 053 Dragon's Whisker [Infant Power Dragon 17.2%]
+- 068 Baleful Benevolence [Masterless Ghostblade 11.5%]
+(no longer requires Kasen shortcut miniboss)
+- 032 Durable Diamond [Untouchable Holystone 23%]
+(no longer requires Sakuya shortcut miniboss)
+- 004 Titan Steel Ingot [Opal Elemental 10.8%]
+- 028 Holy Crystal Opal [Flowering Order 7.5%]
+(no longer requires any shortcut miniboss)
+- 016 Royal Blue Moonstone [Detestable Brightblade 7.2%]
+(Requires shortcut miniboss)
+- 079 Gensokyo Fragment [One Who Judges 5.7%]
+(Requires Keine)
+- 054 Dragon's Reverse Scale [Wingdrake of Power 14.4%]
+
+Improved Infinites (Sub):
+- 004 Hero Gep's Potion [Dayflower Fairy 7.5% -> 8.6%]
+- 006 Saviour Schnapps [Ideal-Embracing Maiden 10.8% -> 11.5%]
+- 024 Enigma Machine [Opal Elemental 0.3% -> 10.8%]
+- 034 Frozen Eye [Twinkling Nightmare Warden 5.4% -> 7.5%]
+- 040 Flowing Dress [Ideal-Embracing Maiden 5.7% -> 7.2%]
+- 043 Green Dream [Flowering Order 9% -> 15.8%]
+- 046 Bangle of the Star Realm [Twinkling Nightmare Warden 5.7% -> 8.6%]
+- 100 Temple Shooter Card [Utopia Team 1.1% -> 11.5%]
+- 102 Battle Dress [Utopia Band 1.4% -> 11.5%]
+- 103 Joy Capsule [Opal Elemental 0.7% -> 3.6%]
+- 115 Secret Red Shoulder Files [Purelight Kedama 0.1% -> 2.1%]
+- 116 Sun Shades [Sunlight Dancer 0.7% -> 1.8%]
+- 123 Leonid Progenitor [Opal Elemental 0.1% -> 0.4%]
+(no longer requires Eirin shortcut miniboss)
+- 110 True Sword of the Forest [Detestable Brightblade 6.8% -> 11.5%]
+(Requires Yuugi shortcut miniboss)
+- 105 Manly Dragon Clothes [Hellfire Cerberus 2.1% -> 3.6%]
+(Requires Sakuya shortcut miniboss)
+- 123 Leonid Progenitor [World-Swallowing Blackness 0.4% -> 2.1%]
+(Requires Eirin shortcut miniboss)
+- 127 Aleksander's Magic Meteor [Concept of Ruin 1% -> 2.1%]
+(Requires shortcut miniboss)
+- 116 Sun Shades [Sunken of the Shining Nightmare 1.8% -> 3.6%]
+- 128 Victory Cry [Lunacy of the Weak 0.1% -> 2.1%]
+- 129 Tear of Despair [Sunken of the Shining Nightmare 0.1% -> 0.7%]
+(Requires Keine)
+- 006 Saviour Schnapps [Sumireko Protector 11.5% -> 43.2%]
+- 092 Coveted Ice Sword [Eirin 15.8% -> 43.2%]
+- 100 Temple Shooter Card [Reimu 11.5% -> 14.4%]
+- 102 Battle Dress [Kasen 11.5% -> 14.4%]
+- 103 Joy Capsule [Reisen 3.6% -> 7.2%]
+- 105 Manly Dragon Clothes [Yuugi 3.6% -> 9%]
+- 108 Potion of Healing [Eirin 9% -> 14.4%]
+- 116 Sun Shades [Eirin 1.8% -> 3.6%]
+- 128 Victory Cry [Wingdrake of Power 0.1% -> 2.1%]
+
+Improved Infinites (Mat):
+- 007 Element Flask [Child of the Sun 14.4% -> 17.2%]
+- 008 Ether Flask [Dayflower Fairy 11.5% -> 13.6%]
+- 012 Star Sunstone [Utopia Band 86.4% -> 100%]
+- 024 Flowering Emerald [Flowering Order 7.2% -> 11.5%]
+- 027 Spirit Opal [Child of the Sun 10% -> 12.9%]
+- 028 Holy Crystal Opal [Crystalline Lens of the Apocalypse 7.5% -> 10.8%]
+- 031 Physical Zirconia [Stirring Power 12.9% -> 14.4%]
+- 040 Dream Tree Sap [Flowering Order 15.8% -> 17.2%]
+- 043 Large Feather [Dayflower Fairy 14.4% -> 16.2%]
+- 044 Monster Wing Accessory [Infant Power Dragon 6.4% -> 8.6%]
+- 046 Rainbow Insect Wing [Holy Swarm Premonition 8.6% -> 11.5%]
+- 048 Ancient Fish Scale [Ideal-Embracing Maiden 7.5% -> 12.9%]
+- 055 Celestial's Hagoromo [Utopia Team 21.6% -> 64.8%]
+- 058 Great Nightmare Weapon [Twinkling Nightmare Warden 5.7% -> 8.6%]
+- 060 Kedama Gem [Purelight Kedama 7.9% -> 10%]
+- 071 Determination Polycrystal [Utopia Team 63% -> 72%]
+(no longer requires Kasen shortcut miniboss)
+- 056 Angel Wing [Emissary of the Sun 36%]
+(no longer requires Eirin shortcut miniboss)
+- 015 Blue Moonstone [Detestable Brightblade 39.6% -> 50.4%]
+(Requires Yuugi shortcut miniboss)
+- 015 Blue Moonstone [Indolent Power 50.4% -> 54%]
+- 016 Royal Blue Moonstone [Indolent Power 7.2% -> 9%]
+- 040 Dream Tree Sap [Indolent Power 17.2% -> 43.2%]
+(Requires Sakuya shortcut miniboss)
+- 016 Royal Blue Moonstone [World-Swallowing Blackness 9% -> 18%]
+(Requires Eirin shortcut miniboss)
+- 016 Royal Blue Moonstone [Concept of Ruin 18% -> 19.8%]
+(Requires shortcut miniboss)
+- 016 Royal Blue Moonstone [One Who Judges 19.8% -> 21.6%]
+- 048 Ancient Fish Scale [Sunken of the Shining Nightmare 12.9% -> 23%]
+(Requires Keine)
+- 004 Titan Steel Ingot [Kogasa 10.8% -> 18%]
+- 016 Royal Blue Moonstone [Wingdrake of Power 9% -> 14.4%]
+- 024 Enigma Machine [Marisa 10.8% -> 43.2%]
+- 027 Spirit Opal [Reimu 12.9% -> 57.6%]
+(Requires Mokou)
+- 071 Determination Polycrystal [72% -> Remnant]
+
+=======================================================================
+=== Yukari - Fleeting Phantasmagoric Utopia 3F ===
+=======================================================================
+
 >< Reference
 
-- 008 Master's Emblem x2 [Amber-Wave1-D x2] (unfarmable until Kasen shortcut, ??? otherwise)
-- 032 Immortal Salamander Scale x2 [Amber-Wave1-D x2] (unfarmable until ???, cloneable by Marisa)
-- 048 Yin-Yang Shift Stone x2 [Amber-Wave1-E x2] (unfarmable until ???)
-- 121 Ouroboros Loop x1 [Amber-Wave2-F] (new until Marisa if Keine, ??? otherwise)
 - 126 Guiding Moonlight x1 [Amber-Wave3-F] (new/unfarmable until Sakuya midboss via craft, ??? otherwise)
-- 127 Aleksander's Magic Meteor x1 [Amber-Wave3-F] (new/unfarmable until Kasen shortcut, ??? otherwise)
-- 134 Hero's Sword x1 [Amber-Wave4-C] (new/unfarmable until Eirin shortcut, ??? otherwise)
-- 135 Shining Hellstar x1 [Amber-Wave4-C] (new until Sakuya shortcut if Nitori and Suwako via craft, ??? otherwise)
+- 135 Shining Hellstar x1 [Amber-Wave4-C] (new until Sakuya shortcut if Nitori and Suwako via craft, craftable by Byakuren if Suwako, ??? otherwise)
 
-- 013 Lattice Sunstone x5 [Amber-Wave2-D x5] (new until ???)
-- 016 Royal Blue Moonstone x5 [Amber-Wave2-D x5] (new/unfarmable until Kasen shortcut, ??? otherwise)
-- 079 Gensokyo Fragment x2 [Amber-Wave3-E x2] (new until ???)
-- 079 Gensokyo Fragment x5 [Amber-Wave4-E x5] (new until ???)
+- 079 Gensokyo Fragment x2 [Amber-Wave3-E x2] (new/unfarmable until Byakuren shortcut, ??? otherwise)
+- 079 Gensokyo Fragment x5 [Amber-Wave4-E x5] (new/unfarmable until Byakuren shortcut, ??? otherwise)
 - 080 Chaos Fragment x2 [Amber-Wave3-E x2] (new/unfarmable until Sakuya shortcut, ??? otherwise)
 
-- 007 Defeat Eirin
 - 008 Defeat Yukari
 - 009 Defeat Sumireko
 - 010 Defeat Moony
 - 017 48 allies
-- 042 75 types of material
 - 057 1 ally main rank 5
 
 (Requires Keine) [+3]
@@ -2297,15 +2572,18 @@ Improved Infinites (Mat):
 - 087 12 bestiary rewards
 - 088 36 bestiary rewards
 
-(Requires using 3 souls) [+2]
+(Requires using 2 souls) [+2]
 - 015 24 allies
 - 031 24 allies 300 BP
 
-(Requires Keine AND 5 of Amber-Wave 1-A, 1-B, 2-A, 3-A, 4-A) [+1]
+(Requires using 10 owned souls AND 1 of Amber-Wave 1-A, 1-B, 2-A) [+1]
 - 016 36 allies
 
-(Requires 5 amber chests) [+1]
-- 081 30 locked treasures
-
-(Requires Keine AND Nitori AND Suwako AND Amber-Wave4-E AND Amber-Wave3-F AND Amber-Wave4-C) [+1]
+(Requires Nitori AND Suwako) [+1]
 - 038 138 types of sub
+
+(Requires Mokou AND Kokoro AND Flandre) [+1]
+- 042 75 types of material
+
+(Requires 3 amber chests) [+1]
+- 081 30 locked treasures
