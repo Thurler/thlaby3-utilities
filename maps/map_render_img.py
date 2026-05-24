@@ -1598,10 +1598,59 @@ class Utopia2F(Floor):
 
 class Utopia3F(Floor):
   tiles = [
+    StairsDownCell(40, 77),
+    RelayCircleCell(40, 81),
+    HorizontalMovableTileCell(50, 84),
+    VerticalMovableTileCell(65, 80),
+    HorizontalMovableTileCell(60, 64),
+    WarpCell(40, 73, 40, 75),
+    WarpCell(40, 75, 40, 73),
+    EventCell(50, 74, ""),
+    RelayCircleCell(59, 74),
+    HorizontalMovableTileCell(61, 74),
+    HorizontalMovableTileCell(88, 82),
+    HorizontalMovableTileCell(88, 87),
+    HorizontalMovableTileCell(90, 89),
+    HorizontalMovableTileCell(98, 74),
+    HorizontalMovableTileCell(91, 66),
+    HorizontalMovableTileCell(90, 61),
+    HorizontalMovableTileCell(88, 59),
+    HorizontalMovableTileCell(98, 66),
+    HorizontalMovableTileCell(112, 82),
+    VerticalMovableTileCell(105, 81),
+    VerticalMovableTileCell(105, 67),
+    HorizontalMovableTileCell(103, 96),
+    VerticalMovableTileCell(89, 94),
+    HorizontalMovableTileCell(87, 96),
+    HorizontalMovableTileCell(77, 96),
+    VerticalMovableTileCell(105, 67),
+    HorizontalMovableTileCell(103, 52),
+    HorizontalMovableTileCell(87, 52),
+    MovableTileCell(79, 104),
+    VerticalMovableTileCell(78, 56),
+    EventCell(78, 48, ""),
+    RelayCircleCell(78, 44),
+    BossCell(78, 38, ""),
+    LockedTreasureCell(91, 74, ""),
+    LockedTreasureCell(44, 56, ""),
+    TreasureCell(89, 47, ""),
+    TreasureCell(110, 47, ""),
+    TreasureCell(66, 56, ""),
+    TreasureCell(55, 58, ""),
+    TreasureCell(123, 74, ""),
+    TreasureCell(136, 74, ""),
+    TreasureCell(45, 81, ""),
+    TreasureCell(55, 91, ""),
+    TreasureCell(44, 92, ""),
+    TreasureCell(66, 92, ""),
+    TreasureCell(78, 92, ""),
+    TreasureCell(89, 101, ""),
+    TreasureCell(110, 101, ""),
+    TreasureCell(78, 114, ""),
   ]
 
   def __init__(self):
-    super().__init__(8, 3, self.tiles)
+    super().__init__(8, 3, self.tiles, {"0": (0, 0, 0), "45": (55, 228, 255)})
 
 class GreatNightmare1F(Floor):
   tiles = [
@@ -1683,8 +1732,8 @@ pixels = map_img.load()
 # floor = Solitary2F()
 # floor = Solitary3F()
 # floor = Utopia1F()
-floor = Utopia2F()
-# floor = Utopia3F()
+# floor = Utopia2F()
+floor = Utopia3F()
 # floor = GreatNightmare1F()
 # floor = GreatNightmare2F()
 # floor = GreatNightmare3F()

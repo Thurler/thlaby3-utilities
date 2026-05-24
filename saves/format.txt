@@ -191,6 +191,7 @@ FLAG 145: New characters to save from nightmares cutscene (set to 1 after 144)
 FLAG 146: ???
 FLAG 147: ???
 FLAG 148: Back to town after re-recruiting Reisen, Yuugi, and Eirin cutscene
+FLAG 149: ??? (set to 1 after 8211)
 
 [...]
 
@@ -1048,12 +1049,45 @@ FLAG 8197: Treasure (?)
 FLAG 8198: Treasure (?)
 FLAG 8199: Treasure (?)
 
+> Fleeting Phantasmagoric Utopia 3F Relay Circles and Shortcuts
+
+FLAG 8200: 3F Relay unlock
+FLAG 8201: 3F Village Relay unlock
+FLAG 8202: 3F Inner Relay unlock
+FLAG 8209: Shortcut before village
+
 > Fleeting Phantasmagoric Utopia 3F Event Flags
 
-FLAG 8210: ??? (set to 1 after 8010)
-FLAG 8211: ??? (set to 1 after 8010)
-FLAG 8212: ??? (set to 1 after 8010)
-FLAG 8213: ??? (set to 1 after 8010)
+FLAG 8210: First visit cutscene (set to 1 after 8010)
+FLAG 8211: Remilia recruit cutscene (set to 1 after 8010) (50, 74)
+FLAG 8212: Yukari fight preparation cutscene (set to 1 after 8010) (78, 48)
+FLAG 8213: Yukari boss fight (set to 1 after 8010) (78, 38)
+
+> Fleeting Phantasmagoric Utopia 3F Treasure Flags
+
+FLAG 8284: Treasure after village (?)
+FLAG 8285: Treasure after village (?)
+FLAG 8286: Treasure after village (?)
+FLAG 8287: Treasure after village (?)
+FLAG 8288: Treasure after village (?)
+FLAG 8289: Treasure after village (
+  Glaive of Pain x1
+  Ouroboros Loop x1
+) (91, 74)
+FLAG 8290: Treasure after village (?)
+FLAG 8291: Treasure after village (?)
+FLAG 8292: Treasure after village (?)
+FLAG 8293: Treasure after village (?)
+FLAG 8294: Treasure before village (?)
+FLAG 8295: Treasure before village (
+  838861 Casino Coins x1
+  Joy Capsule x1
+  True Sword of the Forest x2
+) (44, 56)
+FLAG 8296: Treasure before village (?)
+FLAG 8297: Treasure before village (?)
+FLAG 8298: Treasure before village (?)
+FLAG 8299: Treasure after village (?)
 
 ===== PGD FILE =====
 

@@ -738,3 +738,31 @@
 (Star Sunstone x2) (50, 103)
 (Blue Moonstone x2) (100, 103)
 (Temple Shooter Card x1) (75, 105)
+
+=======================================================================
+===== Fleeting Phantasmagoric Utopia - 3F =====
+=======================================================================
+
+[Locked-4] (
+  838861 Casino Coins x1
+  Joy Capsule x1
+  True Sword of the Forest x2
+) (44, 56)
+[Locked-4] (
+  Glaive of Pain x1
+  Ouroboros Loop x1
+) (91, 74)
+(Extra Atelier Tools x1) (89, 47)
+(Book of Discipline x1) (110, 47)
+(Dream of Wisdom x1) (66, 56)
+(Manly Dragon Clothes x1) (55, 58)
+(Twinkling Golden Strawberry x1) (123, 74)
+(Dream Soul of the Paradise-Yearning x2) (136, 74)
+(Lockbox Key x1) (45, 81)
+(True Sword of the Forest x1) (55, 91)
+(Book of Guidance x1) (44, 92)
+(Star Sunstone x2) (66, 92)
+(Bangle of the Star Realm x1) (78, 92)
+(Battle Dress x1) (89, 101)
+(Blue Moonstone x2) (110, 101)
+(Make-or-Break EM Blade x1) (78, 114)
