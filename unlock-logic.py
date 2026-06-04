@@ -42,6 +42,7 @@ mats = [
   70, # Eirin with miniboss
   9, 13, 22, 53, 68, # Byakuren
   79, # Byakuren with miniboss
+  54, # Yukari
 ]
 breaks = [1, 2, 3, 4, 5, 6, 7, 8] # Cirno
 specs = [

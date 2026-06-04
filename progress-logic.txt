@@ -2445,16 +2445,15 @@ New Infinites (Sub):
 - 140 Rumors of Gensokyo's Saviors [Craft]
 
 New Infinites (Mat):
+- 004 Titan Steel Ingot [Opal Elemental 10.8%]
 - 009 Ochimizu Flask [Purelight Kedama 11.5%]
 - 013 Lattice Sunstone [Utopia Band 12.9%]
 - 022 Stormy Imperial Topaz [Holy Swarm Premonition 7.5%]
+- 028 Holy Crystal Opal [Flowering Order 7.5%]
 - 053 Dragon's Whisker [Infant Power Dragon 17.2%]
 - 068 Baleful Benevolence [Masterless Ghostblade 11.5%]
 (no longer requires Kasen shortcut miniboss)
 - 032 Durable Diamond [Untouchable Holystone 23%]
-(no longer requires Sakuya shortcut miniboss)
-- 004 Titan Steel Ingot [Opal Elemental 10.8%]
-- 028 Holy Crystal Opal [Flowering Order 7.5%]
 (no longer requires any shortcut miniboss)
 - 016 Royal Blue Moonstone [Detestable Brightblade 7.2%]
 (Requires shortcut miniboss)
@@ -2543,6 +2542,170 @@ Improved Infinites (Mat):
 === Yukari - Fleeting Phantasmagoric Utopia 3F ===
 =======================================================================
 
+Characters: Byakuren / Remilia
+
+Dream Souls (Suffering x3) [+1 Amber-Wave1-A]:
+- No change, all can be recruited
+
+Dream Souls (Fragile x2) [+1 Amber-Wave1-B]:
+- No change, all can be recruited
+
+Dream Souls (Unforgiven x2) [+1 Amber-Wave2-A] [+1 Keine]:
+- No change, all can be recruited
+
+Dream Souls (Solitude x2) [+1 Amber-Wave3-A]:
+- No change, all can be recruited
+
+Dream Souls (Paradise x4) [+2 Amber-Wave4-A]:
+- No change, all can be recruited
+
+Renko spells:
+- Ultra Sutra Scroll & Demonkind Sutra Scroll
+(no longer requires Keine)
+- Dragon God's Divine Protection
+
+Awakenings:
+- 087 Total Prevention x1 [Byakuren 7.2%]
+(Requires Keine)
+- 084 Bearer of Calamity x1 [Archive-FPU-3F-h]
+(
+  Requires 2 points out of 12 below:
+    - (3) Keine
+    - (3) Nitori
+    - (2) Aya
+    - (1) 1 amber chest
+    - (1) Nitori and Suwako, or Keine and 2 of Amber-Wave 3-F, 4-C
+    - (1) 2 of Mokou, Kokoro, Flandre
+    - (1) Use 10 owned souls
+)
+- 075 Embodiment of All [85 achievements] (update)
+(Requires Nitori)
+- Byakuren, Remilia can reach level 4
+
+Subequips:
+- 046 Bangle of the Star Realm x1 [Chest]
+- 098 Twinkling Golden Strawberry x1 [Chest]
+- 099 Make-or-Break EM Blade x2 [Chest, Byakuren 43.2%]
+- 101 838861 Casino Coins x1 [Locked Chest AB - 4]
+- 102 Battle Dress x1 [Chest]
+- 103 Joy Capsule x1 [Locked Chest AB - 4]
+- 105 Manly Dragon Clothes x1 [Chest]
+- 110 True Sword of the Forest x3 [Chest, Locked Chest AB x2 - 4]
+- 111 Defense Staff x1 [Byakuren 14.4%]
+- 112 Glaive of Pain x1 [Locked Chest AC - 4]
+- 121 Ouroboros Loop x1 [Locked Chest AC - 4]
+- 122 Mythical Cluster Rocket Rail x1 [Byakuren 3.6%]
+(Requires Keine)
+- 110 True Sword of the Forest x1 [Archive-FPU-3F-F]
+- 130 Supreme Snake Oil x1 [Archive-FPU-All]
+
+Materials:
+- 012 Star Sunstone x2 [Chest x2]
+- 015 Blue Moonstone x2 [Chest x2]
+(
+  Requires 12 points out of 12 below:
+    - (3) Keine
+    - (3) Nitori
+    - (2) Aya
+    - (1) 1 amber chest
+    - (1) Nitori and Suwako, or Keine and 2 of Amber-Wave 3-F, 4-C
+    - (1) 2 of Mokou, Kokoro, Flandre
+    - (1) Use 10 owned souls
+)
+- Gensokyo Fragment x3 [95 achievements x3] (update)
+
+Specials:
+- Lockbox Key x1 [Chest]
+- Dream Soul of the Paradise-Yearning x2 [Chest x2]
+- Dream of Wisdom x1 [Chest]
+- Book of Guidance x1 [Chest]
+- Book of Discipline x1 [Chest]
+- Extra Atelier Tools x1 [Chest]
+(Requires Aya)
+- Extra Atelier Tools x1 [Bestiary-Horde15]
+(Requires Aya, no longer requires Keine)
+- Dream of Energy x3 [Bestiary-Rare19 x3]
+(Requires Keine)
+- Dream Amber Key x1 [Lunatic-14]
+(
+  Requires 7 points out of 12 below:
+    - (3) Keine
+    - (3) Nitori
+    - (2) Aya
+    - (1) 1 amber chest
+    - (1) Nitori and Suwako, or Keine and 2 of Amber-Wave 3-F, 4-C
+    - (1) 2 of Mokou, Kokoro, Flandre
+    - (1) Use 10 owned souls
+)
+- Dream Amber Key x1 [90 achievements] (update)
+
+Dream Amber chests:
+- 14 new characters, 0 new subs, 0 new mats, 8 locked chests (38/36, 133/138, 73/75, 37/30)
+  - 1 new character (Unforgiven if Keine)
+  - 1 new character (Suika if Alice)
+  - 1 new character (Kaguya if Iku)
+  - 3 new subequip if Keine (120, 130, 139)
+  - 6 new subequip if Nitori and Suwako (Craft 126, 130, 135, 136, 139, 140)
+    - 1 redundant with wave 3
+    - 1 redundant with wave 4
+    - 2 redundant with Keine
+  - 3 new material (Remnants if Mokou/Kokoro/Flandre)
+(Requires Aya)
+- 15 new characters, 0 new subs, 0 new mats, 11 locked chests (39/36, 133/138, 73/75, 40/30)
+- Can open every non-obsolete chest (9 required)
+(Requires Keine)
+- 17 new characters, 2 new subs, 0 new mats, 15 locked chests (41/36, 135/138, 73/75, 44/30)
+(Requires Keine AND Aya)
+- 17 new characters, 2 new subs, 0 new mats, 18 locked chests (41/36, 135/138, 73/75, 47/30)
+(Requires 90 achievements)
+- 17 new characters, 2 new subs, 0 new mats, 19 locked chests (41/36, 135/138, 73/75, 48/30)
+
+Achievements (2 / 83) [+12]:
+- 015 24 allies
+- 031 24 allies 300 BP
+(Requires using 10 owned souls, used to require keys) [+1]
+- 016 36 allies
+(Requires Nitori AND Suwako, OR Keine AND 2 of Amber-Wave 3-F, 4-C) [+1]
+- 038 138 types of sub
+(Requires 2 of Mokou, Kokoro, Flandre, used to require all) [+1]
+- 042 75 types of material
+(Requires 1 amber chest, used to be 3) [+1]
+- 081 30 locked treasures
+
+New Infinites (Main):
+(Requires Keine)
+- 087 Total Prevention [Byakuren 7.2%]
+
+New Infinites (Sub):
+(Requires Nitori AND Suwako)
+- 139 Crest of the Lunatic Moon [Craft]
+- 140 Rumors of Gensokyo's Saviors [Craft]
+
+New Infinites (Mat):
+(no longer requires Keine)
+- 054 Dragon's Reverse Scale [Utopia Squad 21.6%]
+
+Improved Infinites (Sub):
+- 103 Joy Capsule [Utopia Squad 3.6% -> 11.5%]
+(no longer requires Keine)
+- 128 Victory Cry [Wingdrake of Power 0.1% -> 2.1%]
+(Requires Keine)
+- 099 Make-or-Break EM Blade [Byakuren 6.9% -> 43.2%]
+- 111 Defense Staff [Byakuren 6.9% -> 14.4%]
+
+Improved Infinites (Mat):
+- 003 Damascus Steel Ingot [Ideal Swarmling 12.9% -> 15.8%]
+- 013 Lattice Sunstone [Utopia Squad 12.9% -> 17.2%]
+- 044 Monster Wing Accessory [Ideal Swarmling 8.6% -> 11.5%]
+(no longer requires Keine)
+- 016 Royal Blue Moonstone [Wingdrake of Power 7.2% -> 14.4%]
+(Requires Sakuya shortcut miniboss)
+- 016 Royal Blue Moonstone [World-Swallowing Blackness 14.4% -> 18%]
+(Requires Eirin shortcut miniboss)
+- 016 Royal Blue Moonstone [Concept of Ruin 18% -> 19.8%]
+(Requires shortcut miniboss)
+- 016 Royal Blue Moonstone [One Who Judges 19.8% -> 21.6%]
+
 >< Reference
 
 - 126 Guiding Moonlight x1 [Amber-Wave3-F] (new/unfarmable until Sakuya midboss via craft, ??? otherwise)
@@ -2572,18 +2735,14 @@ Improved Infinites (Mat):
 - 087 12 bestiary rewards
 - 088 36 bestiary rewards
 
-(Requires using 2 souls) [+2]
-- 015 24 allies
-- 031 24 allies 300 BP
-
-(Requires using 10 owned souls AND 1 of Amber-Wave 1-A, 1-B, 2-A) [+1]
+(Requires using 10 owned souls) [+1]
 - 016 36 allies
 
-(Requires Nitori AND Suwako) [+1]
+(Requires Nitori AND Suwako, OR Keine AND 2 of Amber-Wave 3-F, 4-C) [+1]
 - 038 138 types of sub
 
-(Requires Mokou AND Kokoro AND Flandre) [+1]
+(Requires 2 of Mokou, Kokoro, Flandre) [+1]
 - 042 75 types of material
 
-(Requires 3 amber chests) [+1]
+(Requires 1 amber chest) [+1]
 - 081 30 locked treasures
