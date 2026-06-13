@@ -930,6 +930,7 @@ class Fragile2F(Floor):
     SwampRockCell(90, 69),
     SwampRockCell(89, 70),
     GreenOrbCell(93, 70),
+    LockedTreasureCell(97, 66, ""),
     TreasureCell(87, 45, ""),
     TreasureCell(107, 56, ""),
     TreasureCell(73, 58, ""),
