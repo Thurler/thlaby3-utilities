@@ -1349,7 +1349,7 @@ Awakenings:
     - (2) Keine or Aya and Use 10 souls
     - (1) Keine and Aya and 13 amber chests
 )
-- 075 Embodiment of All [85 achievements]
+- 075 Embodiment of All x1 [85 achievements]
 (Requires Nitori)
 - Every character except Mystia can reach level 3
 - Renko, Meiling, Nitori, Doremy, Chen, Hecatia, Youmu, Rin, Tenshi, Satori can reach level 4
@@ -1576,7 +1576,7 @@ Awakenings:
     - (2) Use 8 souls
     - (1) Keine or Aya and 10 amber chests
 )
-- 075 Embodiment of All [85 achievements] (update)
+- 075 Embodiment of All x1 [85 achievements] (update)
 (Requires Nitori)
 - Kogasa can reach level 4
 - Sanae can reach level 4 using limited Ochimizu Flask
@@ -1708,7 +1708,7 @@ Awakenings:
     - (2) Use 7 souls
     - (1) Keine or Aya and 10 amber chests
 )
-- 075 Embodiment of All [85 achievements] (update)
+- 075 Embodiment of All x1 [85 achievements] (update)
 (Requires Nitori)
 - Reisen can reach level 4 using limited Ochimizu Flask
 
@@ -1804,7 +1804,7 @@ Awakenings:
     - (1) Keine or Aya and 8 amber chests
     - (1) Keine and Nitori and Suwako and Amber-Wave4-E
 )
-- 075 Embodiment of All [85 achievements] (update)
+- 075 Embodiment of All x1 [85 achievements] (update)
 (Requires Nitori)
 - Kasen can reach level 1
 
@@ -1981,7 +1981,7 @@ Awakenings:
     - (1) Keine or Aya and 8 amber chests
     - (1) Keine and Nitori and Suwako and Amber-Wave4-E and Amber-Wave3-F and Amber-Wave4-C
 )
-- 075 Embodiment of All [85 achievements] (update)
+- 075 Embodiment of All x1 [85 achievements] (update)
 (Requires Nitori)
 - Yuugi can reach level 4
 (Requires Nitori AND Alice)
@@ -2105,7 +2105,7 @@ Awakenings:
     - (1) Keine and 5 of Amber-Wave 1-A, 1-B, 2-A, 3-A, 4-A
     - (1) Keine and Nitori and Suwako and Amber-Wave4-E and Amber-Wave3-F and Amber-Wave4-C
 )
-- 075 Embodiment of All [85 achievements] (update)
+- 075 Embodiment of All x1 [85 achievements] (update)
 (Requires Nitori)
 - Sakuya can reach level 4
 - Yuyuko can reach level 4 using limited Ochimizu Flask
@@ -2305,7 +2305,7 @@ Awakenings:
     - (1) Mokou and Kokoro and Flandre
     - (1) Use 10 owned souls and 1 of Amber-Wave 1-A, 1-B, 2-A
 )
-- 075 Embodiment of All [85 achievements] (update)
+- 075 Embodiment of All x1 [85 achievements] (update)
 (Requires Nitori)
 - Aya, Kasen, Mystia, Eirin, Kaguya can reach level 4
 - Characters that needed Ochimizu Flask to reach level 4 are no longer limited
@@ -2578,7 +2578,7 @@ Awakenings:
     - (1) 2 of Mokou, Kokoro, Flandre
     - (1) Use 10 owned souls
 )
-- 075 Embodiment of All [85 achievements] (update)
+- 075 Embodiment of All x1 [85 achievements] (update)
 (Requires Nitori)
 - Byakuren, Remilia can reach level 4
 
