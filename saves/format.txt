@@ -192,6 +192,8 @@ FLAG 146: ???
 FLAG 147: ???
 FLAG 148: Back to town after re-recruiting Reisen, Yuugi, and Eirin cutscene
 FLAG 149: ??? (set to 1 after 8211)
+FLAG 150: Back to town after re-recruiting Yukari cutscene (set to 1 after 8213)
+FLAG 151: Party talks in lounge cutscene (set to 1 after 9011)
 
 [...]
 
@@ -1070,7 +1072,7 @@ FLAG 8285: Treasure after village (?)
 FLAG 8286: Treasure after village (?)
 FLAG 8287: Treasure after village (?)
 FLAG 8288: Treasure after village (?)
-FLAG 8289: Treasure after village (
+FLAG 8289: Locked Treasure (
   Glaive of Pain x1
   Ouroboros Loop x1
 ) (91, 74)
@@ -1079,7 +1081,7 @@ FLAG 8291: Treasure after village (?)
 FLAG 8292: Treasure after village (?)
 FLAG 8293: Treasure after village (?)
 FLAG 8294: Treasure before village (?)
-FLAG 8295: Treasure before village (
+FLAG 8295: Locked Treasure (
   838861 Casino Coins x1
   Joy Capsule x1
   True Sword of the Forest x2
@@ -1088,6 +1090,67 @@ FLAG 8296: Treasure before village (?)
 FLAG 8297: Treasure before village (?)
 FLAG 8298: Treasure before village (?)
 FLAG 8299: Treasure after village (?)
+
+> Great Nightmare of Phantasmagoria 1F Relay Circles and Shortcuts
+
+FLAG 9006: Shortcut after Sagume recruit (?)
+FLAG 9008: Shortcut after Sagume recruit (?)
+FLAG 9009: Shortcut before Sagume recruit (84, 75)
+
+> Great Nightmare of Phantasmagoria 1F Event Flags
+
+FLAG 9010: First visit cutscene (set to 1 after 150)
+FLAG 9011: Sagume recruit cutscene (set to 1 after 9010) (88, 75)
+FLAG 9012: ???
+
+> Great Nightmare of Phantasmagoria 1F Treasure Flags
+
+FLAG 9072: Treasure before Sagume (?)
+FLAG 9073: Treasure before Sagume (?)
+FLAG 9074: Treasure before Sagume (?)
+FLAG 9075: Treasure before Sagume (?)
+FLAG 9076: Treasure before Sagume (?)
+FLAG 9077: Treasure before Sagume (?)
+FLAG 9078: Treasure before Sagume (?)
+FLAG 9079: Treasure before Sagume (?)
+FLAG 9080: Treasure before Sagume (?)
+FLAG 9081: Locked Treasure (Chaos Fragment x5) (101, 53)
+FLAG 9082: Treasure before Sagume (?)
+FLAG 9083: Treasure before Sagume (?)
+FLAG 9084: Treasure before Sagume (?)
+FLAG 9085: Treasure after Sagume (?)
+FLAG 9086: Treasure after Sagume (?)
+FLAG 9087: Treasure after Sagume (?)
+FLAG 9088: Locked Treasure (
+  Guiding Moonlight x1
+  Leonid Progenitor x1
+) (98, 98)
+FLAG 9089: Treasure after Sagume (?)
+FLAG 9090: Treasure after Sagume (?)
+FLAG 9091: Treasure after Sagume (?)
+FLAG 9092: Treasure after Sagume (?)
+FLAG 9093: Treasure after Sagume (?)
+FLAG 9094: Treasure after Sagume (?)
+FLAG 9095: Treasure after Sagume (?)
+FLAG 9096: Treasure after Sagume (?)
+FLAG 9097: Treasure after Sagume (?)
+FLAG 9098: Treasure after Sagume (?)
+FLAG 9099: Treasure after Sagume (?)
+
+> Great Nightmare of Phantasmagoria 2F Event Flags
+
+FLAG 9110: ???
+FLAG 9111: ???
+
+> Great Nightmare of Phantasmagoria 3F Event Flags
+
+FLAG 9210: ???
+FLAG 9211: ???
+
+> Great Nightmare of Phantasmagoria 4F Event Flags
+
+FLAG 9310: ???
+FLAG 9311: ???
 
 ===== PGD FILE =====
 
@@ -1130,6 +1193,40 @@ Money held caps at 100 quadrillion - 1
 0x4e28 ~ 0x4e77 - equipped break items (4 bytes per item, 20 slots, 80 total) (ID = [700 + item id] * 10 + 1) (e.g.: Fruit Basket is ID 61, value is [700 + 61] * 10 + 1 = 7611)
 0x4e78 ~ 0x4f17 - ??? 40 slots of something (4 bytes each, 160 total)
 0x4f18 ~ 0x5237 - ??? 200 slots of something (4 bytes each, 800 total)
+  4f1f 1 after dream soul tutorial
+  4f23 1 after dream soul tutorial
+  4f27 1 after dream soul tutorial
+  4f2b 1 after dream soul tutorial
+  4f2f 1 after dream soul tutorial
+  4f33 1 after dream soul tutorial
+  4f37 1 after marisa boss fight
+  4f3b 1 after reimu boss fight
+  4f3f 1 after kogasa boss fight
+  4f43 1 after reisen boss fight
+  4f47 1 after kasen boss fight
+  4f4b 1 after yuugi boss fight
+  4f4f 1 after sakuya boss fight
+  4f53 1 after eirin boss fight
+  4f57 1 after byakuren boss fight
+  4f5b 1 after yukari boss fight
+  4f7f 1 after dream soul tutorial
+  4f83 1 after meiling awake
+  4f87 1 after meiling awake
+  4f8b 1 after meiling awake
+  4f8f 1 after meiling awake
+  4f93 1 before reimu boss fight
+  4f97 1 before reimu boss fight
+  4f9b 1 after unforgiven intro
+  4f9f 1 after unforgiven intro
+  4fa3 1 after unforgiven intro
+  4fa7 1 after solitude treasures
+  4fab 1 before kogasa boss fight
+  4faf 1 before eirin boss fight
+  4fb3 1 after solitude intro
+  4fb7 1 before byakuren boss fight
+  4fbb 1 before yukari boss fight
+  4fbf 1 before jigokudani boss fight
+  4fc3 1 before jigokudani boss fight
 0x5238 ~ 0x525f - renko equipped spells (4 bytes per spell, 10 slots, 40 total) (value = spell ID as seen in Spell.tsv, in practice 1301~1346)
 0x5260 ~ 0x5263 - number of break item crafts (4 bytes)
 0x5264 ~ 0x5267 - number of times fled from battle (4 bytes)
