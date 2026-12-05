@@ -1094,6 +1094,7 @@ FLAG 8299: Treasure after village (?)
 > Great Nightmare of Phantasmagoria 1F Relay Circles and Shortcuts
 
 FLAG 9006: Shortcut after Sagume recruit (?)
+FLAG 9007: Shortcut before Jigokudani fight (75, 84)
 FLAG 9008: Shortcut after Sagume recruit (?)
 FLAG 9009: Shortcut before Sagume recruit (84, 75)
 
