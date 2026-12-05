@@ -766,3 +766,44 @@
 (Battle Dress x1) (89, 101)
 (Blue Moonstone x2) (110, 101)
 (Make-or-Break EM Blade x1) (78, 114)
+
+=======================================================================
+===== Great Nightmare of Phantasmagoria - 1F =====
+=======================================================================
+
+> Pre-Sagume
+
+[Locked-5] (Chaos Fragment x5) (101, 53)
+(Master's Emblem x1) (40, 40)
+(Phoenix's Arm x3) (110, 40)
+(Lion's Pride x1) (75, 43)
+(Sword, Sorcery & Smokepowder Barrel x3) (75, 47)
+(Star Sunstone x2) (94, 47)
+(Last Leaf x5) (50, 50)
+(Dwarven Axe x1) (55, 55)
+(Dream of Energy x1) (41, 58)
+(Dragon's Breath x1) (91, 59)
+(Book of Discipline x1) (53, 66)
+(Dream of Sorcery x1) (75, 66)
+(Illegal LAN-Connected Yakuza Gun x3) (97, 66)
+
+> Post-Sagume
+
+[Locked-5] (
+  Guiding Moonlight x1
+  Leonid Progenitor x1
+) (98, 98)
+(Secret Red Shoulder Files x1) (105, 73)
+(Getitup! x1) (44, 85)
+(Dragon's Breath x1) (88, 88)
+(Blue Moonstone x2) (61, 89)
+(Lockbox Key x1) (75, 90)
+(Determination Monocrystal x1) (105, 91)
+(Book of Guidance x1) (47, 96)
+(Gensokyo Fragment x1) (52, 98)
+(Extra Atelier Tools x1) (59, 100)
+(Love Machine 3322 x1) (54, 103)
+(Wolfram Steel Ingot x2) (83, 105)
+(Ouroboros Loop x1) (75, 107)
+(Chaos Fragment x1) (40, 110)
+(Manly Dragon Clothes x1) (110, 110)
