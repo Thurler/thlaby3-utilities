@@ -2786,6 +2786,7 @@ Specials:
 - Extra Atelier Tools x1 [Chest]
 - Determination Monocrystal x1 [Chest]
 (Requires Keine)
+- Divine Vessel x1 [Chest]
 - Explorer's Helmet x1 [Lunatic-15]
 (Requires Aya)
 - Single-Minded Studier's Set x1 [Bestiary-Reg17]
