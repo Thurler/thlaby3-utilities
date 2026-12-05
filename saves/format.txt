@@ -194,6 +194,7 @@ FLAG 148: Back to town after re-recruiting Reisen, Yuugi, and Eirin cutscene
 FLAG 149: ??? (set to 1 after 8211)
 FLAG 150: Back to town after re-recruiting Yukari cutscene (set to 1 after 8213)
 FLAG 151: Party talks in lounge cutscene (set to 1 after 9011)
+FLAG 152: Kanako and party talk in lounge cutscene (set to 1 after 9012)
 
 [...]
 
@@ -1102,7 +1103,7 @@ FLAG 9009: Shortcut before Sagume recruit (84, 75)
 
 FLAG 9010: First visit cutscene (set to 1 after 150)
 FLAG 9011: Sagume recruit cutscene (set to 1 after 9010) (88, 75)
-FLAG 9012: ???
+FLAG 9012: Jigokudani boss fight (set to 1 after 9010) (80, 86)
 
 > Great Nightmare of Phantasmagoria 1F Treasure Flags
 
