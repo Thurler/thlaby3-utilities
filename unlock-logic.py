@@ -21,6 +21,7 @@ subs = [
   134, # Eirin with miniboss
   32, 48, 121, 132, # Byakuren
   131, # Byakuren with miniboss
+  130, # Jigokudani
 ]
 mats = [
   1, 6, 14, 23, 33, 39, 41, 45, 59, # Cirno
@@ -43,6 +44,7 @@ mats = [
   9, 13, 22, 53, 68, # Byakuren
   79, # Byakuren with miniboss
   54, # Yukari
+  36, # Jigokudani
 ]
 breaks = [1, 2, 3, 4, 5, 6, 7, 8] # Cirno
 specs = [
