@@ -807,3 +807,46 @@
 (Ouroboros Loop x1) (75, 107)
 (Chaos Fragment x1) (40, 110)
 (Manly Dragon Clothes x1) (110, 110)
+
+=======================================================================
+===== Great Nightmare of Phantasmagoria - 2F =====
+=======================================================================
+
+[Locked-5] (Determination Monocrystal x12) (102, 48)
+[Locked-5] (
+  Supreme Snake Oil x1
+  Mythical Cluster Rocket Rail x1
+) (94, 115)
+(Book of Beginnings x1) (48, 23)
+(Whirlwind Mixer Blade x1) (75, 25)
+(Star Sunstone x2) (86, 27)
+(Blue Moonstone x2) (102, 27)
+(Dream of Illusions x1) (117, 33)
+(Dream Tree Sap x4) (56, 36)
+(Book of Discipline x1) (39, 39)
+(Heavy EM Worm Cannon x1) (86, 43)
+(Tokyo Metronome x1) (27, 44)
+(Determination Monocrystal x1) (19, 56)
+(Enigma Machine x5) (39, 64)
+(Temple Shooter Card x1) (123, 68)
+(Joy Capsule x1) (35, 72)
+(Leonid Progenitor x1) (26, 75)
+(23400 Sen) (71, 75)
+(Lockbox Key x1) (120, 75)
+(Chaos Fragment x1) (126, 75)
+(Dream of Vitality x1) (123, 82)
+(Determination Monocrystal x1) (23, 86)
+(Stormy Imperial Topaz x4) (115, 94)
+(Oni Panties x5) (35, 95)
+(Momijihime x5) (99, 99)
+(Illegally Modified Stun Gun x1) (121, 100)
+(Dwarven Axe x1) (23, 102)
+(Gensokyo Fragment x1) (105, 105)
+(Amrita Flask x2) (40, 110)
+(21200 Sen) (114, 114)
+(Big Kedama Mustache x3) (82, 123)
+(Double-Edged Spatha x1) (27, 124)
+(Twinkling Golden Strawberry x1) (56, 124)
+(Battle Dress x1) (102, 127)
+(Juicy Queenbeet x1) (48, 128)
+(Ninja Palm x5) (64, 128)

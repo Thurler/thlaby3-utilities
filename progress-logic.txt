@@ -696,7 +696,7 @@ Subequips (Dream Amber):
 Materials (Dream Amber):
 - 071 Determination Polycrystal x40 [Amber-Wave3-D x40]
 - 074 Despair Crystal x20 [Amber-Wave3-D x20]
-- 079 Gensokyo Fragment x2 [Amber-Wave3-E x2] (new/unfarmable until Byakuren shortcut, ??? otherwise)
+- 079 Gensokyo Fragment x2 [Amber-Wave3-E x2] (new/unfarmable until Byakuren shortcut, otherwise new until Jigokudani, unfarmable until Tower of Babel)
 - 080 Chaos Fragment x2 [Amber-Wave3-E x2] (new/unfarmable until Sakuya shortcut, otherwise new/unfarmable until Jigokudani)
 
 Specials (Dream Amber):
@@ -1429,7 +1429,7 @@ Subequips (Dream Amber):
 Materials (Dream Amber):
 - 072 Determination Monocrystal x30 [Amber-Wave4-D x30]
 - 075 Hope Crystal x30 [Amber-Wave4-D x30]
-- 079 Gensokyo Fragment x5 [Amber-Wave4-E x5] (new/unfarmable until Byakuren shortcut, ??? otherwise)
+- 079 Gensokyo Fragment x5 [Amber-Wave4-E x5] (new/unfarmable until Byakuren shortcut, otherwise new until Jigokudani, unfarmable until Tower of Babel)
 - 080 Chaos Fragment x5 [Amber-Wave4-F x5]
 
 Specials (Dream Amber):
@@ -2779,9 +2779,9 @@ Materials:
 
 Specials:
 - Lockbox Key x1 [Chest]
-- Dream of Energy x1 [Chest x1]
-- Dream of Sorcery x1 [Chest x1]
-- Book of Discipline x1 [Chest x1]
+- Dream of Energy x1 [Chest]
+- Dream of Sorcery x1 [Chest]
+- Book of Discipline x1 [Chest]
 - Book of Guidance x1 [Chest]
 - Extra Atelier Tools x1 [Chest]
 - Determination Monocrystal x1 [Chest]
@@ -2826,6 +2826,12 @@ Achievements (4 / 87) [+10]:
 - 033 15 boss refights
 - 042 75 types of material
 - 081 30 locked treasures
+(Requires Nitori) [+1]
+- 057 1 ally main rank 5
+(Requires using 8 owned souls, used to require 10) [+1]
+- 016 36 allies
+(Requires Nitori AND Suwako, OR Keine AND Amber-Wave 4-C, used to need a 2nd treasure) [+1]
+- 038 138 types of sub
 
 New Infinites (Main):
 (Requires Keine)
@@ -2866,7 +2872,7 @@ Improved Infinites (Mat):
 - 004 Titan Steel Ingot [Onyx Elemental 10.8% -> 14.4%]
 - 008 Ether Flask [Nobody Wishing to Be Somebody 13.6% -> 17.2%]
 - 013 Lattice Sunstone [Great Labyrinth Team 17.2% -> 21.6%]
-- 015 Blue Moonstone [aaaaaa 50.4% -> 59.4%]
+- 015 Blue Moonstone [Despairing Nobodies 50.4% -> 59.4%]
 - 026 Occult Ametrine [Symbol of Atrocity 8.6% -> 11.5%]
 - 029 Dark Onyx [Purple Ruin Fairy 13.8% -> 15.8%]
 - 033 Old Coin Purse [Symbol of Falsehood 13.6% -> 21.6%]
@@ -2900,7 +2906,7 @@ Improved Infinites (Spec):
 === Tower of Babel - Great Nightmare of Phantasmagoria 2F ===
 =======================================================================
 
-Characters:
+Characters: Kanako
 
 Dream Souls (Suffering x3) [+1 Amber-Wave1-A]:
 - No change, all can be recruited
@@ -2918,32 +2924,112 @@ Dream Souls (Paradise x4) [+2 Amber-Wave4-A]:
 - No change, all can be recruited
 
 Renko spells:
+- Soul-Eating Mist
 
 Awakenings:
+- 033 Hand of Fire x1 [Jigokudani 28.8%]
 (Requires Keine)
 - 029 Battle Talent x1 [Archive-GNoP-2F]
+(Requires Nitori)
+- Kanako can reach level 4
+- Kanako can reach level 5 using limited Wolfram Steel Ingot
+- Renko, Maribel, Alice, Patchy, Keine, Yukari, Marisa, Koishi, Ran, Sanae, Junko, Rumia, Reisen, Rin, Eirin, Iku, Yuyuko, Satori, Utsuho, Kaguya, Sagume can reach level 5 using limited Amrita Flask
 
 Subequips:
+- 012 Tokyo Metronome x1 [Chest]
+- 024 Enigma Machine x5 [Chest x5]
+- 054 Illegally Modified Stun Gun x1 [Chest]
+- 055 Dwarven Axe x1 [Chest]
+- 077 Momijihime x5 [Chest x5]
+- 079 Ninja Palm x5 [Chest x5]
+- 098 Twinkling Golden Strawberry x1 [Chest]
+- 100 Temple Shooter Card x1 [Chest]
+- 102 Battle Dress x1 [Chest]
+- 103 Joy Capsule x1 [Chest]
+- 106 Whirlwind Mixer Blade x1 [Chest]
+- 107 Heavy EM Worm Cannon x1 [Chest]
+- 112 Glaive of Pain x1 [Jigokudani 18%]
+- 113 Double-Edged Spatha x1 [Chest]
+- 120 Juicy Queenbeet x1 [Chest]
+- 122 Mythical Cluster Rocket Rail x1 [Locked Chest AG - 5]
+- 123 Leonid Progenitor x1 [Chest]
+- 124 Death God's Rocket Launcher x1 [Jigokudani 3.6%]
+- 130 Supreme Snake Oil x1 [Locked Chest AG - 5]
+(Requires Aya)
+- 121 Ouroboros Loop x1 [Bestiary-Reg18]
 
 Materials:
+- 010 Amrita Flask x2 [Chest x2]
+- 012 Star Sunstone x2 [Chest x2]
+- 015 Blue Moonstone x2 [Chest x2]
+- 018 Sweltering Star Ruby x1 [Jigokudani 57.6%]
+- 022 Stormy Imperial Topaz x4 [Chest x4]
+- 040 Dream Tree Sap x4 [Chest x4]
+- 051 Oni Panties x5 [Chest x5]
+- 059 Big Kedama Mustache x3 [Chest x3]
+- 072 Determination Monocrystal x14 [Chest, Chest, Locked Chest AF x12 - 5]
+- 079 Gensokyo Fragment x1 [Chest]
+- 080 Chaos Fragment x1 [Chest]
 (Requires Keine)
 - 080 Chaos Fragment x1 [Archive-GNoP-2F-h]
 
 Specials:
+- Lockbox Key x1 [Chest]
+- Dream of Vitality x1 [Chest]
+- Dream of Illusions x1 [Chest]
+- Book of Beginnings x1 [Chest]
+- Book of Discipline x1 [Chest]
 (Requires Keine)
 - Dream Amber Key x1 [Lunatic-16]
+(Requires Aya)
+- Dream Amber Key x1 [Bestiary-Rare20]
+- Money Tree Koban x1 [Bestiary-Horde17]
 
 Dream Amber chests:
+- 14 new characters, 0 new subs, 0 new mats, 8 locked chests (41/48, 136/138, 76/75)
+  - 1 new character (Unforgiven if Keine)
+  - 1 new character (Suika if Alice)
+  - 1 new character (Kaguya if Iku)
+  - 1 new subequip if Keine (139)
+  - 4 new subequip if Nitori and Suwako (Craft 135, 136, 139, 140)
+    - 1 redundant with wave 4
+    - 1 redundant with Keine
+  - 4 new material (Remnants if Mokou/Kokoro/Flandre, Crystal if Patchouli)
+(Requires Aya)
+- 15 new characters, 0 new subs, 0 new mats, 12 locked chests (42/48, 136/138, 76/75)
+- Can open every non-obsolete chest (9 required)
+(Requires Keine)
+- 17 new characters, 1 new sub, 0 new mats, 16 locked chests (44/48, 137/138, 76/75)
+(Requires Keine AND Aya)
+- 17 new characters, 1 new sub, 0 new mats, 20 locked chests (44/48, 137/138, 76/75)
+(Requires 90 achievements)
+- 17 new characters, 1 new sub, 0 new mats, 21 locked chests (44/48, 137/138, 76/75)
 
-Achievements (4 / 87) [+10]:
+Achievements (0 / 87) [+10]:
+(Requires using 7 owned souls, used to require 8) [+1]
+- 016 36 allies
 
-New Infinites (Sub):
 New Infinites (Main):
+(Requires Keine)
+- 033 Hand of Fire [Jigokudani 28.8%]
+
 New Infinites (Mat):
+- 079 Gensokyo Fragment [Great Labyrinth Band 7.2%]
 
 Improved Infinites (Sub):
+- 042 Flying Machine [Dreaming Queen of Wind 4.3% -> 6.4%]
+- 107 Heavy EM Worm Cannon [Great Labyrinth Band 7.9% -> 25.9%]
+- 115 Secret Red Shoulder Files [Bloated Avarice 2.1% -> 15.8%]
+(Requires Keine)
+- 112 Glaive of Pain [Jigokudani 2.8% -> 18%]
+- 124 Death God's Rocket Launcher [Jigokudani 0.4% -> 3.6%]
+
 Improved Infinites (Mat):
-Improved Infinites (Spec):
+- 013 Lattice Sunstone [Great Labyrinth Band 21.6% -> 25.9%]
+- 022 Stormy Imperial Topaz [Citadel Beetle 7.5% -> 9%]
+- 030 Lightless Black Onyx [Bloated Avarice 12.9% -> 43.2%]
+(Requires Keine)
+- 018 Sweltering Star Ruby [Jigokudani 46% -> 57.6%]
 
 =======================================================================
 === Nazca Lines - Great Nightmare of Phantasmagoria 3F ===
@@ -3222,9 +3308,6 @@ Improved Infinites (Spec):
 - 126 Guiding Moonlight x1 [Amber-Wave3-F] (new/unfarmable until Sakuya midboss via craft, otherwise new until Jigokudani, unfarmable until ???)
 - 135 Shining Hellstar x1 [Amber-Wave4-C] (new until Sakuya shortcut if Nitori and Suwako via craft, craftable by Byakuren if Suwako, ??? otherwise)
 
-- 079 Gensokyo Fragment x2 [Amber-Wave3-E x2] (new/unfarmable until Byakuren shortcut, otherwise new until Jigokudani, unfarmable until ???)
-- 079 Gensokyo Fragment x5 [Amber-Wave4-E x5] (new/unfarmable until Byakuren shortcut, otherwise new until Jigokudani, unfarmable until ???)
-
 - 009 Defeat Sumireko
 - 010 Defeat Moony
 - 017 48 allies
@@ -3243,7 +3326,7 @@ Improved Infinites (Spec):
 - 087 12 bestiary rewards
 - 088 36 bestiary rewards
 
-(Requires using 8 owned souls) [+1]
+(Requires using 7 owned souls) [+1]
 - 016 36 allies
 
 (Requires Nitori AND Suwako, OR Keine AND Amber-Wave 4-C) [+1]

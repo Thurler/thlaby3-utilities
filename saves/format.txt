@@ -1139,10 +1139,58 @@ FLAG 9097: Treasure after Sagume (?)
 FLAG 9098: Treasure after Sagume (?)
 FLAG 9099: Treasure after Sagume (?)
 
+> Great Nightmare of Phantasmagoria 2F Relay Circles and Shortcuts
+
+FLAG 9100: 2F Relay unlock
+FLAG 9101: 2F Inner Relay unlock
+FLAG 9108: Halfway point shortcut (?)
+FLAG 9109: Halfway point shortcut (?)
+
 > Great Nightmare of Phantasmagoria 2F Event Flags
 
-FLAG 9110: ???
+FLAG 9110: Sumireko flashback cutscene (set to 1 after 9010)
 FLAG 9111: ???
+
+> Great Nightmare of Phantasmagoria 2F Treasure Flags
+
+FLAG 9165: Locked Treasure (Determination Monocrystal x12) (102, 48)
+FLAG 9166: Treasure before halfway point (?)
+FLAG 9167: Treasure before halfway point (?)
+FLAG 9168: Treasure before halfway point (?)
+FLAG 9169: Treasure before halfway point (?)
+FLAG 9170: Treasure before halfway point (?)
+FLAG 9171: Treasure before halfway point (?)
+FLAG 9172: Treasure before halfway point (?)
+FLAG 9173: Treasure after halfway point (?)
+FLAG 9174: Treasure after halfway point (?)
+FLAG 9175: Treasure after halfway point (?)
+FLAG 9176: Treasure after halfway point (?)
+FLAG 9177: Treasure after halfway point (?)
+FLAG 9178: Treasure after halfway point (?)
+FLAG 9179: Treasure after halfway point (?)
+FLAG 9180: Treasure after halfway point (?)
+FLAG 9181: Treasure after halfway point (?)
+FLAG 9182: Treasure before halfway point (?)
+FLAG 9183: Treasure before halfway point (?)
+FLAG 9184: Treasure before halfway point (?)
+FLAG 9185: Treasure before halfway point (?)
+FLAG 9186: Treasure before halfway point (?)
+FLAG 9187: Treasure before halfway point (?)
+FLAG 9188: Treasure before halfway point (?)
+FLAG 9189: Treasure before halfway point (?)
+FLAG 9190: Locked Treasure (
+  Supreme Snake Oil x1
+  Mythical Cluster Rocket Rail x1
+) (94, 115)
+FLAG 9191: Treasure after halfway point (?)
+FLAG 9192: Treasure after halfway point (?)
+FLAG 9193: Treasure after halfway point (?)
+FLAG 9194: Treasure after halfway point (?)
+FLAG 9195: Treasure after halfway point (?)
+FLAG 9196: Treasure after halfway point (?)
+FLAG 9197: Treasure after halfway point (?)
+FLAG 9198: Treasure after halfway point (?)
+FLAG 9199: Treasure after halfway point (?)
 
 > Great Nightmare of Phantasmagoria 3F Event Flags
 
@@ -1211,6 +1259,7 @@ Money held caps at 100 quadrillion - 1
   4f53 1 after eirin boss fight
   4f57 1 after byakuren boss fight
   4f5b 1 after yukari boss fight
+  4f5f 1 after jigokudani boss fight
   4f7f 1 after dream soul tutorial
   4f83 1 after meiling awake
   4f87 1 after meiling awake
