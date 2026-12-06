@@ -1149,7 +1149,7 @@ FLAG 9109: Halfway point shortcut (?)
 > Great Nightmare of Phantasmagoria 2F Event Flags
 
 FLAG 9110: Sumireko flashback cutscene (set to 1 after 9010)
-FLAG 9111: ???
+FLAG 9111: Tower of Babel fight (75, 75)
 
 > Great Nightmare of Phantasmagoria 2F Treasure Flags
 
