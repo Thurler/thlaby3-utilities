@@ -195,6 +195,7 @@ FLAG 149: ??? (set to 1 after 8211)
 FLAG 150: Back to town after re-recruiting Yukari cutscene (set to 1 after 8213)
 FLAG 151: Party talks in lounge cutscene (set to 1 after 9011)
 FLAG 152: Kanako and party talk in lounge cutscene (set to 1 after 9012)
+FLAG 153: Sumireko and party talk at base cutscene (set to 1 after 9111)
 
 [...]
 
@@ -1149,7 +1150,7 @@ FLAG 9109: Halfway point shortcut (?)
 > Great Nightmare of Phantasmagoria 2F Event Flags
 
 FLAG 9110: Sumireko flashback cutscene (set to 1 after 9010)
-FLAG 9111: Tower of Babel fight (75, 75)
+FLAG 9111: Tower of Babel boss fight (75, 75)
 
 > Great Nightmare of Phantasmagoria 2F Treasure Flags
 
@@ -1192,10 +1193,60 @@ FLAG 9197: Treasure after halfway point (?)
 FLAG 9198: Treasure after halfway point (?)
 FLAG 9199: Treasure after halfway point (?)
 
+> Great Nightmare of Phantasmagoria 3F Relay Circles and Shortcuts
+
+FLAG 9200: 3F Relay unlock
+FLAG 9208: Boss shortcut (72, 70)
+FLAG 9209: Halfway point shortcut (78, 76)
+
 > Great Nightmare of Phantasmagoria 3F Event Flags
 
-FLAG 9210: ???
-FLAG 9211: ???
+FLAG 9210: Sumireko flashback cutscene (set to 1 after 9010)
+FLAG 9211: Nazca Lines boss fight (69, 65)
+
+> Great Nightmare of Phantasmagoria 3F Treasure Flags
+
+FLAG 9262: Treasure after halfway point (?)
+FLAG 9263: Treasure before halfway point (?)
+FLAG 9264: Treasure before halfway point (?)
+FLAG 9265: Treasure before halfway point (?)
+FLAG 9266: Treasure before halfway point (?)
+FLAG 9267: Treasure before halfway point (?)
+FLAG 9268: Treasure before halfway point (?)
+FLAG 9269: Treasure before halfway point (?)
+FLAG 9270: Treasure before halfway point (?)
+FLAG 9271: Treasure before halfway point (?)
+FLAG 9272: Locked Treasure (Gensokyo Fragment x5) (122, 98)
+FLAG 9273: Treasure before halfway point (?)
+FLAG 9274: Treasure before halfway point (?)
+FLAG 9275: Treasure before halfway point (?)
+FLAG 9276: Treasure before halfway point (?)
+FLAG 9277: Treasure before halfway point (?)
+FLAG 9278: Treasure before halfway point (?)
+FLAG 9279: Treasure before halfway point (?)
+FLAG 9280: Treasure before halfway point (?)
+FLAG 9281: Treasure before halfway point (?)
+FLAG 9282: Treasure after halfway point (?)
+FLAG 9283: Treasure after halfway point (?)
+FLAG 9284: Treasure after halfway point (?)
+FLAG 9285: Treasure after halfway point (?)
+FLAG 9286: Treasure after halfway point (?)
+FLAG 9287: Treasure after halfway point (?)
+FLAG 9288: Treasure after halfway point (?)
+FLAG 9289: Treasure after halfway point (?)
+FLAG 9290: Treasure after halfway point (?)
+FLAG 9291: Treasure after halfway point (?)
+FLAG 9292: Treasure after halfway point (?)
+FLAG 9293: Treasure after halfway point (?)
+FLAG 9294: Treasure after halfway point (?)
+FLAG 9295: Treasure after halfway point (?)
+FLAG 9296: Treasure after halfway point (?)
+FLAG 9297: Locked Treasure (
+  Aleksander's Magic Meteor x1
+  Victory Cry x1
+) (78, 56)
+FLAG 9298: Treasure after halfway point (?)
+FLAG 9299: Treasure after halfway point (?)
 
 > Great Nightmare of Phantasmagoria 4F Event Flags
 
@@ -1260,6 +1311,7 @@ Money held caps at 100 quadrillion - 1
   4f57 1 after byakuren boss fight
   4f5b 1 after yukari boss fight
   4f5f 1 after jigokudani boss fight
+  4f63 1 after tower of babel boss fight
   4f7f 1 after dream soul tutorial
   4f83 1 after meiling awake
   4f87 1 after meiling awake

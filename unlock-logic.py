@@ -22,6 +22,7 @@ subs = [
   32, 48, 121, 132, # Byakuren
   131, # Byakuren with miniboss
   130, # Jigokudani
+  135, # Nazca Lines
 ]
 mats = [
   1, 6, 14, 23, 33, 39, 41, 45, 59, # Cirno

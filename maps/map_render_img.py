@@ -2074,6 +2074,52 @@ class GreatNightmare2F(Floor):
 
 class GreatNightmare3F(Floor):
   tiles = [
+    StairsDownCell(75, 81),
+    RelayCircleCell(75, 87),
+    BossCell(69, 65, ""),
+    StairsUpCell(64, 65),
+    WarpCell(78, 76, 78, 78),
+    WarpCell(78, 78, 78, 76),
+    WarpCell(72, 70, 72, 68),
+    WarpCell(72, 68, 72, 70),
+    LockedTreasureCell(122, 98, ""),
+    LockedTreasureCell(78, 56, ""),
+    TreasureCell(82, 99, ""),
+    TreasureCell(71, 90, ""),
+    TreasureCell(73, 118, ""),
+    TreasureCell(82, 120, ""),
+    TreasureCell(117, 117, ""),
+    TreasureCell(98, 122, ""),
+    TreasureCell(126, 122, ""),
+    TreasureCell(83, 85, ""),
+    TreasureCell(96, 81, ""),
+    TreasureCell(108, 81, ""),
+    TreasureCell(109, 68, ""),
+    TreasureCell(118, 74, ""),
+    TreasureCell(102, 63, ""),
+    TreasureCell(84, 74, ""),
+    TreasureCell(114, 75, ""),
+    TreasureCell(99, 76, ""),
+    TreasureCell(122, 126, ""),
+    TreasureCell(63, 102, ""),
+    TreasureCell(49, 87, ""),
+    TreasureCell(49, 67, ""),
+    TreasureCell(52, 52, ""),
+    TreasureCell(56, 56, ""),
+    TreasureCell(29, 67, ""),
+    TreasureCell(33, 71, ""),
+    TreasureCell(33, 47, ""),
+    TreasureCell(21, 59, ""),
+    TreasureCell(40, 40, ""),
+    TreasureCell(37, 75, ""),
+    TreasureCell(72, 56, ""),
+    TreasureCell(73, 42, ""),
+    TreasureCell(47, 33, ""),
+    TreasureCell(59, 21, ""),
+    TreasureCell(27, 27, ""),
+    TreasureCell(81, 33, ""),
+    TreasureCell(75, 79, ""),
+    TreasureCell(87, 49, ""),
   ]
 
   def __init__(self):
@@ -2141,8 +2187,8 @@ pixels = map_img.load()
 # floor = Utopia2F()
 # floor = Utopia3F()
 # floor = GreatNightmare1F()
-floor = GreatNightmare2F()
-# floor = GreatNightmare3F()
+# floor = GreatNightmare2F()
+floor = GreatNightmare3F()
 # floor = GreatNightmare4F()
 # floor = Chaos1F()
 # floor = Chaos2F()
