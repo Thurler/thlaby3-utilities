@@ -690,7 +690,7 @@ Dream Amber chests:
 - 3 new characters, 7 new subs, 4 new mats, 9 locked chests (10/24, 99/100, 41/40, 18/30)
 
 Subequips (Dream Amber):
-- 126 Guiding Moonlight x1 [Amber-Wave3-F] (new/unfarmable until Sakuya midboss via craft, otherwise new until Jigokudani, unfarmable until ???)
+- 126 Guiding Moonlight x1 [Amber-Wave3-F] (new/unfarmable until Sakuya midboss via craft, otherwise new until Jigokudani, unfarmable until Nazca Lines if Keine, ??? otherwise)
 - 127 Aleksander's Magic Meteor x1 [Amber-Wave3-F] (new/unfarmable until Kasen shortcut, Byakuren otherwise)
 
 Materials (Dream Amber):
@@ -3204,7 +3204,7 @@ Improved Infinites (Mat):
 === Sumireko - Great Nightmare of Phantasmagoria 4F ===
 =======================================================================
 
-Characters:
+Characters: Miko
 
 Dream Souls (Suffering x3) [+1 Amber-Wave1-A]:
 - No change, all can be recruited
@@ -3222,33 +3222,118 @@ Dream Souls (Paradise x4) [+2 Amber-Wave4-A]:
 - No change, all can be recruited
 
 Renko spells:
+- Revelation From the Blue Skies
 
 Awakenings:
+- 029 Battle Talent x1 [Locked Chest AJ - 5]
+- 030 Battle Prodigy x1 [Locked Chest AJ - 5]
+- 031 Recovery x1 [Nazca Lines 28.8%]
+(Requires Nitori)
+- Miko can reach level 4
+- Miko can reach level 5 using limited Amrita Flask
 
 Subequips:
+- 043 Green Dream x2 [Chest x2]
+- 044 Last Leaf x1 [Chest]
+- 109 Elysium System x1 [Nazca Lines 28.8%]
+- 110 True Sword of the Forest x1 [Chest]
+- 111 Defense Staff x1 [Chest]
+- 114 Kiss of Blessing x1 [Chest]
+- 126 Guiding Moonlight x1 [Nazca Lines 3.6%]
+- 128 Victory Cry x1 [Chest]
+- 130 Supreme Snake Oil x1 [Chest]
 (Requires Keine)
 - 120 Juicy Queenbeet x3 [Archive-GNoP-4F]
 - 129 Tear of Despair x1 [Archive-GNoP-All]
+(Requires Aya)
+- 126 Guiding Moonlight x1 [Bestiary-Horde18]
 
 Materials:
+- 010 Amrita Flask x2 [Chest x2]
+- 012 Star Sunstone x2 [Chest x2]
+- 015 Blue Moonstone x2 [Chest x2]
+- 020 Freezing Star Sapphire x1 [Nazca Lines 57.6%]
+- 055 Celestial's Hagoromo x3 [Chest x3]
+- 072 Determination Monocrystal x4 [Chest x2, Chest x2]
+- 079 Gensokyo Fragment x1 [Chest]
+- 080 Chaos Fragment x1 [Chest]
 (Requires Keine)
 - 080 Chaos Fragment x1 [Archive-GNoP-4F-h]
+(
+  Requires 8 points out of 11 below:
+    - (4) Nitori
+    - (2) Keine
+    - (2) Aya
+    - (1) Nitori and Suwako, or Keine
+    - (1) Use 5 owned souls
+    - (1) Use all owned souls, and Amber-Waves 1-A, 1-B, 2-A, 3-A, 4-A
+)
+- 079 Gensokyo Fragment x3 [95 achievements x3] (update)
 
 Specials:
+- Lockbox Key x1 [Chest]
+- Dream of Protection x1 [Chest]
+- Dream of Swiftness x1 [Chest]
+- Book of Discipline x1 [Chest]
+- Book of Beginnings x1 [Chest]
 (Requires Keine)
 - Dream Amber Key x1 [Lunatic-18]
+(
+  Requires 3 points out of 11 below:
+    - (4) Nitori
+    - (2) Keine
+    - (2) Aya
+    - (1) Nitori and Suwako, or Keine
+    - (1) Use 5 owned souls
+    - (1) Use all owned souls, and Amber-Waves 1-A, 1-B, 2-A, 3-A, 4-A
+)
+- Dream Amber Key x1 [90 achievements] (update)
 
 Dream Amber chests:
+- 14 new characters, 0 new subs, 0 new mats, 8 locked chests (43/48, 137/138, 76/75)
+  - 1 new character (Unforgiven if Keine)
+  - 1 new character (Suika if Alice)
+  - 1 new character (Kaguya if Iku)
+  - 1 new subequip if Keine (139)
+  - 4 new subequip if Nitori and Suwako (Craft 136, 139, 140)
+    - 1 redundant with Keine
+  - 4 new material (Remnants if Mokou/Kokoro/Flandre, Crystal if Patchouli)
+  - Can open every non-obsolete chest (8 required)
+(Requires Aya)
+- 15 new characters, 0 new subs, 0 new mats, 12 locked chests (44/48, 137/138, 76/75)
+(Requires Keine)
+- 17 new characters, 0 new subs, 0 new mats, 17 locked chests (46/48, 138/138, 76/75)
+(Requires Keine AND Aya)
+- 17 new characters, 0 new subs, 0 new mats, 21 locked chests (46/48, 138/138, 76/75)
+(Requires 90 achievements)
+- 17 new characters, 0 new subs, 0 new mats, 22 locked chests (46/48, 138/138, 76/75)
 
-Achievements (4 / 87) [+10]:
+Achievements (0 / 87) [+11]:
+(Requires using 5 owned souls, used to require 6) [+1]
+- 016 36 allies
+(Requires using all owned souls, AND Amber-Waves 1-A, 1-B, 2-A, 3-A, 4-A) [+1]
+- 017 48 allies
+
+New Infinites (Main):
+- 031 Recovery [Nazca Lines 28.8%]
 
 New Infinites (Sub):
-New Infinites (Main):
-New Infinites (Mat):
+(Requires Keine)
+- 126 Guiding Moonlight [Nazca Lines 3.6%]
 
 Improved Infinites (Sub):
+- 062 Mana Flower [Rampaging Nature 7.2% -> 36%]
+- 110 True Sword of the Forest [Great Labyrinth Army 11.5% -> 25.9%]
+- 121 Ouroboros Loop [Dreaming Queen of Nature 0.2% -> 0.4%]
+(Requires Keine)
+- 109 Elysium System [Nazca Lines 25.9% -> 28.8%]
+
 Improved Infinites (Mat):
-Improved Infinites (Spec):
+- 013 Lattice Sunstone [Great Labyrinth Army 30.2% -> 34.5%]
+- 024 Flowering Emerald [Rampaging Nature 11.5% -> 15.8%]
+- 079 Gensokyo Fragment [Great Labyrinth Army 7.2% -> 8.6%]
+(Requires Keine)
+- 020 Freezing Star Sapphire [Nazca Lines 51.8% -> 57.6%]
 
 =======================================================================
 === The Pyramids - Heart of Chaos 1F ===
@@ -3426,11 +3511,10 @@ Improved Infinites (Spec):
 
 >< Reference
 
-- 126 Guiding Moonlight x1 [Amber-Wave3-F] (new/unfarmable until Sakuya midboss via craft, otherwise new until Jigokudani, unfarmable until ???)
+- 126 Guiding Moonlight x1 [Amber-Wave3-F] (new/unfarmable until Sakuya midboss via craft, otherwise new until Jigokudani, unfarmable until Nazca Lines if Keine, ??? otherwise)
 
 - 009 Defeat Sumireko
 - 010 Defeat Moony
-- 017 48 allies
 
 (Requires Nitori) [+4]
 - 054 8 allies main rank 2
@@ -3446,8 +3530,11 @@ Improved Infinites (Spec):
 - 087 12 bestiary rewards
 - 088 36 bestiary rewards
 
-(Requires using 6 owned souls) [+1]
+(Requires using 5 owned souls) [+1]
 - 016 36 allies
 
 (Requires Nitori AND Suwako, OR Keine) [+1]
 - 038 138 types of sub
+
+(Requires using all owned souls, AND Amber-Waves 1-A, 1-B, 2-A, 3-A, 4-A)
+- 017 48 allies

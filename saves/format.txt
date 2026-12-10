@@ -196,6 +196,7 @@ FLAG 150: Back to town after re-recruiting Yukari cutscene (set to 1 after 8213)
 FLAG 151: Party talks in lounge cutscene (set to 1 after 9011)
 FLAG 152: Kanako and party talk in lounge cutscene (set to 1 after 9012)
 FLAG 153: Sumireko and party talk at base cutscene (set to 1 after 9111)
+FLAG 154: Villagers and Byakuren talk at base cutscene (set to 1 after 9310)
 
 [...]
 
@@ -340,6 +341,7 @@ FLAG 1213: Koishi recruit cutscene (set to 1 after entering 2f) (60, 60)
 FLAG 1214: Pre-orb event that shows Shikigami (set to 1 after entering 2f) (98, 98)
 FLAG 1215: Ran boss fight (set to 1 after entering 2f) (73, 73)
 FLAG 1216: 3F Orb pressed status (set to 1 after interacting) (96, 96)
+FLAG 1217: ??? (set to 1 after ??? or updating to 1.100)
 
 > Forest of Oblivion 3F Treasure Flags
 
@@ -1248,10 +1250,47 @@ FLAG 9297: Locked Treasure (
 FLAG 9298: Treasure after halfway point (?)
 FLAG 9299: Treasure after halfway point (?)
 
+> Great Nightmare of Phantasmagoria 4F Relay Circles and Shortcuts
+
+FLAG 9300: 4F Relay unlock
+FLAG 9301: 4F Inner Relay unlock
+FLAG 9308: Blue orb shortcut unlock
+FLAG 9309: Red orb shortcut unlock
+
 > Great Nightmare of Phantasmagoria 4F Event Flags
 
-FLAG 9310: ???
-FLAG 9311: ???
+FLAG 9310: Sumireko flashback cutscene (set to 1 after 9010)
+FLAG 9311: Sumireko boss fight (?, ?)
+FLAG 9312: Red orb activate event (75, 67)
+FLAG 9313: Blue orb activate event (67, 75)
+
+> Great Nightmare of Phantasmagoria 4F Treasure Flags
+
+FLAG 9378: Treasure (?)
+FLAG 9379: Treasure (?)
+FLAG 9380: Treasure (?)
+FLAG 9381: Treasure (?)
+FLAG 9382: Treasure (?)
+FLAG 9383: Treasure (?)
+FLAG 9384: Treasure (?)
+FLAG 9385: Treasure (?)
+FLAG 9386: Locked Treasure (
+  Battle Talent x1
+  Battle Prodigy x1
+) (75, 103)
+FLAG 9387: Treasure (?)
+FLAG 9388: Treasure (?)
+FLAG 9389: Treasure (?)
+FLAG 9390: Treasure (?)
+FLAG 9391: Treasure (?)
+FLAG 9392: Treasure (?)
+FLAG 9393: Treasure (?)
+FLAG 9394: Treasure (?)
+FLAG 9395: Treasure (?)
+FLAG 9396: Treasure (?)
+FLAG 9397: Treasure (?)
+FLAG 9398: Treasure (?)
+FLAG 9399: Treasure (?)
 
 ===== PGD FILE =====
 
@@ -1313,6 +1352,7 @@ Money held caps at 100 quadrillion - 1
   4f5f 1 after jigokudani boss fight
   4f63 1 after tower of babel boss fight
   4f7f 1 after dream soul tutorial
+  4f67 1 after nazca lines boss fight
   4f83 1 after meiling awake
   4f87 1 after meiling awake
   4f8b 1 after meiling awake
@@ -1333,7 +1373,7 @@ Money held caps at 100 quadrillion - 1
 0x5238 ~ 0x525f - renko equipped spells (4 bytes per spell, 10 slots, 40 total) (value = spell ID as seen in Spell.tsv, in practice 1301~1346)
 0x5260 ~ 0x5263 - number of break item crafts (4 bytes)
 0x5264 ~ 0x5267 - number of times fled from battle (4 bytes)
-0x5268 ~ 0x526b - unused (4 bytes)
+0x5268 ~ 0x526b - game version the save was made in (4 bytes)
 0x526c ~ 0x526f - number of cirno purchases (4 bytes)
 0x5270 ~ 0x52bf - break items auto use flags (4 bytes per item, 20 slots, 80 total) (0 = not auto, 1 = auto)
 0x52c0 ~ 0x52ef - ??? 12 slots of something (4 bytes each, 48 total)

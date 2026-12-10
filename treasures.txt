@@ -896,3 +896,33 @@
 (Flowering Emerald x5) (98, 122)
 (Mythical Cluster Rocket Rail x1) (126, 122)
 (Elysium System x1) (122, 126)
+
+=======================================================================
+===== Great Nightmare of Phantasmagoria - 4F =====
+=======================================================================
+
+[Locked-5] (
+  Battle Talent x1
+  Battle Prodigy x1
+) (75, 103)
+(25600 Sen) (75, 35)
+(Last Leaf x1) (41, 41)
+(Determination Monocrystal x2) (109, 41)
+(Amrita Flask x2) (101, 53)
+(Gensokyo Fragment x1) (57, 57)
+(True Sword of the Forest x1) (93, 57)
+(Kiss of Blessing x1) (57, 67)
+(Star Sunstone x2) (37, 73)
+(Lockbox Key x1) (87, 75)
+(Supreme Snake Oil x1) (91, 75)
+(Blue Moonstone x2) (111, 75)
+(Determination Monocrystal x2) (115, 75)
+(Chaos Fragment x1) (57, 80)
+(Defense Staff x1) (57, 93)
+(Celestial's Hagoromo x3) (93, 93)
+(Dream of Swiftness x1) (110, 96)
+(Book of Discipline x1) (75, 108)
+(Green Dream x2) (97, 110)
+(Victory Cry x1) (110, 110)
+(Dream of Protection x1) (104, 111)
+(Book of Beginnings x1) (75, 115)

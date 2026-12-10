@@ -2127,10 +2127,61 @@ class GreatNightmare3F(Floor):
 
 class GreatNightmare4F(Floor):
   tiles = [
+    StairsDownCell(73, 73),
+    RelayCircleCell(75, 75),
+    SwampRockCell(80, 75),
+    RockCell(80, 76),
+    RockCell(80, 77),
+    SwampRockCell(75, 80),
+    RockCell(76, 80),
+    RockCell(77, 80),
+    SwampRockCell(57, 106),
+    SwampRockCell(47, 110),
+    SwampRockCell(51, 99),
+    SwampRockCell(73, 57),
+    SwampRockCell(75, 55),
+    SwampRockCell(78, 56),
+    SwampRockCell(72, 58),
+    SwampRockCell(77, 55),
+    WarpCell(75, 69, 75, 71),
+    WarpCell(75, 71, 75, 69),
+    WarpCell(69, 75, 71, 75),
+    WarpCell(71, 75, 69, 75),
+    RedOrbCell(75, 67),
+    BlueOrbCell(67, 75),
+    WarpCell(85, 85, 32, 32),
+    WarpCell(33, 33, 84, 84),
+    RelayCircleCell(23, 23),
+    BossCell(14, 14, ""),
+    LockedTreasureCell(75, 103, ""),
+    TreasureCell(75, 35, ""),
+    TreasureCell(41, 41, ""),
+    TreasureCell(109, 41, ""),
+    TreasureCell(101, 53, ""),
+    TreasureCell(57, 57, ""),
+    TreasureCell(93, 57, ""),
+    TreasureCell(57, 67, ""),
+    TreasureCell(37, 73, ""),
+    TreasureCell(87, 75, ""),
+    TreasureCell(91, 75, ""),
+    TreasureCell(111, 75, ""),
+    TreasureCell(115, 75, ""),
+    TreasureCell(57, 80, ""),
+    TreasureCell(57, 93, ""),
+    TreasureCell(93, 93, ""),
+    TreasureCell(110, 96, ""),
+    TreasureCell(75, 108, ""),
+    TreasureCell(97, 110, ""),
+    TreasureCell(110, 110, ""),
+    TreasureCell(104, 111, ""),
+    TreasureCell(75, 115, ""),
   ]
 
   def __init__(self):
-    super().__init__(9, 4, self.tiles, {"61": (55, 228, 255)})
+    super().__init__(9, 4, self.tiles, {
+      "61": (55, 228, 255),
+      "91": (30, 50, 170),
+    })
 
 class Chaos1F(Floor):
   tiles = [
@@ -2188,8 +2239,8 @@ pixels = map_img.load()
 # floor = Utopia3F()
 # floor = GreatNightmare1F()
 # floor = GreatNightmare2F()
-floor = GreatNightmare3F()
-# floor = GreatNightmare4F()
+# floor = GreatNightmare3F()
+floor = GreatNightmare4F()
 # floor = Chaos1F()
 # floor = Chaos2F()
 # floor = Chaos3F()
