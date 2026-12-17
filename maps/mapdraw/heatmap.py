@@ -28,7 +28,7 @@ def heatmap_color(factor):
     return tuple(round(s + (e - s) * value) for s, e in zip(start, end))
 
 
-def read_odds(floor, filename, enemy_target):
+def read_odds(floor, filename, enemy_target, probability=True):
     csv_prob_data = {}
     heatmap_values = []
     enemy_names = [e.name for e in floor.enemies]
@@ -55,19 +55,19 @@ def read_odds(floor, filename, enemy_target):
     # know what the non-zero min value and non-100 max value are; also the list
     # of possible values
     all_values = []
-    max_prob = 0
-    min_prob = 1
+    max_prob = None
+    min_prob = None
     is_prob_with_full_odds = False
     for heatmap_value in heatmap_values:
         _, _, value = heatmap_value
         if value <= 0.000001:
             continue
-        if value > 0.999999:
+        if probability and value > 0.999999:
             is_prob_with_full_odds = True
             continue
-        if value > max_prob:
+        if max_prob is None or value > max_prob:
             max_prob = value
-        if value < min_prob:
+        if min_prob is None or value < min_prob:
             min_prob = value
         if value not in all_values:
             all_values.append(value)
@@ -75,12 +75,16 @@ def read_odds(floor, filename, enemy_target):
     for heatmap_value in heatmap_values:
         row, col, value = heatmap_value
         color = None
-        if value >= 0.999999 and is_prob_with_full_odds:
+        if probability and value >= 0.999999 and is_prob_with_full_odds:
             color = heatmap_colors[100]
         elif value <= 0.000001:
             color = heatmap_colors[0]
         else:
-            factor = (value - min_prob) / (max_prob - min_prob)
+            factor = (
+              (value - min_prob) / (max_prob - min_prob)
+              if max_prob != min_prob
+              else 0
+            )
             color = heatmap_color(factor)
         floor.grid[row][col].color = color
     return all_values
@@ -104,7 +108,6 @@ def compute_odds(floor, export_txt, export_csv):
         csv_expected.write(f"X,Y,{','.join(enemy_names)}\n")
         csv_prob.write(f"X,Y,{','.join(enemy_names)}\n")
     csv_prob_data = {}
-    prob_cache = {}
     # When iterating, we skip the first and last 2 rows/cols to avoid dealing
     # with missing squares for tile logic - the game doesn't use valid data in
     # those tiles anyway and is likely to crash, so why bother
@@ -144,15 +147,11 @@ def compute_odds(floor, export_txt, export_csv):
             # encounters and their probabilities
             possible_battles = []
             cache_key = f"{proximity_checks}|{enemy_weights}"
-            if cache_key in prob_cache:
-                possible_battles = prob_cache[cache_key]
-            else:
-                for count, count_prob in enemy_counts.items():
-                    possible_battles += compute_encounters(
-                      floor, count, count_prob,
-                      proximity_checks, enemy_weights, [],
-                    )
-                prob_cache[cache_key] = possible_battles
+            for count, count_prob in enemy_counts.items():
+                possible_battles += compute_encounters(
+                  floor, count, count_prob,
+                  proximity_checks, enemy_weights, [],
+                )
             # We iterate over the possible battles, adding up probabilities for
             # each enemy to figure expected number and probability of at least
             # one

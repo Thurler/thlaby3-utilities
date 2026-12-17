@@ -35,16 +35,17 @@ floor = Oblivion1F()
 # floor = Chaos3F()
 # floor = Chaos4F()
 
-compute_odds(floor, False, True)
+# compute_odds(floor, False, True)
 heatmap_values = read_odds(
-  floor, 'encounter_probability.csv', 'Weakling Kedama'
+  floor, 'encounter-csvs/oblivion_1f_expected.csv', 'Weakling Kedama',
+  probability=False
 )
 # heatmap_values = read_odds(
-#   floor, 'encounter_expected.csv', 'Weakling Kedama'
+#   floor, 'encounter-csvs/oblivion_1f_probability.csv', 'Weakling Kedama'
 # )
 
 # Render the final product
-image = draw(floor, True)
-image = draw_legend(floor, image, heatmap_values)
-image.show()
+image = draw(floor, True, heatmap=True)
+image = draw_legend(floor, image, heatmap_values, probability=False)
+# image.show()
 image.save("out.png")

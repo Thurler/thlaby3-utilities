@@ -19,7 +19,15 @@ class Cell:
         self.x = x
         self.y = y
 
-    def make_color(self, prioritize_hidden):
+    def make_color(self, prioritize_hidden, heatmap=False):
+        if heatmap:
+            # Non-walkable tiles must always be black on heatmaps
+            if not self.walkable:
+                return (0, 0, 0)
+            # Walkable tiles use their heatmap color, including hidden paths
+            if self.color is not None:
+                return self.color
+            return (255, 255, 255)
         # Use a pink shade when path is hidden, regardless of override if flag
         if self.hidden and prioritize_hidden:
             return (255, 169, 255)
@@ -32,11 +40,11 @@ class Cell:
         # Default to white
         return (255, 255, 255)
 
-    def draw(self, pixels, prioritize_hidden=False):
+    def draw(self, pixels, prioritize_hidden=False, heatmap=False):
         for i in range(cell_size):
             for j in range(cell_size):
                 pixels[self.x + i, self.y + j] = self.make_color(
-                    prioritize_hidden
+                    prioritize_hidden, heatmap
                 )
 
     def draw_icon(self, image):

@@ -989,8 +989,9 @@ class Fragile1F(Floor):
           "15": (0, 0, 0),
         }, True)
 
-    def draw(self, image, pixels, skip_icons=False, prioritize_hidden=False):
-        super().draw(image, pixels, skip_icons, True)
+    def draw(self, image, pixels, skip_icons=False, prioritize_hidden=False,
+             heatmap=False):
+        super().draw(image, pixels, skip_icons, True, heatmap)
 
 
 class Fragile2F(Floor):
@@ -1186,8 +1187,9 @@ class Fragile2F(Floor):
           "15": (0, 0, 0),
         }, True)
 
-    def draw(self, image, pixels, skip_icons=False, prioritize_hidden=False):
-        super().draw(image, pixels, skip_icons, True)
+    def draw(self, image, pixels, skip_icons=False, prioritize_hidden=False,
+             heatmap=False):
+        super().draw(image, pixels, skip_icons, True, heatmap)
 
 
 class Fragile3F(Floor):
@@ -1368,9 +1370,9 @@ class Fragile3F(Floor):
           "15": (0, 0, 0),
         }, True)
 
-    def draw(self, image, pixels, skip_icons=False, prioritize_hidden=False):
-        print('hi?')
-        super().draw(image, pixels, skip_icons, True)
+    def draw(self, image, pixels, skip_icons=False, prioritize_hidden=False,
+             heatmap=False):
+        super().draw(image, pixels, skip_icons, True, heatmap)
 
 
 class Unforgiven1F(Floor):

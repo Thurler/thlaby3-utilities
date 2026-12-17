@@ -6,8 +6,7 @@ from mapdraw.heatmap import heatmap_color, heatmap_colors
 
 border_width = 20  # How wide the grid border is
 border_text_color = (0, 0, 0)  # black
-# text_font = ImageFont.truetype("arial.ttf", 16)
-text_font = None
+text_font = ImageFont.truetype("arial.ttf", 16)
 alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
 labels = [i for i in alphabet] + ["A" + i for i in alphabet]
 legend_text_color = (255, 255, 255)  # white
@@ -81,11 +80,11 @@ def draw_horizontal_divisor(image, pixels, draw, ycount, text=True):
         )
 
 
-def draw(floor, skip_icons=False):
+def draw(floor, skip_icons=False, heatmap=False):
     # Make a 150x150 canvas so we can fill out the grid
     map_img = Image.new("RGBA", (img_size, img_size), "black")
     pixels = map_img.load()
-    floor.draw(map_img, pixels, skip_icons)
+    floor.draw(map_img, pixels, skip_icons, heatmap=heatmap)
 
     # Figure out the crop coordinates - we want a multiple of 5 on x/y axis,
     # and for the map to be centered in the final crop
@@ -136,7 +135,7 @@ def draw(floor, skip_icons=False):
     return final_img
 
 
-def draw_legend(floor, image, heatmap_values):
+def draw_legend(floor, image, heatmap_values, probability=True):
     # Make a new image with a black canvas to have the heatmap scale
     heatmap_x = image.size[0] + (legend_padding // 2)
     final_height = image.size[1]
@@ -151,61 +150,75 @@ def draw_legend(floor, image, heatmap_values):
     heatmap_values.sort(reverse=True)
     legend_colors = {}
     ordered_colors = []
-    for value in heatmap_values:
-        # The last element will be the smallest after the reverse sort
-        factor = (
-          (value - heatmap_values[-1]) /
-          (heatmap_values[0] - heatmap_values[-1])
-        )
-        color = heatmap_color(factor)
-        if color not in ordered_colors:
-            ordered_colors.append(color)
-            legend_colors[color] = []
-        legend_colors[color].append(value)
+    if heatmap_values:
+        value_range = heatmap_values[0] - heatmap_values[-1]
+        for value in heatmap_values:
+            # The last element will be the smallest after the reverse sort
+            factor = (
+              (value - heatmap_values[-1]) / value_range
+              if value_range != 0
+              else 0
+            )
+            color = heatmap_color(factor)
+            if color not in ordered_colors:
+                ordered_colors.append(color)
+                legend_colors[color] = []
+            legend_colors[color].append(value)
     # Figure out how big each legend step is going to be - cap at 50px
+    extra_bar = 1 if probability else 0
+    section_count = len(ordered_colors) + 1 + extra_bar
     step_size = int(
-      min(max_legend_height, final_height / (len(ordered_colors) + 2))
+      min(max_legend_height, final_height / section_count)
     )
     # The remainder will be used as padding - odd pixel count adds to grey
-    remainder = final_height - (step_size * (len(ordered_colors) + 2))
+    remainder = final_height - (step_size * section_count)
     vpadding = remainder // 2
     vextra = remainder % 2
-    # Draw the hardcoded heatmap values for 100% and 0%
+    # Draw the hardcoded heatmap values for 100% (probability) and 0%
     for i in range(legend_width):
-        for j in range(step_size):
-            pixels[heatmap_x + i, vpadding + j] = heatmap_colors[100]
+        if probability:
+            for j in range(step_size):
+                pixels[heatmap_x + i, vpadding + j] = heatmap_colors[100]
         for j in range(step_size + vextra):
             color = heatmap_colors[0]
-            pixels[heatmap_x + i, final_height - vpadding - vextra - j] = color
-    draw_legend_text(draw, heatmap_x, step_size, vpadding, 1)
+            pixels[heatmap_x + i, final_height - 1 - vpadding - vextra - j] = color
+    if probability:
+        draw_legend_text(draw, heatmap_x, step_size, vpadding, 1)
     draw_legend_text(
       draw,
       heatmap_x,
       step_size + vextra,
-      vpadding + ((len(ordered_colors) + 1) * step_size),
+      vpadding + ((len(ordered_colors) + extra_bar) * step_size),
       0,
+      probability,
     )
     # Draw the remaining heatmap values, in order
     for c, color in enumerate(ordered_colors):
-        offset_y = vpadding + ((c + 1) * step_size)
+        offset_y = vpadding + ((c + extra_bar) * step_size)
         for i in range(legend_width):
             for j in range(step_size):
                 pixels[heatmap_x + i, offset_y + j] = color
-        # For the text, we always take the highest % value in that color limit,
+        # For the text, we always take the highest value in that color limit,
         # unless it's the final step, in which case we use the lowest one
         values = sorted(legend_colors[color], reverse=True)
         value = values[0] if c < (len(ordered_colors) - 1) else values[-1]
-        draw_legend_text(draw, heatmap_x, step_size, offset_y, value)
+        draw_legend_text(
+          draw, heatmap_x, step_size, offset_y, value, probability
+        )
     # Paste the original map in this new image
     final_img.paste(image, (0, 0))
     return final_img
 
 
 # Draws text next to the color, centered around the height of the color
-def draw_legend_text(draw, heatmap_x, size, offset_y, value):
-    rounded = round(value * 100, 2)
-    rounded = 99.99 if value < 0.999999 and rounded >= 100 else rounded
-    text = f"{rounded}%"
+def draw_legend_text(draw, heatmap_x, size, offset_y, value,
+                     probability=True):
+    if probability:
+        rounded = round(value * 100, 2)
+        rounded = 99.99 if value < 0.999999 and rounded >= 100 else rounded
+        text = f"{rounded}%"
+    else:
+        text = str(round(value, 4))
     _, _, _, h_value = draw.textbbox((0, 0), text, font=text_font)
     h_text = (size - h_value) / 2
     draw.text(

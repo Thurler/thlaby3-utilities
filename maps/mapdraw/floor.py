@@ -116,6 +116,9 @@ class Floor:
             special.x = x + grid_size
             special.y = y + grid_size
             special.hidden = hidden
+            special.walkable = walkable or hidden
+            special.tile = int(graphic)
+            special.decorator = int(decorator)
             return special
         # Otherwise just make a simple cell
         return Cell(
@@ -124,7 +127,8 @@ class Floor:
             color_override
         )
 
-    def draw(self, image, pixels, skip_icons=False, prioritize_hidden=False):
+    def draw(self, image, pixels, skip_icons=False, prioritize_hidden=False,
+             heatmap=False):
         # Draw the base grid and cells
         for row in range(grid_dim):
             y = (cell_size + grid_size) * row
@@ -137,7 +141,9 @@ class Floor:
                 self.draw_grid_col(x, y + grid_size, pixels)
                 # Draw the cell, if available
                 if self.grid[row][col] is not None:
-                    self.grid[row][col].draw(pixels, prioritize_hidden)
+                    self.grid[row][col].draw(
+                      pixels, prioritize_hidden, heatmap
+                    )
             # Draw the remaining right grid
             x = (cell_size + grid_size) * 150
             self.draw_grid_col(x, y + grid_size, pixels)
