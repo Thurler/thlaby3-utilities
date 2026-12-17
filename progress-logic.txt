@@ -19,7 +19,7 @@ Subequips:
 - 018 Steel Shield x1 [Chest]
 - 021 Treasure-Bound Manuscript x1 [Chest]
 - 029 Jaggy Leaf x1 [Chest]
-- 039 Frozen Frog x2 [Chest]
+- 039 Frozen Frog x2 [Chest x2]
 - 054 Illegally Modified Stun Gun x1 [Chest]
 - 061 Liko Flower Hair Ornament x1 [Chest]
 - 075 Arde Dagger x1 [5 Achievements]
@@ -27,9 +27,9 @@ Subequips:
 - 105 Manly Dragon Clothes x1 [45 achievements]
 
 Materials:
-- 019 Cold Sapphire x4 [Chest]
-- 023 Nature's Green Beryl x2 [Chest]
-- 041 Tanned Beast Leather x2 [Chest]
+- 019 Cold Sapphire x4 [Chest x4]
+- 023 Nature's Green Beryl x2 [Chest x2]
+- 041 Tanned Beast Leather x2 [Chest x2]
 
 Specials:
 - Extra Atelier Tools x1 [Chest]
@@ -150,7 +150,7 @@ Subequips:
 - 045 Aldebaran Memory Stone x1 [Chest]
 - 049 Ominous Gemstone x1 [Chest]
 - 057 Demon Core x1 [Chest]
-- 058 Songstress' Apron x1 [Chest]
+- 058 Songstress's Apron x1 [Chest]
 - 064 Shabby Katashiro x2 [Chest x2]
 - 080 Cloak of the Bat x1 [Cirno 10.8%]
 
@@ -189,7 +189,7 @@ Awakenings:
 - Two characters (total 3) can reach level 1
 
 Subequips:
-- 005 Farie Walnut x1 [Chest]
+- 005 Faerie Walnut x1 [Chest]
 - 009 Cup of Coffee x1 [Chest]
 - 027 Leeuwenhoek Lens x1 [Nightmare 10.8%]
 - 032 Immortal Salamander Scale [Bestiary-Rare3]
