@@ -356,7 +356,17 @@ class DreamPath1F(Floor):
       LockedTreasureCell(78, 84, ""),
     ]
 
-    enemies = []
+    enemies = [
+      Enemy("Nightmare Chrysalis", False, [EnemyWeight(40)]),
+      Enemy("Nightmare Disciple", False, [EnemyWeight(70)]),
+      Enemy("Magic Circle Kedama", False, [EnemyWeight(100)]),
+      Enemy("Glaring Magic Doll", False, [EnemyWeight(100)]),
+      Enemy("Mind Sphere", False, [EnemyWeight(75)]),
+      Enemy("Amethyst Elemental", False, [EnemyWeight(50)]),
+      Enemy("Hexagonal Mind", True, [EnemyWeight(1)]),
+      Enemy("Shadowcat", False, [EnemyWeight(0)]),
+      Enemy("Nightmare Foot Soldier", False, [EnemyWeight(0)]),
+    ]
 
     proximities = [
       TileProximity("Mind Sphere", 8, 3, 200),
@@ -435,7 +445,17 @@ class DreamPath2F(Floor):
       ArrowCell(62, 64, "Left"),
     ]
 
-    enemies = []
+    enemies = [
+      Enemy("Nightmare Chrysalis", False, [EnemyWeight(20)]),
+      Enemy("Nightmare Disciple", False, [EnemyWeight(40)]),
+      Enemy("Magic Circle Kedama", False, [EnemyWeight(60)]),
+      Enemy("Glaring Magic Doll", False, [EnemyWeight(80)]),
+      Enemy("Mind Sphere", False, [EnemyWeight(100)]),
+      Enemy("Amethyst Elemental", False, [EnemyWeight(100)]),
+      Enemy("Shadowcat", False, [EnemyWeight(50)]),
+      Enemy("Nightmare Foot Soldier", False, [EnemyWeight(25)]),
+      Enemy("Hexagonal Mind", True, [EnemyWeight(3)]),
+    ]
 
     proximities = [
       TileProximity("Mind Sphere", 8, 3, 200),
@@ -502,7 +522,38 @@ class Despair1F(Floor):
       RockCell(50, 50),
     ]
 
-    enemies = []
+    enemies = [
+      Enemy(
+        "Nightmare Chrysalis", False, [
+          EnemyWeight(100, BoundaryCheck.despair1f_area_check),
+          EnemyWeight(50, BoundaryCheck.despair1f_area_check_inv),
+        ],
+      ),
+      Enemy(
+        "Nightmare Disciple", False, [
+          EnemyWeight(100, BoundaryCheck.despair1f_area_check),
+          EnemyWeight(50, BoundaryCheck.despair1f_area_check_inv),
+        ],
+      ),
+      Enemy(
+        "Nightmare Foot Soldier", False, [
+          EnemyWeight(0, BoundaryCheck.despair1f_area_check),
+          EnemyWeight(50, BoundaryCheck.despair1f_area_check_inv),
+        ],
+      ),
+      Enemy(
+        "?????", False, [
+          EnemyWeight(0, BoundaryCheck.despair1f_area_check),
+          EnemyWeight(100, BoundaryCheck.despair1f_area_check_inv),
+        ],
+      ),
+      Enemy(
+        "????????", True, [
+          EnemyWeight(0, BoundaryCheck.despair1f_area_check),
+          EnemyWeight(5, BoundaryCheck.despair1f_area_check_inv),
+        ],
+      ),
+    ]
 
     proximities = []
 
@@ -544,9 +595,45 @@ class Anguish1F(Floor):
       TreasureCell(70, 105, ""),
     ]
 
-    enemies = []
+    enemies = [
+      Enemy("Nightmare Disciple", False, [EnemyWeight(50)]),
+      Enemy("Thieving Mouse", False, [EnemyWeight(100)]),
+      Enemy("Blossoming Fairy", False, [EnemyWeight(100)]),
+      Enemy("Old Sakura Informant", False, [EnemyWeight(33)]),
+      Enemy("Nightmare Foot Soldier", False, [EnemyWeight(100)]),
+      Enemy("Maneater Carp", True, [EnemyWeight(3)]),
+      Enemy("Swaying Dream Chrysalis", False, [EnemyWeight(60)]),
+      Enemy("Bakeneko Constable", False, [EnemyWeight(33)]),
+      Enemy("Great Bandit Mouse", True, [EnemyWeight(4)]),
+      Enemy("Affluent Manekineko", True, [EnemyWeight(1)]),
+      Enemy("Brightwind Flutterers", False, [EnemyWeight(0)]),
+    ]
 
-    proximities = []
+    proximities = [
+      TileProximity("Thieving Mouse", 6, 2, 200),
+      TileProximity("Thieving Mouse", 7, 2, 200),
+      TileProximity("Blossoming Fairy", 12, 1, 200),
+      TileProximity("Blossoming Fairy", 21, 1, 200),
+      TileProximity("Blossoming Fairy", 26, 1, 200),
+      TileProximity("Maneater Carp", 30, 0, 66),
+      TileProximity("Bakeneko Constable", 9, 2, 200),
+      TileProximity("Bakeneko Constable", 10, 2, 200),
+      TileProximity("Brightwind Flutterers", 20, 1, 100),
+      TileProximity("Great Bandit Mouse", 13, 3, 60),
+      TileProximity("Affluent Manekineko", 25, 2, 40),
+      TileProximity("Old Sakura Informant", 22, 1, 100),
+      TileProximity("Oni Ginkgo Seed", 35, 1, 200),
+      TileProximity("Affluent Manekineko", 31, 1, 40),
+      TileProximity("Oni Ginkgo Sage", 36, 2, 50),
+      TileProximity("Venerable Elder Ginkgo", 33, 3, 300),
+      TileProximity("Venerable Elder Ginkgo", 34, 3, 300),
+      TileProximity("Mist Beast of the Lost Dream", 37, 1, 100),
+      TileProximity("Oni Ginkgo Sage", 38, 1, 20),
+      TileProximity("Thieving Mouse", 2, 2, 200),
+      TileProximity("Thieving Mouse", 11, 2, 200),
+      TileProximity("Symbol of the Formless Moon", 39, 1, 30),
+      TileProximity("Maneater Carp", 27, 1, 80),
+    ]
 
     def __init__(self):
         super().__init__(4, 1, self.enemies, self.proximities, self.tiles, {
@@ -603,9 +690,104 @@ class Anguish2F(Floor):
       TreasureCell(97, 27, ""),
     ]
 
-    enemies = []
+    enemies = [
+      Enemy(
+        "Nightmare Disciple", False, [
+          EnemyWeight(25, BoundaryCheck.anguish2f_upper_check),
+          EnemyWeight(0, BoundaryCheck.anguish2f_upper_check_inv),
+        ],
+      ),
+      Enemy(
+        "Thieving Mouse", False, [
+          EnemyWeight(50, BoundaryCheck.anguish2f_upper_check),
+          EnemyWeight(0, BoundaryCheck.anguish2f_upper_check_inv),
+        ],
+      ),
+      Enemy("Blossoming Fairy", False, [EnemyWeight(50)]),
+      Enemy("Old Sakura Informant", False, [EnemyWeight(50)]),
+      Enemy(
+        "Nightmare Foot Soldier", False, [
+          EnemyWeight(100, BoundaryCheck.anguish2f_upper_check),
+          EnemyWeight(66, BoundaryCheck.anguish2f_upper_check_inv),
+        ],
+      ),
+      Enemy("Maneater Carp", True, [EnemyWeight(10)]),
+      Enemy(
+        "Swaying Dream Chrysalis", False, [
+          EnemyWeight(100, BoundaryCheck.anguish2f_upper_check),
+          EnemyWeight(66, BoundaryCheck.anguish2f_upper_check_inv),
+        ],
+      ),
+      Enemy("Bakeneko Constable", False, [EnemyWeight(66)]),
+      Enemy(
+        "Topaz Elemental", False, [
+          EnemyWeight(50, BoundaryCheck.anguish2f_upper_check),
+          EnemyWeight(100, BoundaryCheck.anguish2f_upper_check_inv),
+        ],
+      ),
+      Enemy(
+        "Brightwind Flutterers", False, [
+          EnemyWeight(33, BoundaryCheck.anguish2f_upper_check),
+          EnemyWeight(100, BoundaryCheck.anguish2f_upper_check_inv),
+        ],
+      ),
+      Enemy(
+        "Great Bandit Mouse", True, [
+          EnemyWeight(2, BoundaryCheck.anguish2f_upper_check),
+          EnemyWeight(1, BoundaryCheck.anguish2f_upper_check_inv),
+        ],
+      ),
+      Enemy(
+        "Affluent Manekineko", True, [
+          EnemyWeight(2, BoundaryCheck.anguish2f_upper_check),
+          EnemyWeight(1, BoundaryCheck.anguish2f_upper_check_inv),
+        ],
+      ),
+      Enemy(
+        "Oni Ginkgo Seed", False, [
+          EnemyWeight(0, BoundaryCheck.anguish2f_upper_check),
+          EnemyWeight(100, BoundaryCheck.anguish2f_upper_check_inv),
+        ],
+      ),
+      Enemy(
+        "Venerable Elder Ginkgo", False, [
+          EnemyWeight(0, BoundaryCheck.anguish2f_upper_check),
+          EnemyWeight(100, BoundaryCheck.anguish2f_upper_check_inv),
+        ],
+      ),
+      Enemy(
+        "Oni Ginkgo Sage", True, [
+          EnemyWeight(0, BoundaryCheck.anguish2f_upper_check),
+          EnemyWeight(3, BoundaryCheck.anguish2f_upper_check_inv),
+        ],
+      ),
+    ]
 
-    proximities = []
+    proximities = [
+      TileProximity("Thieving Mouse", 6, 2, 200),
+      TileProximity("Thieving Mouse", 7, 2, 200),
+      TileProximity("Blossoming Fairy", 12, 1, 200),
+      TileProximity("Blossoming Fairy", 21, 1, 200),
+      TileProximity("Blossoming Fairy", 26, 1, 200),
+      TileProximity("Maneater Carp", 30, 0, 66),
+      TileProximity("Bakeneko Constable", 9, 2, 200),
+      TileProximity("Bakeneko Constable", 10, 2, 200),
+      TileProximity("Brightwind Flutterers", 20, 1, 100),
+      TileProximity("Great Bandit Mouse", 13, 3, 60),
+      TileProximity("Affluent Manekineko", 25, 2, 40),
+      TileProximity("Old Sakura Informant", 22, 1, 100),
+      TileProximity("Oni Ginkgo Seed", 35, 1, 200),
+      TileProximity("Affluent Manekineko", 31, 1, 40),
+      TileProximity("Oni Ginkgo Sage", 36, 2, 50),
+      TileProximity("Venerable Elder Ginkgo", 33, 3, 300),
+      TileProximity("Venerable Elder Ginkgo", 34, 3, 300),
+      TileProximity("Mist Beast of the Lost Dream", 37, 1, 100),
+      TileProximity("Oni Ginkgo Sage", 38, 1, 20),
+      TileProximity("Thieving Mouse", 2, 2, 200),
+      TileProximity("Thieving Mouse", 11, 2, 200),
+      TileProximity("Symbol of the Formless Moon", 39, 1, 30),
+      TileProximity("Maneater Carp", 27, 1, 80),
+    ]
 
     def __init__(self):
         super().__init__(4, 2, self.enemies, self.proximities, self.tiles, {
@@ -657,9 +839,58 @@ class Anguish3F(Floor):
       TreasureCell(85, 97, ""),
     ]
 
-    enemies = []
+    enemies = [
+      Enemy("Nightmare Disciple", False, [EnemyWeight(10)]),
+      Enemy("Thieving Mouse", False, [EnemyWeight(25)]),
+      Enemy("Blossoming Fairy", False, [EnemyWeight(25)]),
+      Enemy("Old Sakura Informant", False, [EnemyWeight(25)]),
+      Enemy("Nightmare Foot Soldier", False, [EnemyWeight(25)]),
+      Enemy("Maneater Carp", True, [EnemyWeight(25)]),
+      Enemy("Swaying Dream Chrysalis", False, [EnemyWeight(25)]),
+      Enemy("Bakeneko Constable", False, [EnemyWeight(25)]),
+      Enemy("Topaz Elemental", False, [EnemyWeight(50)]),
+      Enemy("Brightwind Flutterers", False, [EnemyWeight(50)]),
+      Enemy("Oni Ginkgo Seed", False, [EnemyWeight(50)]),
+      Enemy("Venerable Elder Ginkgo", False, [EnemyWeight(50)]),
+      Enemy("Spring Breeze Kedama", False, [EnemyWeight(100)]),
+      Enemy("Swaying Dream Apostle", False, [EnemyWeight(100)]),
+      Enemy("Oni Ginkgo Blossom", False, [EnemyWeight(100)]),
+      Enemy(
+        "Mist Beast of the Lost Dream", False, [
+          EnemyWeight(100, BoundaryCheck.anguish3f_lower_check),
+        ],
+      ),
+      Enemy("Great Bandit Mouse", True, [EnemyWeight(1)]),
+      Enemy("Affluent Manekineko", True, [EnemyWeight(2)]),
+      Enemy("Oni Ginkgo Sage", True, [EnemyWeight(3)]),
+      Enemy("Symbol of Light and Wind", True, [EnemyWeight(4)]),
+    ]
 
-    proximities = []
+    proximities = [
+      TileProximity("Thieving Mouse", 6, 2, 200),
+      TileProximity("Thieving Mouse", 7, 2, 200),
+      TileProximity("Blossoming Fairy", 12, 1, 200),
+      TileProximity("Blossoming Fairy", 21, 1, 200),
+      TileProximity("Blossoming Fairy", 26, 1, 200),
+      TileProximity("Maneater Carp", 30, 0, 66),
+      TileProximity("Bakeneko Constable", 9, 2, 200),
+      TileProximity("Bakeneko Constable", 10, 2, 200),
+      TileProximity("Brightwind Flutterers", 20, 1, 100),
+      TileProximity("Great Bandit Mouse", 13, 3, 60),
+      TileProximity("Affluent Manekineko", 25, 2, 40),
+      TileProximity("Old Sakura Informant", 22, 1, 100),
+      TileProximity("Oni Ginkgo Seed", 35, 1, 200),
+      TileProximity("Affluent Manekineko", 31, 1, 40),
+      TileProximity("Oni Ginkgo Sage", 36, 2, 50),
+      TileProximity("Venerable Elder Ginkgo", 33, 3, 300),
+      TileProximity("Venerable Elder Ginkgo", 34, 3, 300),
+      TileProximity("Mist Beast of the Lost Dream", 37, 1, 100),
+      TileProximity("Oni Ginkgo Sage", 38, 1, 20),
+      TileProximity("Thieving Mouse", 2, 2, 200),
+      TileProximity("Thieving Mouse", 11, 2, 200),
+      TileProximity("Symbol of the Formless Moon", 39, 1, 30),
+      TileProximity("Maneater Carp", 27, 1, 80),
+    ]
 
     def __init__(self):
         super().__init__(4, 3, self.enemies, self.proximities, self.tiles, {
@@ -700,9 +931,51 @@ class Fragile1F(Floor):
       TreasureCell(93, 93, ""),
     ]
 
-    enemies = []
+    enemies = [
+      Enemy("Terror-Sucking Sapling", False, [EnemyWeight(60)]),
+      Enemy("Wetlands Onibi", False, [EnemyWeight(80)]),
+      Enemy("Fluorescent Dimflower", False, [EnemyWeight(100)]),
+      Enemy("Zirconia Elemental", False, [EnemyWeight(80)]),
+      Enemy("Marsh Deathsprite", False, [EnemyWeight(60)]),
+      Enemy("Wetlands Flier", False, [EnemyWeight(40)]),
+      Enemy("Fluorescent Shineflower", True, [EnemyWeight(4)]),
+      Enemy("Raging Swamp Monster", True, [EnemyWeight(1)]),
+      Enemy("Swampstone Kedama", False, [EnemyWeight(0)]),
+      Enemy("Swampland Assassin", False, [EnemyWeight(0)]),
+      Enemy("Despair of the Drowning", False, [EnemyWeight(0)]),
+      Enemy("Tin-Tinted Fairy", False, [EnemyWeight(0)]),
+      Enemy("Moonlight Dancer", False, [EnemyWeight(0)]),
+      Enemy("Terror-Gluttonizing Tree", False, [EnemyWeight(0)]),
+      Enemy("Moonlight Necromancer", False, [EnemyWeight(0)]),
+      Enemy("Soldier of the Sorrowful Dream", False, [EnemyWeight(0)]),
+    ]
 
-    proximities = []
+    proximities = [
+      TileProximity("Terror-Sucking Sapling", 1, 0, 100),
+      TileProximity("Terror-Sucking Sapling", 3, 0, 100),
+      TileProximity("Wetlands Onibi", 4, 0, 100),
+      TileProximity("Marsh Deathsprite", 2, 0, 100),
+      TileProximity("Marsh Deathsprite", 7, 0, 100),
+      TileProximity("Wetlands Flier", 18, 1, 200),
+      TileProximity("Swampstone Kedama", 13, 1, 200),
+      TileProximity("Swampland Assassin", 24, 2, 100),
+      TileProximity("Despair of the Drowning", 30, 2, 100),
+      TileProximity("Despair of the Drowning", 31, 2, 100),
+      TileProximity("Despair of the Drowning", 32, 2, 100),
+      TileProximity("Despair of the Drowning", 33, 2, 100),
+      TileProximity("Tin-Tinted Fairy", 13, 1, 200),
+      TileProximity("Moonlight Dancer", 19, 2, 100),
+      TileProximity("Moonlight Dancer", 20, 2, 100),
+      TileProximity("Terror-Gluttonizing Tree", 25, 1, 100),
+      TileProximity("Moonlight Necromancer", 34, 1, 200),
+      TileProximity("Tin-Tinted Fairy", 12, 1, 200),
+      TileProximity("Soldier of the Sorrowful Dream", 16, 1, 100),
+      TileProximity("Soldier of the Sorrowful Dream", 17, 1, 200),
+      TileProximity("Swampland Assassin", 23, 2, 100),
+      TileProximity("Wetlands Onibi", 5, 0, 100),
+      TileProximity("Raging Swamp Monster", 35, 1, 66),
+      TileProximity("Fluorescent Shineflower", 15, 3, 132),
+    ]
 
     def __init__(self):
         super().__init__(5, 1, self.enemies, self.proximities, self.tiles, {
@@ -820,9 +1093,86 @@ class Fragile2F(Floor):
       TreasureCell(77, 117, ""),
     ]
 
-    enemies = []
+    enemies = [
+      Enemy("Wetlands Onibi", False, [EnemyWeight(66)]),
+      Enemy(
+        "Fluorescent Dimflower", False, [
+          EnemyWeight(50, BoundaryCheck.fragile_top_left_check),
+          EnemyWeight(0, BoundaryCheck.fragile_top_left_check_inv),
+        ],
+      ),
+      Enemy(
+        "Zirconia Elemental", False, [
+          EnemyWeight(50, BoundaryCheck.fragile_top_left_check),
+          EnemyWeight(33, BoundaryCheck.fragile_top_left_check_inv),
+        ],
+      ),
+      Enemy(
+        "Marsh Deathsprite", False, [
+          EnemyWeight(100, BoundaryCheck.fragile_top_left_check),
+          EnemyWeight(66, BoundaryCheck.fragile_top_left_check_inv),
+        ],
+      ),
+      Enemy(
+        "Wetlands Flier", False, [
+          EnemyWeight(60, BoundaryCheck.fragile_top_left_check),
+          EnemyWeight(100, BoundaryCheck.fragile_top_left_check_inv),
+        ],
+      ),
+      Enemy("Swampstone Kedama", False, [EnemyWeight(100)]),
+      Enemy("Moonlight Necromancer", False, [EnemyWeight(100)]),
+      Enemy("Fluorescent Shineflower", True, [EnemyWeight(1)]),
+      Enemy("Raging Swamp Monster", True, [EnemyWeight(4)]),
+      Enemy(
+        "Terror-Sucking Sapling", False, [
+          EnemyWeight(0, BoundaryCheck.fragile_top_left_check),
+          EnemyWeight(33, BoundaryCheck.fragile_top_left_check_inv),
+        ],
+      ),
+      Enemy(
+        "Swampland Assassin", False, [
+          EnemyWeight(0, BoundaryCheck.fragile_top_left_check),
+          EnemyWeight(100, BoundaryCheck.fragile_top_left_check_inv),
+        ],
+      ),
+      Enemy(
+        "Despair of the Drowning", False, [
+          EnemyWeight(0, BoundaryCheck.fragile_top_left_check),
+          EnemyWeight(100, BoundaryCheck.fragile_top_left_check_inv),
+        ],
+      ),
+      Enemy("Tin-Tinted Fairy", False, [EnemyWeight(0)]),
+      Enemy("Moonlight Dancer", False, [EnemyWeight(0)]),
+      Enemy("Terror-Gluttonizing Tree", False, [EnemyWeight(0)]),
+      Enemy("Soldier of the Sorrowful Dream", False, [EnemyWeight(0)]),
+    ]
 
-    proximities = []
+    proximities = [
+      TileProximity("Terror-Sucking Sapling", 1, 0, 100),
+      TileProximity("Terror-Sucking Sapling", 3, 0, 100),
+      TileProximity("Wetlands Onibi", 4, 0, 100),
+      TileProximity("Marsh Deathsprite", 2, 0, 100),
+      TileProximity("Marsh Deathsprite", 7, 0, 100),
+      TileProximity("Wetlands Flier", 18, 1, 200),
+      TileProximity("Swampstone Kedama", 13, 1, 200),
+      TileProximity("Swampland Assassin", 24, 2, 100),
+      TileProximity("Despair of the Drowning", 30, 2, 100),
+      TileProximity("Despair of the Drowning", 31, 2, 100),
+      TileProximity("Despair of the Drowning", 32, 2, 100),
+      TileProximity("Despair of the Drowning", 33, 2, 100),
+      TileProximity("Tin-Tinted Fairy", 13, 1, 200),
+      TileProximity("Moonlight Dancer", 19, 2, 100),
+      TileProximity("Moonlight Dancer", 20, 2, 100),
+      TileProximity("Terror-Gluttonizing Tree", 25, 1, 100),
+      TileProximity("Moonlight Necromancer", 34, 1, 200),
+      TileProximity("Tin-Tinted Fairy", 12, 1, 200),
+      TileProximity("Soldier of the Sorrowful Dream", 16, 1, 100),
+      TileProximity("Soldier of the Sorrowful Dream", 17, 1, 200),
+      TileProximity("Swampland Assassin", 23, 2, 100),
+      TileProximity("Wetlands Onibi", 5, 0, 100),
+      TileProximity("Raging Swamp Monster", 35, 1, 66),
+      TileProximity("Fluorescent Shineflower", 15, 3, 132),
+    ]
 
     def __init__(self):
         super().__init__(5, 2, self.enemies, self.proximities, self.tiles, {
@@ -949,9 +1299,62 @@ class Fragile3F(Floor):
       TreasureCell(54, 117, ""),
     ]
 
-    enemies = []
+    enemies = [
+      Enemy("Terror-Sucking Sapling", False, [EnemyWeight(25)]),
+      Enemy("Wetlands Onibi", False, [EnemyWeight(66)]),
+      Enemy("Fluorescent Dimflower", False, [EnemyWeight(25)]),
+      Enemy("Zirconia Elemental", False, [EnemyWeight(25)]),
+      Enemy("Marsh Deathsprite", False, [EnemyWeight(25)]),
+      Enemy("Wetlands Flier", False, [EnemyWeight(66)]),
+      Enemy("Swampstone Kedama", False, [EnemyWeight(50)]),
+      Enemy("Moonlight Necromancer", False, [EnemyWeight(50)]),
+      Enemy("Swampland Assassin", False, [EnemyWeight(50)]),
+      Enemy("Despair of the Drowning", False, [EnemyWeight(50)]),
+      Enemy("Tin-Tinted Fairy", False, [EnemyWeight(100)]),
+      Enemy("Soldier of the Sorrowful Dream", False, [EnemyWeight(100)]),
+      Enemy("Moonlight Dancer", False, [EnemyWeight(100)]),
+      Enemy(
+        "Terror-Gluttonizing Tree", False, [
+          EnemyWeight(133, BoundaryCheck.fragile_top_left_check),
+          EnemyWeight(33, BoundaryCheck.fragile_top_left_check_inv),
+        ],
+      ),
+      Enemy(
+        "Wildscream Seedbed", True, [
+          EnemyWeight(6, BoundaryCheck.fragile_top_left_check),
+          EnemyWeight(2, BoundaryCheck.fragile_top_left_check_inv),
+        ],
+      ),
+      Enemy("Fluorescent Shineflower", True, [EnemyWeight(1)]),
+      Enemy("Raging Swamp Monster", True, [EnemyWeight(2)]),
+    ]
 
-    proximities = []
+    proximities = [
+      TileProximity("Terror-Sucking Sapling", 1, 0, 100),
+      TileProximity("Terror-Sucking Sapling", 3, 0, 100),
+      TileProximity("Wetlands Onibi", 4, 0, 100),
+      TileProximity("Marsh Deathsprite", 2, 0, 100),
+      TileProximity("Marsh Deathsprite", 7, 0, 100),
+      TileProximity("Wetlands Flier", 18, 1, 200),
+      TileProximity("Swampstone Kedama", 13, 1, 200),
+      TileProximity("Swampland Assassin", 24, 2, 100),
+      TileProximity("Despair of the Drowning", 30, 2, 100),
+      TileProximity("Despair of the Drowning", 31, 2, 100),
+      TileProximity("Despair of the Drowning", 32, 2, 100),
+      TileProximity("Despair of the Drowning", 33, 2, 100),
+      TileProximity("Tin-Tinted Fairy", 13, 1, 200),
+      TileProximity("Moonlight Dancer", 19, 2, 100),
+      TileProximity("Moonlight Dancer", 20, 2, 100),
+      TileProximity("Terror-Gluttonizing Tree", 25, 1, 100),
+      TileProximity("Moonlight Necromancer", 34, 1, 200),
+      TileProximity("Tin-Tinted Fairy", 12, 1, 200),
+      TileProximity("Soldier of the Sorrowful Dream", 16, 1, 100),
+      TileProximity("Soldier of the Sorrowful Dream", 17, 1, 200),
+      TileProximity("Swampland Assassin", 23, 2, 100),
+      TileProximity("Wetlands Onibi", 5, 0, 100),
+      TileProximity("Raging Swamp Monster", 35, 1, 66),
+      TileProximity("Fluorescent Shineflower", 15, 3, 132),
+    ]
 
     def __init__(self):
         super().__init__(5, 3, self.enemies, self.proximities, self.tiles, {
@@ -1035,9 +1438,38 @@ class Unforgiven1F(Floor):
       TreasureCell(82, 119, ""),
     ]
 
-    enemies = []
+    enemies = [
+      Enemy("Belligerent Hitodama", False, [EnemyWeight(100)]),
+      Enemy("Lava Child", False, [EnemyWeight(90)]),
+      Enemy("Watchdog of the Battlefield", False, [EnemyWeight(80)]),
+      Enemy("Orb of Flame", False, [EnemyWeight(70)]),
+      Enemy("Blazing Kedama", False, [EnemyWeight(60)]),
+      Enemy("Lava Swallower", True, [EnemyWeight(5)]),
+      Enemy("Circle of Flame", True, [EnemyWeight(5)]),
+      Enemy("Victim of Slaughter", False, [EnemyWeight(0)]),
+      Enemy("Blood-Sucking Blade", False, [EnemyWeight(0)]),
+      Enemy("Slaughter Avenger", True, [EnemyWeight(0)]),
+    ]
 
-    proximities = []
+    proximities = [
+      TileProximity("Belligerent Hitodama", 2, 0, 100),
+      TileProximity("Lava Child", 18, 2, 80),
+      TileProximity("Watchdog of the Battlefield", 11, 1, 40),
+      TileProximity("Watchdog of the Battlefield", 12, 1, 60),
+      TileProximity("Watchdog of the Battlefield", 13, 1, 80),
+      TileProximity("Orb of Flame", 14, 2, 80),
+      TileProximity("Orb of Flame", 13, 2, 50),
+      TileProximity("Lava Swallower", 5, 1, 100),
+      TileProximity("Victim of Slaughter", 17, 2, 100),
+      TileProximity("Blood-Sucking Blade", 19, 2, 60),
+      TileProximity("Circle of Flame", 3, 0, 20),
+      TileProximity("Slaughter Avenger", 23, 1, 50),
+      TileProximity("Circle of Flame", 4, 0, 20),
+      TileProximity("Smelter Ruby", 22, 2, 80),
+      TileProximity("Blaze Golem", 20, 2, 60),
+      TileProximity("Nightmare Premonition", 28, 1, 50),
+      TileProximity("Ruby Blaze Golem", 21, 1, 32),
+    ]
 
     def __init__(self):
         super().__init__(6, 1, self.enemies, self.proximities, self.tiles, {
@@ -1174,9 +1606,93 @@ class Unforgiven2F(Floor):
       TreasureCell(46, 85, ""),
     ]
 
-    enemies = []
+    enemies = [
+      Enemy(
+        "Belligerent Hitodama", False, [
+          EnemyWeight(60, BoundaryCheck.unforgiven2f_lava_check),
+          EnemyWeight(20, BoundaryCheck.unforgiven2f_lava_check_inv),
+        ],
+      ),
+      Enemy(
+        "Lava Child", False, [
+          EnemyWeight(70, BoundaryCheck.unforgiven2f_lava_check),
+          EnemyWeight(30, BoundaryCheck.unforgiven2f_lava_check_inv),
+        ],
+      ),
+      Enemy(
+        "Watchdog of the Battlefield", False, [
+          EnemyWeight(80, BoundaryCheck.unforgiven2f_lava_check),
+          EnemyWeight(40, BoundaryCheck.unforgiven2f_lava_check_inv),
+        ],
+      ),
+      Enemy(
+        "Orb of Flame", False, [
+          EnemyWeight(90, BoundaryCheck.unforgiven2f_lava_check),
+          EnemyWeight(50, BoundaryCheck.unforgiven2f_lava_check_inv),
+        ],
+      ),
+      Enemy(
+        "Blazing Kedama", False, [
+          EnemyWeight(100, BoundaryCheck.unforgiven2f_lava_check),
+          EnemyWeight(60, BoundaryCheck.unforgiven2f_lava_check_inv),
+        ],
+      ),
+      Enemy("Lava Swallower", True, [EnemyWeight(5)]),
+      Enemy(
+        "Victim of Slaughter", False, [
+          EnemyWeight(110, BoundaryCheck.unforgiven2f_lava_check),
+          EnemyWeight(70, BoundaryCheck.unforgiven2f_lava_check_inv),
+        ],
+      ),
+      Enemy(
+        "Scarlet Fairy", False, [
+          EnemyWeight(120, BoundaryCheck.unforgiven2f_lava_check),
+          EnemyWeight(80, BoundaryCheck.unforgiven2f_lava_check_inv),
+        ],
+      ),
+      Enemy("Circle of Flame", True, [EnemyWeight(2)]),
+      Enemy(
+        "Ruby Blaze Golem", True, [
+          EnemyWeight(5, BoundaryCheck.unforgiven2f_lava_check),
+          EnemyWeight(4, BoundaryCheck.unforgiven2f_lava_check_inv),
+        ],
+      ),
+      Enemy(
+        "Smelter Ruby", False, [
+          EnemyWeight(0, BoundaryCheck.unforgiven2f_lava_check),
+          EnemyWeight(90, BoundaryCheck.unforgiven2f_lava_check_inv),
+        ],
+      ),
+      Enemy(
+        "Blood-Sucking Blade", False, [
+          EnemyWeight(0, BoundaryCheck.unforgiven2f_lava_check),
+          EnemyWeight(100, BoundaryCheck.unforgiven2f_lava_check_inv),
+        ],
+      ),
+      Enemy("Blaze Golem", False, [EnemyWeight(0)]),
+      Enemy("Nightmare Premonition", False, [EnemyWeight(0)]),
+      Enemy("Slaughter Avenger", True, [EnemyWeight(0)]),
+    ]
 
-    proximities = []
+    proximities = [
+      TileProximity("Belligerent Hitodama", 2, 0, 100),
+      TileProximity("Lava Child", 18, 2, 80),
+      TileProximity("Watchdog of the Battlefield", 11, 1, 40),
+      TileProximity("Watchdog of the Battlefield", 12, 1, 60),
+      TileProximity("Watchdog of the Battlefield", 13, 1, 80),
+      TileProximity("Orb of Flame", 14, 2, 80),
+      TileProximity("Orb of Flame", 13, 2, 50),
+      TileProximity("Lava Swallower", 5, 1, 100),
+      TileProximity("Victim of Slaughter", 17, 2, 100),
+      TileProximity("Blood-Sucking Blade", 19, 2, 60),
+      TileProximity("Circle of Flame", 3, 0, 20),
+      TileProximity("Slaughter Avenger", 23, 1, 50),
+      TileProximity("Circle of Flame", 4, 0, 20),
+      TileProximity("Smelter Ruby", 22, 2, 80),
+      TileProximity("Blaze Golem", 20, 2, 60),
+      TileProximity("Nightmare Premonition", 28, 1, 50),
+      TileProximity("Ruby Blaze Golem", 21, 1, 32),
+    ]
 
     def __init__(self):
         super().__init__(6, 2, self.enemies, self.proximities, self.tiles, {
@@ -1281,9 +1797,45 @@ class Unforgiven3F(Floor):
       TreasureCell(70, 109, ""),
     ]
 
-    enemies = []
+    enemies = [
+      Enemy("Belligerent Hitodama", False, [EnemyWeight(66)]),
+      Enemy("Lava Child", False, [EnemyWeight(20)]),
+      Enemy("Watchdog of the Battlefield", False, [EnemyWeight(30)]),
+      Enemy("Orb of Flame", False, [EnemyWeight(40)]),
+      Enemy("Blazing Kedama", False, [EnemyWeight(50)]),
+      Enemy("Lava Swallower", True, [EnemyWeight(5)]),
+      Enemy("Victim of Slaughter", False, [EnemyWeight(60)]),
+      Enemy("Scarlet Fairy", False, [EnemyWeight(70)]),
+      Enemy("Smelter Ruby", False, [EnemyWeight(80)]),
+      Enemy("Blood-Sucking Blade", False, [EnemyWeight(90)]),
+      Enemy("Blaze Golem", False, [EnemyWeight(100)]),
+      Enemy("Ruby Elemental", False, [EnemyWeight(100)]),
+      Enemy("Nightmare Premonition", False, [EnemyWeight(100)]),
+      Enemy("Orthrus of the Battlefield", False, [EnemyWeight(50)]),
+      Enemy("Circle of Flame", True, [EnemyWeight(2)]),
+      Enemy("Ruby Blaze Golem", True, [EnemyWeight(3)]),
+      Enemy("Slaughter Avenger", True, [EnemyWeight(5)]),
+    ]
 
-    proximities = []
+    proximities = [
+      TileProximity("Belligerent Hitodama", 2, 0, 100),
+      TileProximity("Lava Child", 18, 2, 80),
+      TileProximity("Watchdog of the Battlefield", 11, 1, 40),
+      TileProximity("Watchdog of the Battlefield", 12, 1, 60),
+      TileProximity("Watchdog of the Battlefield", 13, 1, 80),
+      TileProximity("Orb of Flame", 14, 2, 80),
+      TileProximity("Orb of Flame", 13, 2, 50),
+      TileProximity("Lava Swallower", 5, 1, 100),
+      TileProximity("Victim of Slaughter", 17, 2, 100),
+      TileProximity("Blood-Sucking Blade", 19, 2, 60),
+      TileProximity("Circle of Flame", 3, 0, 20),
+      TileProximity("Slaughter Avenger", 23, 1, 50),
+      TileProximity("Circle of Flame", 4, 0, 20),
+      TileProximity("Smelter Ruby", 22, 2, 80),
+      TileProximity("Blaze Golem", 20, 2, 60),
+      TileProximity("Nightmare Premonition", 28, 1, 50),
+      TileProximity("Ruby Blaze Golem", 21, 1, 32),
+    ]
 
     def __init__(self):
         super().__init__(6, 3, self.enemies, self.proximities, self.tiles, {
@@ -1334,9 +1886,55 @@ class Solitary1F(Floor):
       TreasureCell(52, 107, ""),
     ]
 
-    enemies = []
+    enemies = [
+      Enemy("Solitude-Peddling Girl", False, [EnemyWeight(100)]),
+      Enemy("Crystal Cracker", False, [EnemyWeight(100)]),
+      Enemy("Frost Baby", False, [EnemyWeight(90)]),
+      Enemy("Freezing Widow", False, [EnemyWeight(80)]),
+      Enemy("Lapis-Blue Fairy", False, [EnemyWeight(70)]),
+      Enemy("Frigid Shellbug", False, [EnemyWeight(50)]),
+      Enemy("Crystal Eater", True, [EnemyWeight(4)]),
+      Enemy("Silver Wolf Darling", True, [EnemyWeight(1)]),
+      Enemy("Silver Wolf", False, [EnemyWeight(0)]),
+      Enemy("Nightmare Manifest", False, [EnemyWeight(0)]),
+      Enemy("Frost Golem", False, [EnemyWeight(0)]),
+      Enemy("Crystal Seed", False, [EnemyWeight(0)]),
+      Enemy("Twinkling Icicle", False, [EnemyWeight(0)]),
+      Enemy("Ice Crystal Warlock", False, [EnemyWeight(0)]),
+    ]
 
-    proximities = []
+    proximities = [
+      TileProximity("Solitude-Peddling Girl", 1, 0, 50),
+      TileProximity("Freezing Widow", 15, 2, 100),
+      TileProximity("Frigid Shellbug", 2, 1, 200),
+      TileProximity("Frigid Shellbug", 3, 1, 200),
+      TileProximity("Silver Wolf", 12, 2, 100),
+      TileProximity("Nightmare Manifest", 28, 2, 60),
+      TileProximity("Frost Golem", 10, 1, 200),
+      TileProximity("Crystal Eater", 45, 1, 50),
+      TileProximity("Crystal Eater", 45, 2, 30),
+      TileProximity("Solitude-Peddling Girl", 18, 0, 50),
+      TileProximity("Crystal Cracker", 31, 0, 50),
+      TileProximity("Frost Baby", 42, 2, 100),
+      TileProximity("Crystal Seed", 43, 1, 100),
+      TileProximity("Crystal Seed", 44, 1, 100),
+      TileProximity("Twinkling Icicle", 25, 1, 200),
+      TileProximity("Frost Golem", 26, 2, 60),
+      TileProximity("Frost Golem", 27, 2, 60),
+      TileProximity("Crystal Cracker", 32, 0, 50),
+      TileProximity("Crystal Cracker", 33, 0, 50),
+      TileProximity("Ice Crystal Warlock", 40, 1, 200),
+      TileProximity("Ice Crystal Warlock", 41, 1, 200),
+      TileProximity("Twinkling Icicle", 23, 1, 200),
+      TileProximity("Twinkling Icicle", 24, 1, 200),
+      TileProximity("Silver Wolf Darling", 20, 1, 30),
+      TileProximity("Silver Wolf Darling", 21, 1, 30),
+      TileProximity("Silver Wolf Darling", 22, 1, 30),
+      TileProximity("Nightmare Manifest", 29, 2, 60),
+      TileProximity("Nightmare Manifest", 30, 2, 60),
+      TileProximity("Queen of the Blizzard", 49, 2, 60),
+      TileProximity("Solitude-Peddling Girl", 19, 0, 50),
+    ]
 
     def __init__(self):
         super().__init__(7, 1, self.enemies, self.proximities, self.tiles, {
@@ -1377,9 +1975,127 @@ class Solitary2F(Floor):
       TreasureCell(57, 101, ""),
     ]
 
-    enemies = []
+    enemies = [
+      Enemy(
+        "Solitude-Peddling Girl", False, [
+          EnemyWeight(50, BoundaryCheck.solitary2f_corner_check),
+          EnemyWeight(10, BoundaryCheck.solitary2f_corner_check_inv),
+        ],
+      ),
+      Enemy(
+        "Crystal Cracker", False, [
+          EnemyWeight(50, BoundaryCheck.solitary2f_corner_check),
+          EnemyWeight(20, BoundaryCheck.solitary2f_corner_check_inv),
+        ],
+      ),
+      Enemy(
+        "Frost Baby", False, [
+          EnemyWeight(50, BoundaryCheck.solitary2f_corner_check),
+          EnemyWeight(30, BoundaryCheck.solitary2f_corner_check_inv),
+        ],
+      ),
+      Enemy(
+        "Freezing Widow", False, [
+          EnemyWeight(66, BoundaryCheck.solitary2f_corner_check),
+          EnemyWeight(40, BoundaryCheck.solitary2f_corner_check_inv),
+        ],
+      ),
+      Enemy(
+        "Lapis-Blue Fairy", False, [
+          EnemyWeight(75, BoundaryCheck.solitary2f_corner_check),
+          EnemyWeight(50, BoundaryCheck.solitary2f_corner_check_inv),
+        ],
+      ),
+      Enemy(
+        "Frigid Shellbug", False, [
+          EnemyWeight(50, BoundaryCheck.solitary2f_corner_check),
+          EnemyWeight(60, BoundaryCheck.solitary2f_corner_check_inv),
+        ],
+      ),
+      Enemy(
+        "Ice Crystal Warlock", False, [
+          EnemyWeight(100, BoundaryCheck.solitary2f_corner_check),
+          EnemyWeight(70, BoundaryCheck.solitary2f_corner_check_inv),
+        ],
+      ),
+      Enemy(
+        "Poisonous Prison Bee", False, [
+          EnemyWeight(100, BoundaryCheck.solitary2f_corner_check),
+          EnemyWeight(80, BoundaryCheck.solitary2f_corner_check_inv),
+        ],
+      ),
+      Enemy(
+        "Silver Wolf", False, [
+          EnemyWeight(75, BoundaryCheck.solitary2f_corner_check),
+          EnemyWeight(90, BoundaryCheck.solitary2f_corner_check_inv),
+        ],
+      ),
+      Enemy(
+        "Crystal Eater", True, [
+          EnemyWeight(1, BoundaryCheck.solitary2f_corner_check),
+          EnemyWeight(2, BoundaryCheck.solitary2f_corner_check_inv),
+        ],
+      ),
+      Enemy(
+        "Silver Wolf Darling", True, [
+          EnemyWeight(4, BoundaryCheck.solitary2f_corner_check),
+          EnemyWeight(5, BoundaryCheck.solitary2f_corner_check_inv),
+        ],
+      ),
+      Enemy(
+        "Crystal Seed", False, [
+          EnemyWeight(0, BoundaryCheck.solitary2f_corner_check),
+          EnemyWeight(100, BoundaryCheck.solitary2f_corner_check_inv),
+        ],
+      ),
+      Enemy(
+        "Twinkling Icicle", False, [
+          EnemyWeight(0, BoundaryCheck.solitary2f_corner_check),
+          EnemyWeight(100, BoundaryCheck.solitary2f_corner_check_inv),
+        ],
+      ),
+      Enemy(
+        "Sapphire Frost Golem", True, [
+          EnemyWeight(0, BoundaryCheck.solitary2f_corner_check),
+          EnemyWeight(1, BoundaryCheck.solitary2f_corner_check_inv),
+        ],
+      ),
+      Enemy("Nightmare Manifest", False, [EnemyWeight(0)]),
+      Enemy("Frost Golem", False, [EnemyWeight(0)]),
+    ]
 
-    proximities = []
+    proximities = [
+      TileProximity("Solitude-Peddling Girl", 1, 0, 50),
+      TileProximity("Freezing Widow", 15, 2, 100),
+      TileProximity("Frigid Shellbug", 2, 1, 200),
+      TileProximity("Frigid Shellbug", 3, 1, 200),
+      TileProximity("Silver Wolf", 12, 2, 100),
+      TileProximity("Nightmare Manifest", 28, 2, 60),
+      TileProximity("Frost Golem", 10, 1, 200),
+      TileProximity("Crystal Eater", 45, 1, 50),
+      TileProximity("Crystal Eater", 45, 2, 30),
+      TileProximity("Solitude-Peddling Girl", 18, 0, 50),
+      TileProximity("Crystal Cracker", 31, 0, 50),
+      TileProximity("Frost Baby", 42, 2, 100),
+      TileProximity("Crystal Seed", 43, 1, 100),
+      TileProximity("Crystal Seed", 44, 1, 100),
+      TileProximity("Twinkling Icicle", 25, 1, 200),
+      TileProximity("Frost Golem", 26, 2, 60),
+      TileProximity("Frost Golem", 27, 2, 60),
+      TileProximity("Crystal Cracker", 32, 0, 50),
+      TileProximity("Crystal Cracker", 33, 0, 50),
+      TileProximity("Ice Crystal Warlock", 40, 1, 200),
+      TileProximity("Ice Crystal Warlock", 41, 1, 200),
+      TileProximity("Twinkling Icicle", 23, 1, 200),
+      TileProximity("Twinkling Icicle", 24, 1, 200),
+      TileProximity("Silver Wolf Darling", 20, 1, 30),
+      TileProximity("Silver Wolf Darling", 21, 1, 30),
+      TileProximity("Silver Wolf Darling", 22, 1, 30),
+      TileProximity("Nightmare Manifest", 29, 2, 60),
+      TileProximity("Nightmare Manifest", 30, 2, 60),
+      TileProximity("Queen of the Blizzard", 49, 2, 60),
+      TileProximity("Solitude-Peddling Girl", 19, 0, 50),
+    ]
 
     def __init__(self):
         super().__init__(7, 2, self.enemies, self.proximities, self.tiles, {
@@ -1419,9 +2135,60 @@ class Solitary3F(Floor):
       TreasureCell(90, 113, ""),
     ]
 
-    enemies = []
+    enemies = [
+      Enemy("Solitude-Peddling Girl", False, [EnemyWeight(33)]),
+      Enemy("Crystal Cracker", False, [EnemyWeight(33)]),
+      Enemy("Frost Baby", False, [EnemyWeight(33)]),
+      Enemy("Freezing Widow", False, [EnemyWeight(33)]),
+      Enemy("Lapis-Blue Fairy", False, [EnemyWeight(33)]),
+      Enemy("Frigid Shellbug", False, [EnemyWeight(40)]),
+      Enemy("Ice Crystal Warlock", False, [EnemyWeight(66)]),
+      Enemy("Poisonous Prison Bee", False, [EnemyWeight(50)]),
+      Enemy("Silver Wolf", False, [EnemyWeight(70)]),
+      Enemy("Crystal Seed", False, [EnemyWeight(80)]),
+      Enemy("Twinkling Icicle", False, [EnemyWeight(90)]),
+      Enemy("Sapphire Elemental", False, [EnemyWeight(100)]),
+      Enemy("Ice Kedama", False, [EnemyWeight(100)]),
+      Enemy("Nightmare Manifest", False, [EnemyWeight(100)]),
+      Enemy("Frost Golem", False, [EnemyWeight(50)]),
+      Enemy("Queen of the Blizzard", False, [EnemyWeight(25)]),
+      Enemy("Crystal Eater", True, [EnemyWeight(2)]),
+      Enemy("Silver Wolf Darling", True, [EnemyWeight(3)]),
+      Enemy("Sapphire Frost Golem", True, [EnemyWeight(6)]),
+    ]
 
-    proximities = []
+    proximities = [
+      TileProximity("Solitude-Peddling Girl", 1, 0, 50),
+      TileProximity("Freezing Widow", 15, 2, 100),
+      TileProximity("Frigid Shellbug", 2, 1, 200),
+      TileProximity("Frigid Shellbug", 3, 1, 200),
+      TileProximity("Silver Wolf", 12, 2, 100),
+      TileProximity("Nightmare Manifest", 28, 2, 60),
+      TileProximity("Frost Golem", 10, 1, 200),
+      TileProximity("Crystal Eater", 45, 1, 50),
+      TileProximity("Crystal Eater", 45, 2, 30),
+      TileProximity("Solitude-Peddling Girl", 18, 0, 50),
+      TileProximity("Crystal Cracker", 31, 0, 50),
+      TileProximity("Frost Baby", 42, 2, 100),
+      TileProximity("Crystal Seed", 43, 1, 100),
+      TileProximity("Crystal Seed", 44, 1, 100),
+      TileProximity("Twinkling Icicle", 25, 1, 200),
+      TileProximity("Frost Golem", 26, 2, 60),
+      TileProximity("Frost Golem", 27, 2, 60),
+      TileProximity("Crystal Cracker", 32, 0, 50),
+      TileProximity("Crystal Cracker", 33, 0, 50),
+      TileProximity("Ice Crystal Warlock", 40, 1, 200),
+      TileProximity("Ice Crystal Warlock", 41, 1, 200),
+      TileProximity("Twinkling Icicle", 23, 1, 200),
+      TileProximity("Twinkling Icicle", 24, 1, 200),
+      TileProximity("Silver Wolf Darling", 20, 1, 30),
+      TileProximity("Silver Wolf Darling", 21, 1, 30),
+      TileProximity("Silver Wolf Darling", 22, 1, 30),
+      TileProximity("Nightmare Manifest", 29, 2, 60),
+      TileProximity("Nightmare Manifest", 30, 2, 60),
+      TileProximity("Queen of the Blizzard", 49, 2, 60),
+      TileProximity("Solitude-Peddling Girl", 19, 0, 50),
+    ]
 
     def __init__(self):
         super().__init__(7, 3, self.enemies, self.proximities, self.tiles, {
@@ -1472,9 +2239,51 @@ class Utopia1F(Floor):
       TreasureCell(87, 102, ""),
     ]
 
-    enemies = []
+    enemies = [
+      Enemy("Stirring Power", False, [EnemyWeight(100)]),
+      Enemy("Child of the Sun", False, [EnemyWeight(100)]),
+      Enemy("Dayflower Fairy", False, [EnemyWeight(100)]),
+      Enemy("Ideal-Embracing Maiden", False, [EnemyWeight(100)]),
+      Enemy("Stump of Order", False, [EnemyWeight(100)]),
+      Enemy(
+        "Nightmare Glimpsed From the Gap", False, [
+          EnemyWeight(100, BoundaryCheck.yukari_gaps_check),
+        ],
+      ),
+      Enemy("Emissary of the Sun", True, [EnemyWeight(6)]),
+      Enemy("Holy Swarm Premonition", False, [EnemyWeight(0)]),
+      Enemy("Twinkling Nightmare Warden", False, [EnemyWeight(0)]),
+      Enemy("Masterless Ghostblade", False, [EnemyWeight(0)]),
+      Enemy("Flowering Order", False, [EnemyWeight(0)]),
+      Enemy("Detestable Brightblade", True, [EnemyWeight(0)]),
+      Enemy("Wingdrake of Power", True, [EnemyWeight(0)]),
+      Enemy("Infant Power Dragon", False, [EnemyWeight(0)]),
+    ]
 
-    proximities = []
+    proximities = [
+      TileProximity("Dayflower Fairy", 25, 1, 200),
+      TileProximity("Ideal-Embracing Maiden", 17, 1, 200),
+      TileProximity("Ideal-Embracing Maiden", 18, 1, 200),
+      TileProximity("Ideal-Embracing Maiden", 19, 1, 200),
+      TileProximity("Ideal-Embracing Maiden", 20, 1, 200),
+      TileProximity("Stump of Order", 21, 2, 60),
+      TileProximity("Stump of Order", 22, 2, 60),
+      TileProximity("Holy Swarm Premonition", 29, 2, 60),
+      TileProximity("Twinkling Nightmare Warden", 26, 2, 80),
+      TileProximity("Masterless Ghostblade", 28, 2, 80),
+      TileProximity("Flowering Order", 23, 2, 60),
+      TileProximity("Detestable Brightblade", 13, 1, 40),
+      TileProximity("Detestable Brightblade", 16, 1, 40),
+      TileProximity("Wingdrake of Power", 8, 1, 100),
+      TileProximity("Infant Power Dragon", 32, 2, 80),
+      TileProximity("Detestable Brightblade", 15, 1, 40),
+      TileProximity("Sunlight Dancer", 39, 2, 100),
+      TileProximity("Opal Elemental", 44, 0, 100),
+      TileProximity("Twinkling Nightmare Warden", 27, 2, 80),
+      TileProximity("Emissary of the Sun", 24, 2, 100),
+      TileProximity("Untouchable Holystone", 43, 2, 32),
+      TileProximity("Detestable Brightblade", 14, 1, 40),
+    ]
 
     def __init__(self):
         super().__init__(8, 1, self.enemies, self.proximities, self.tiles, {
@@ -1537,9 +2346,55 @@ class Utopia2F(Floor):
       StairsUpCell(64, 64),
     ]
 
-    enemies = []
+    enemies = [
+      Enemy("Stirring Power", False, [EnemyWeight(50)]),
+      Enemy("Child of the Sun", False, [EnemyWeight(50)]),
+      Enemy("Dayflower Fairy", False, [EnemyWeight(66)]),
+      Enemy("Ideal-Embracing Maiden", False, [EnemyWeight(66)]),
+      Enemy("Stump of Order", False, [EnemyWeight(75)]),
+      Enemy(
+        "Nightmare Glimpsed From the Gap", False, [
+          EnemyWeight(100, BoundaryCheck.yukari_gaps_check),
+        ],
+      ),
+      Enemy("Holy Swarm Premonition", False, [EnemyWeight(100)]),
+      Enemy("Infant Power Dragon", False, [EnemyWeight(100)]),
+      Enemy("Purelight Kedama", False, [EnemyWeight(100)]),
+      Enemy("Sunlight Dancer", False, [EnemyWeight(66)]),
+      Enemy("Emissary of the Sun", True, [EnemyWeight(2)]),
+      Enemy("Untouchable Holystone", True, [EnemyWeight(6)]),
+      Enemy("Opal Elemental", False, [EnemyWeight(0)]),
+      Enemy("Twinkling Nightmare Warden", False, [EnemyWeight(0)]),
+      Enemy("Detestable Brightblade", True, [EnemyWeight(0)]),
+      Enemy("Masterless Ghostblade", False, [EnemyWeight(0)]),
+      Enemy("Flowering Order", False, [EnemyWeight(0)]),
+      Enemy("Wingdrake of Power", True, [EnemyWeight(0)]),
+    ]
 
-    proximities = []
+    proximities = [
+      TileProximity("Dayflower Fairy", 25, 1, 200),
+      TileProximity("Ideal-Embracing Maiden", 17, 1, 200),
+      TileProximity("Ideal-Embracing Maiden", 18, 1, 200),
+      TileProximity("Ideal-Embracing Maiden", 19, 1, 200),
+      TileProximity("Ideal-Embracing Maiden", 20, 1, 200),
+      TileProximity("Stump of Order", 21, 2, 60),
+      TileProximity("Stump of Order", 22, 2, 60),
+      TileProximity("Holy Swarm Premonition", 29, 2, 60),
+      TileProximity("Twinkling Nightmare Warden", 26, 2, 80),
+      TileProximity("Masterless Ghostblade", 28, 2, 80),
+      TileProximity("Flowering Order", 23, 2, 60),
+      TileProximity("Detestable Brightblade", 13, 1, 40),
+      TileProximity("Detestable Brightblade", 16, 1, 40),
+      TileProximity("Wingdrake of Power", 8, 1, 100),
+      TileProximity("Infant Power Dragon", 32, 2, 80),
+      TileProximity("Detestable Brightblade", 15, 1, 40),
+      TileProximity("Sunlight Dancer", 39, 2, 100),
+      TileProximity("Opal Elemental", 44, 0, 100),
+      TileProximity("Twinkling Nightmare Warden", 27, 2, 80),
+      TileProximity("Emissary of the Sun", 24, 2, 100),
+      TileProximity("Untouchable Holystone", 43, 2, 32),
+      TileProximity("Detestable Brightblade", 14, 1, 40),
+    ]
 
     def __init__(self):
         super().__init__(8, 2, self.enemies, self.proximities, self.tiles, {
@@ -1602,9 +2457,56 @@ class Utopia3F(Floor):
       TreasureCell(78, 114, ""),
     ]
 
-    enemies = []
+    enemies = [
+      Enemy("Stirring Power", False, [EnemyWeight(25)]),
+      Enemy("Child of the Sun", False, [EnemyWeight(25)]),
+      Enemy("Dayflower Fairy", False, [EnemyWeight(50)]),
+      Enemy("Ideal-Embracing Maiden", False, [EnemyWeight(50)]),
+      Enemy("Stump of Order", False, [EnemyWeight(50)]),
+      Enemy(
+        "Nightmare Glimpsed From the Gap", False, [
+          EnemyWeight(60, BoundaryCheck.yukari_gaps_check),
+        ],
+      ),
+      Enemy("Holy Swarm Premonition", False, [EnemyWeight(70)]),
+      Enemy("Infant Power Dragon", False, [EnemyWeight(80)]),
+      Enemy("Purelight Kedama", False, [EnemyWeight(100)]),
+      Enemy("Sunlight Dancer", False, [EnemyWeight(75)]),
+      Enemy("Ideal Swarmling", False, [EnemyWeight(100)]),
+      Enemy("Opal Elemental", False, [EnemyWeight(100)]),
+      Enemy("Twinkling Nightmare Warden", False, [EnemyWeight(100)]),
+      Enemy("Masterless Ghostblade", False, [EnemyWeight(66)]),
+      Enemy("Flowering Order", False, [EnemyWeight(33)]),
+      Enemy("Emissary of the Sun", True, [EnemyWeight(2)]),
+      Enemy("Untouchable Holystone", True, [EnemyWeight(3)]),
+      Enemy("Detestable Brightblade", True, [EnemyWeight(6)]),
+      Enemy("Wingdrake of Power", True, [EnemyWeight(1)]),
+    ]
 
-    proximities = []
+    proximities = [
+      TileProximity("Dayflower Fairy", 25, 1, 200),
+      TileProximity("Ideal-Embracing Maiden", 17, 1, 200),
+      TileProximity("Ideal-Embracing Maiden", 18, 1, 200),
+      TileProximity("Ideal-Embracing Maiden", 19, 1, 200),
+      TileProximity("Ideal-Embracing Maiden", 20, 1, 200),
+      TileProximity("Stump of Order", 21, 2, 60),
+      TileProximity("Stump of Order", 22, 2, 60),
+      TileProximity("Holy Swarm Premonition", 29, 2, 60),
+      TileProximity("Twinkling Nightmare Warden", 26, 2, 80),
+      TileProximity("Masterless Ghostblade", 28, 2, 80),
+      TileProximity("Flowering Order", 23, 2, 60),
+      TileProximity("Detestable Brightblade", 13, 1, 40),
+      TileProximity("Detestable Brightblade", 16, 1, 40),
+      TileProximity("Wingdrake of Power", 8, 1, 100),
+      TileProximity("Infant Power Dragon", 32, 2, 80),
+      TileProximity("Detestable Brightblade", 15, 1, 40),
+      TileProximity("Sunlight Dancer", 39, 2, 100),
+      TileProximity("Opal Elemental", 44, 0, 100),
+      TileProximity("Twinkling Nightmare Warden", 27, 2, 80),
+      TileProximity("Emissary of the Sun", 24, 2, 100),
+      TileProximity("Untouchable Holystone", 43, 2, 32),
+      TileProximity("Detestable Brightblade", 14, 1, 40),
+    ]
 
     def __init__(self):
         super().__init__(8, 3, self.enemies, self.proximities, self.tiles, {
@@ -1722,9 +2624,49 @@ class GreatNightmare1F(Floor):
       TreasureCell(110, 110, ""),
     ]
 
-    enemies = []
+    enemies = [
+      Enemy("Miniscule One", False, [EnemyWeight(66)]),
+      Enemy("Jet-Black Kedama", False, [EnemyWeight(100)]),
+      Enemy("Symbol of Falsehood", False, [EnemyWeight(100)]),
+      Enemy("Dreaming Queen of Fire", False, [EnemyWeight(100)]),
+      Enemy("Nobody Wishing to Be Somebody", False, [EnemyWeight(100)]),
+      Enemy("Hellfire Cerberus", False, [EnemyWeight(33)]),
+      Enemy("Purple Ruin Fairy", False, [EnemyWeight(33)]),
+      Enemy("Onyx Elemental", False, [EnemyWeight(20)]),
+      Enemy("Symbol of Atrocity", True, [EnemyWeight(10)]),
+      Enemy("Indolent Power", True, [EnemyWeight(5)]),
+    ]
 
-    proximities = []
+    proximities = [
+      TileProximity("Onyx Elemental", 17, 2, 100),
+      TileProximity("Symbol of Falsehood", 15, 2, 100),
+      TileProximity("Symbol of Falsehood", 16, 2, 100),
+      TileProximity("Nobody Wishing to Be Somebody", 13, 0, 100),
+      TileProximity("Miniscule One", 4, 0, 100),
+      TileProximity("Symbol of Atrocity", 25, 3, 120),
+      TileProximity("Dreaming Queen of Fire", 24, 2, 100),
+      TileProximity("Hellfire Cerberus", 20, 1, 60),
+      TileProximity("Symbol of Atrocity", 45, 3, 120),
+      TileProximity("Dreaming Queen of Wind", 44, 2, 100),
+      TileProximity("Citadel Beetle", 49, 2, 50),
+      TileProximity("Citadel Beetle", 51, 2, 100),
+      TileProximity("Dreaming Queen of Cold", 56, 2, 100),
+      TileProximity("Ruthless Enforcer", 73, 2, 80),
+      TileProximity("Bloated Avarice", 70, 2, 40),
+      TileProximity("Bloated Avarice", 71, 2, 40),
+      TileProximity("Despairing Nobodies", 66, 2, 40),
+      TileProximity("Symbol of Avarice", 47, 0, 100),
+      TileProximity("Symbol of Avarice", 48, 1, 33),
+      TileProximity("Citadel Beetle", 50, 2, 75),
+      TileProximity("Symbol of Atrocity", 57, 3, 120),
+      TileProximity("Indolent Power", 72, 2, 40),
+      TileProximity("Symbol of Atrocity", 18, 3, 120),
+      TileProximity("Dreaming Queen of Nature", 78, 2, 100),
+      TileProximity("Rampaging Nature", 86, 3, 120),
+      TileProximity("Indolent Power", 89, 2, 40),
+      TileProximity("Despairing Nobodies", 90, 1, 50),
+      TileProximity("Symbol of Atrocity", 79, 3, 120),
+    ]
 
     def __init__(self):
         super().__init__(9, 1, self.enemies, self.proximities, self.tiles, {
@@ -1963,9 +2905,51 @@ class GreatNightmare2F(Floor):
       TreasureCell(64, 128, ""),
     ]
 
-    enemies = []
+    enemies = [
+      Enemy("Miniscule One", False, [EnemyWeight(50)]),
+      Enemy("Jet-Black Kedama", False, [EnemyWeight(50)]),
+      Enemy("Symbol of Falsehood", False, [EnemyWeight(25)]),
+      Enemy("Nobody Wishing to Be Somebody", False, [EnemyWeight(100)]),
+      Enemy("Purple Ruin Fairy", False, [EnemyWeight(100)]),
+      Enemy("Dreaming Queen of Wind", False, [EnemyWeight(100)]),
+      Enemy("Citadel Beetle", False, [EnemyWeight(33)]),
+      Enemy("Onyx Elemental", False, [EnemyWeight(33)]),
+      Enemy("Symbol of Atrocity", True, [EnemyWeight(12)]),
+      Enemy("Indolent Power", True, [EnemyWeight(2)]),
+      Enemy("Bloated Avarice", True, [EnemyWeight(4)]),
+      Enemy("Symbol of Avarice", False, [EnemyWeight(0)]),
+    ]
 
-    proximities = []
+    proximities = [
+      TileProximity("Onyx Elemental", 17, 2, 100),
+      TileProximity("Symbol of Falsehood", 15, 2, 100),
+      TileProximity("Symbol of Falsehood", 16, 2, 100),
+      TileProximity("Nobody Wishing to Be Somebody", 13, 0, 100),
+      TileProximity("Miniscule One", 4, 0, 100),
+      TileProximity("Symbol of Atrocity", 25, 3, 120),
+      TileProximity("Dreaming Queen of Fire", 24, 2, 100),
+      TileProximity("Hellfire Cerberus", 20, 1, 60),
+      TileProximity("Symbol of Atrocity", 45, 3, 120),
+      TileProximity("Dreaming Queen of Wind", 44, 2, 100),
+      TileProximity("Citadel Beetle", 49, 2, 50),
+      TileProximity("Citadel Beetle", 51, 2, 100),
+      TileProximity("Dreaming Queen of Cold", 56, 2, 100),
+      TileProximity("Ruthless Enforcer", 73, 2, 80),
+      TileProximity("Bloated Avarice", 70, 2, 40),
+      TileProximity("Bloated Avarice", 71, 2, 40),
+      TileProximity("Despairing Nobodies", 66, 2, 40),
+      TileProximity("Symbol of Avarice", 47, 0, 100),
+      TileProximity("Symbol of Avarice", 48, 1, 33),
+      TileProximity("Citadel Beetle", 50, 2, 75),
+      TileProximity("Symbol of Atrocity", 57, 3, 120),
+      TileProximity("Indolent Power", 72, 2, 40),
+      TileProximity("Symbol of Atrocity", 18, 3, 120),
+      TileProximity("Dreaming Queen of Nature", 78, 2, 100),
+      TileProximity("Rampaging Nature", 86, 3, 120),
+      TileProximity("Indolent Power", 89, 2, 40),
+      TileProximity("Despairing Nobodies", 90, 1, 50),
+      TileProximity("Symbol of Atrocity", 79, 3, 120),
+    ]
 
     def __init__(self):
         super().__init__(9, 2, self.enemies, self.proximities, self.tiles, {
@@ -2072,9 +3056,51 @@ class GreatNightmare3F(Floor):
       TreasureCell(87, 49, ""),
     ]
 
-    enemies = []
+    enemies = [
+      Enemy("Jet-Black Kedama", False, [EnemyWeight(33)]),
+      Enemy("Symbol of Falsehood", False, [EnemyWeight(20)]),
+      Enemy("Nobody Wishing to Be Somebody", False, [EnemyWeight(75)]),
+      Enemy("Purple Ruin Fairy", False, [EnemyWeight(66)]),
+      Enemy("Symbol of Jealousy", False, [EnemyWeight(100)]),
+      Enemy("Onyx Elemental", False, [EnemyWeight(100)]),
+      Enemy("Dreaming Queen of Cold", False, [EnemyWeight(100)]),
+      Enemy("Ruthless Enforcer", False, [EnemyWeight(33)]),
+      Enemy("Symbol of Atrocity", True, [EnemyWeight(16)]),
+      Enemy("Indolent Power", True, [EnemyWeight(2)]),
+      Enemy("Bloated Avarice", True, [EnemyWeight(2)]),
+      Enemy("Despairing Nobodies", True, [EnemyWeight(2)]),
+    ]
 
-    proximities = []
+    proximities = [
+      TileProximity("Onyx Elemental", 17, 2, 100),
+      TileProximity("Symbol of Falsehood", 15, 2, 100),
+      TileProximity("Symbol of Falsehood", 16, 2, 100),
+      TileProximity("Nobody Wishing to Be Somebody", 13, 0, 100),
+      TileProximity("Miniscule One", 4, 0, 100),
+      TileProximity("Symbol of Atrocity", 25, 3, 120),
+      TileProximity("Dreaming Queen of Fire", 24, 2, 100),
+      TileProximity("Hellfire Cerberus", 20, 1, 60),
+      TileProximity("Symbol of Atrocity", 45, 3, 120),
+      TileProximity("Dreaming Queen of Wind", 44, 2, 100),
+      TileProximity("Citadel Beetle", 49, 2, 50),
+      TileProximity("Citadel Beetle", 51, 2, 100),
+      TileProximity("Dreaming Queen of Cold", 56, 2, 100),
+      TileProximity("Ruthless Enforcer", 73, 2, 80),
+      TileProximity("Bloated Avarice", 70, 2, 40),
+      TileProximity("Bloated Avarice", 71, 2, 40),
+      TileProximity("Despairing Nobodies", 66, 2, 40),
+      TileProximity("Symbol of Avarice", 47, 0, 100),
+      TileProximity("Symbol of Avarice", 48, 1, 33),
+      TileProximity("Citadel Beetle", 50, 2, 75),
+      TileProximity("Symbol of Atrocity", 57, 3, 120),
+      TileProximity("Indolent Power", 72, 2, 40),
+      TileProximity("Symbol of Atrocity", 18, 3, 120),
+      TileProximity("Dreaming Queen of Nature", 78, 2, 100),
+      TileProximity("Rampaging Nature", 86, 3, 120),
+      TileProximity("Indolent Power", 89, 2, 40),
+      TileProximity("Despairing Nobodies", 90, 1, 50),
+      TileProximity("Symbol of Atrocity", 79, 3, 120),
+    ]
 
     def __init__(self):
         super().__init__(9, 3, self.enemies, self.proximities, self.tiles, {
@@ -2134,9 +3160,58 @@ class GreatNightmare4F(Floor):
       TreasureCell(75, 115, ""),
     ]
 
-    enemies = []
+    enemies = [
+      Enemy("Miniscule One", False, [EnemyWeight(33)]),
+      Enemy("Jet-Black Kedama", False, [EnemyWeight(33)]),
+      Enemy("Symbol of Falsehood", False, [EnemyWeight(33)]),
+      Enemy("Nobody Wishing to Be Somebody", False, [EnemyWeight(50)]),
+      Enemy("Purple Ruin Fairy", False, [EnemyWeight(100)]),
+      Enemy("Symbol of Jealousy", False, [EnemyWeight(50)]),
+      Enemy("Onyx Elemental", False, [EnemyWeight(100)]),
+      Enemy("Dreaming Queen of Nature", False, [EnemyWeight(100)]),
+      Enemy("Rampaging Nature", False, [EnemyWeight(66)]),
+      Enemy("Symbol of Atrocity", True, [EnemyWeight(33)]),
+      Enemy("Indolent Power", True, [EnemyWeight(2)]),
+      Enemy("Bloated Avarice", True, [EnemyWeight(2)]),
+      Enemy("Despairing Nobodies", True, [EnemyWeight(5)]),
+      Enemy("Dreaming Queen of Fire", False, [EnemyWeight(0)]),
+      Enemy("Hellfire Cerberus", False, [EnemyWeight(0)]),
+      Enemy("Dreaming Queen of Wind", False, [EnemyWeight(0)]),
+      Enemy("Citadel Beetle", False, [EnemyWeight(0)]),
+      Enemy("Dreaming Queen of Cold", False, [EnemyWeight(0)]),
+      Enemy("Ruthless Enforcer", False, [EnemyWeight(0)]),
+    ]
 
-    proximities = []
+    proximities = [
+      TileProximity("Onyx Elemental", 17, 2, 100),
+      TileProximity("Symbol of Falsehood", 15, 2, 100),
+      TileProximity("Symbol of Falsehood", 16, 2, 100),
+      TileProximity("Nobody Wishing to Be Somebody", 13, 0, 100),
+      TileProximity("Miniscule One", 4, 0, 100),
+      TileProximity("Symbol of Atrocity", 25, 3, 120),
+      TileProximity("Dreaming Queen of Fire", 24, 2, 100),
+      TileProximity("Hellfire Cerberus", 20, 1, 60),
+      TileProximity("Symbol of Atrocity", 45, 3, 120),
+      TileProximity("Dreaming Queen of Wind", 44, 2, 100),
+      TileProximity("Citadel Beetle", 49, 2, 50),
+      TileProximity("Citadel Beetle", 51, 2, 100),
+      TileProximity("Dreaming Queen of Cold", 56, 2, 100),
+      TileProximity("Ruthless Enforcer", 73, 2, 80),
+      TileProximity("Bloated Avarice", 70, 2, 40),
+      TileProximity("Bloated Avarice", 71, 2, 40),
+      TileProximity("Despairing Nobodies", 66, 2, 40),
+      TileProximity("Symbol of Avarice", 47, 0, 100),
+      TileProximity("Symbol of Avarice", 48, 1, 33),
+      TileProximity("Citadel Beetle", 50, 2, 75),
+      TileProximity("Symbol of Atrocity", 57, 3, 120),
+      TileProximity("Indolent Power", 72, 2, 40),
+      TileProximity("Symbol of Atrocity", 18, 3, 120),
+      TileProximity("Dreaming Queen of Nature", 78, 2, 100),
+      TileProximity("Rampaging Nature", 86, 3, 120),
+      TileProximity("Indolent Power", 89, 2, 40),
+      TileProximity("Despairing Nobodies", 90, 1, 50),
+      TileProximity("Symbol of Atrocity", 79, 3, 120),
+    ]
 
     def __init__(self):
         super().__init__(9, 4, self.enemies, self.proximities, self.tiles, {
@@ -2149,9 +3224,160 @@ class Chaos1F(Floor):
     tiles = [
     ]
 
-    enemies = []
+    enemies = [
+      Enemy("Dream Soul of the Weak", False, [EnemyWeight(100)]),
+      Enemy("Chaos Egg", False, [EnemyWeight(100)]),
+      Enemy(
+        "Multiworld Freesia", False, [
+          EnemyWeight(100, BoundaryCheck.chaos1f_center_check),
+          EnemyWeight(66, BoundaryCheck.chaos1f_center_check_inv),
+        ],
+      ),
+      Enemy(
+        "Splendorous Queen of Physical", False, [
+          EnemyWeight(100, BoundaryCheck.chaos1f_center_check),
+          EnemyWeight(66, BoundaryCheck.chaos1f_center_check_inv),
+        ],
+      ),
+      Enemy(
+        "Crystalline Lens of the Apocalypse", False, [
+          EnemyWeight(100, BoundaryCheck.chaos1f_center_check),
+          EnemyWeight(50, BoundaryCheck.chaos1f_center_check_inv),
+        ],
+      ),
+      Enemy(
+        "Essence Elemental", False, [
+          EnemyWeight(100, BoundaryCheck.chaos1f_center_check),
+          EnemyWeight(0, BoundaryCheck.chaos1f_center_check_inv),
+        ],
+      ),
+      Enemy(
+        "Crystal Guardian", False, [
+          EnemyWeight(100, BoundaryCheck.chaos1f_center_check),
+          EnemyWeight(0, BoundaryCheck.chaos1f_center_check_inv),
+        ],
+      ),
+      Enemy(
+        "Splendorous Queen of Darkness", False, [
+          EnemyWeight(100, BoundaryCheck.chaos1f_center_check),
+          EnemyWeight(0, BoundaryCheck.chaos1f_center_check_inv),
+        ],
+      ),
+      Enemy(
+        "Songstress of the End", True, [
+          EnemyWeight(100, BoundaryCheck.chaos1f_center_check),
+          EnemyWeight(10, BoundaryCheck.chaos1f_center_check_inv),
+        ],
+      ),
+      Enemy(
+        "Abyssal Chimera", True, [
+          EnemyWeight(100, BoundaryCheck.chaos1f_center_check),
+          EnemyWeight(10, BoundaryCheck.chaos1f_center_check_inv),
+        ],
+      ),
+      Enemy(
+        "Phlogiston of the Finale", False, [
+          EnemyWeight(100, BoundaryCheck.chaos1f_center_check),
+          EnemyWeight(0, BoundaryCheck.chaos1f_center_check_inv),
+        ],
+      ),
+      Enemy(
+        "Splendorous Queen of Mysticism", False, [
+          EnemyWeight(100, BoundaryCheck.chaos1f_center_check),
+          EnemyWeight(0, BoundaryCheck.chaos1f_center_check_inv),
+        ],
+      ),
+      Enemy(
+        "Chaos Butterfly", True, [
+          EnemyWeight(100, BoundaryCheck.chaos1f_center_check),
+          EnemyWeight(10, BoundaryCheck.chaos1f_center_check_inv),
+        ],
+      ),
+      Enemy(
+        "Splendorous Queen of Spirit", False, [
+          EnemyWeight(100, BoundaryCheck.chaos1f_center_check),
+          EnemyWeight(0, BoundaryCheck.chaos1f_center_check_inv),
+        ],
+      ),
+      Enemy(
+        "Sunken of the Shining Nightmare", True, [
+          EnemyWeight(100, BoundaryCheck.chaos1f_center_check),
+          EnemyWeight(10, BoundaryCheck.chaos1f_center_check_inv),
+        ],
+      ),
+      Enemy(
+        "Void Tree Icon", True, [
+          EnemyWeight(100, BoundaryCheck.chaos1f_center_check),
+          EnemyWeight(10, BoundaryCheck.chaos1f_center_check_inv),
+        ],
+      ),
+      Enemy(
+        "Lunacy of the Weak", True, [
+          EnemyWeight(200, BoundaryCheck.chaos1f_center_check),
+          EnemyWeight(10, BoundaryCheck.chaos1f_center_check_inv),
+        ],
+      ),
+      Enemy(
+        "Phlogiston Construct", True, [
+          EnemyWeight(200, BoundaryCheck.chaos1f_center_check),
+          EnemyWeight(0, BoundaryCheck.chaos1f_center_check_inv),
+        ],
+      ),
+      Enemy(
+        "World-Swallowing Blackness", True, [
+          EnemyWeight(200, BoundaryCheck.chaos1f_center_check),
+          EnemyWeight(0, BoundaryCheck.chaos1f_center_check_inv),
+        ],
+      ),
+      Enemy(
+        "Concept of Ruin", True, [
+          EnemyWeight(200, BoundaryCheck.chaos1f_center_check),
+          EnemyWeight(0, BoundaryCheck.chaos1f_center_check_inv),
+        ],
+      ),
+      Enemy(
+        "One Who Judges", False, [
+          EnemyWeight(200, BoundaryCheck.chaos1f_center_check),
+          EnemyWeight(0, BoundaryCheck.chaos1f_center_check_inv),
+        ],
+      ),
+    ]
 
-    proximities = []
+    proximities = [
+      TileProximity("Splendorous Queen of Physical", 30, 2, 80),
+      TileProximity("Chaos Egg", 16, 0, 100),
+      TileProximity("Essence Elemental", 24, 3, 160),
+      TileProximity("Crystal Guardian", 27, 3, 160),
+      TileProximity("Crystal Guardian", 28, 3, 160),
+      TileProximity("Songstress of the End", 14, 1, 200),
+      TileProximity("Abyssal Chimera", 9, 1, 200),
+      TileProximity("Abyssal Chimera", 10, 1, 200),
+      TileProximity("Abyssal Chimera", 12, 1, 200),
+      TileProximity("Void Tree Icon", 13, 1, 100),
+      TileProximity("World-Swallowing Blackness", 31, 1, 30),
+      TileProximity("Phlogiston of the Finale", 39, 0, 100),
+      TileProximity("Crystalline Lens of the Apocalypse", 17, 1, 200),
+      TileProximity("Crystalline Lens of the Apocalypse", 18, 1, 200),
+      TileProximity("Essence Elemental", 23, 3, 160),
+      TileProximity("Essence Elemental", 25, 3, 160),
+      TileProximity("Crystal Guardian", 26, 3, 160),
+      TileProximity("Songstress of the End", 15, 1, 200),
+      TileProximity("Abyssal Chimera", 11, 1, 200),
+      TileProximity("Multiworld Freesia", 37, 1, 100),
+      TileProximity("Chaos Butterfly", 42, 1, 100),
+      TileProximity("Phlogiston of the Finale", 40, 0, 100),
+      TileProximity("Splendorous Queen of Physical", 70, 2, 80),
+      TileProximity("Songstress of the End", 54, 1, 200),
+      TileProximity("Songstress of the End", 55, 1, 200),
+      TileProximity("Void Tree Icon", 53, 1, 100),
+      TileProximity("Lunacy of the Weak", 38, 1, 60),
+      TileProximity("Chaos Butterfly", 43, 1, 100),
+      TileProximity("Crystalline Lens of the Apocalypse", 19, 1, 200),
+      TileProximity("Crystalline Lens of the Apocalypse", 21, 1, 200),
+      TileProximity("Crystalline Lens of the Apocalypse", 20, 1, 200),
+      TileProximity("Chaos Butterfly", 41, 1, 100),
+      TileProximity("Lunacy of the Weak", 78, 1, 60),
+    ]
 
     def __init__(self):
         super().__init__(10, 1, self.enemies, self.proximities, self.tiles, {
@@ -2163,9 +3389,65 @@ class Chaos2F(Floor):
     tiles = [
     ]
 
-    enemies = []
+    enemies = [
+      Enemy("Dream Soul of the Weak", False, [EnemyWeight(75)]),
+      Enemy("Chaos Egg", False, [EnemyWeight(75)]),
+      Enemy("Multiworld Freesia", False, [EnemyWeight(60)]),
+      Enemy("Crystalline Lens of the Apocalypse", False, [EnemyWeight(50)]),
+      Enemy("Splendorous Queen of Darkness", False, [EnemyWeight(100)]),
+      Enemy("Songstress of the End", True, [EnemyWeight(100)]),
+      Enemy("Abyssal Chimera", True, [EnemyWeight(33)]),
+      Enemy("Chaos Butterfly", True, [EnemyWeight(10)]),
+      Enemy("Sunken of the Shining Nightmare", True, [EnemyWeight(10)]),
+      Enemy("Void Tree Icon", True, [EnemyWeight(10)]),
+      Enemy("Lunacy of the Weak", True, [EnemyWeight(5)]),
+      Enemy(
+        "World-Swallowing Blackness", True, [
+          EnemyWeight(135, BoundaryCheck.chaos2f_center_check),
+          EnemyWeight(10),
+        ],
+      ),
+      Enemy("Phlogiston Construct", True, [EnemyWeight(0)]),
+      Enemy("Phlogiston of the Finale", False, [EnemyWeight(0)]),
+      Enemy("Essence Elemental", False, [EnemyWeight(0)]),
+      Enemy("Crystal Guardian", False, [EnemyWeight(0)]),
+    ]
 
-    proximities = []
+    proximities = [
+      TileProximity("Splendorous Queen of Darkness", 30, 2, 80),
+      TileProximity("Chaos Egg", 16, 0, 100),
+      TileProximity("Essence Elemental", 24, 3, 160),
+      TileProximity("Crystal Guardian", 27, 3, 160),
+      TileProximity("Crystal Guardian", 28, 3, 160),
+      TileProximity("Songstress of the End", 14, 1, 200),
+      TileProximity("Abyssal Chimera", 9, 1, 200),
+      TileProximity("Abyssal Chimera", 10, 1, 200),
+      TileProximity("Abyssal Chimera", 12, 1, 200),
+      TileProximity("Void Tree Icon", 13, 1, 100),
+      TileProximity("World-Swallowing Blackness", 31, 1, 30),
+      TileProximity("Phlogiston of the Finale", 39, 0, 100),
+      TileProximity("Crystalline Lens of the Apocalypse", 17, 1, 200),
+      TileProximity("Crystalline Lens of the Apocalypse", 18, 1, 200),
+      TileProximity("Essence Elemental", 23, 3, 160),
+      TileProximity("Essence Elemental", 25, 3, 160),
+      TileProximity("Crystal Guardian", 26, 3, 160),
+      TileProximity("Songstress of the End", 15, 1, 200),
+      TileProximity("Abyssal Chimera", 11, 1, 200),
+      TileProximity("Multiworld Freesia", 37, 1, 100),
+      TileProximity("Chaos Butterfly", 42, 1, 100),
+      TileProximity("Phlogiston of the Finale", 40, 0, 100),
+      TileProximity("Splendorous Queen of Darkness", 70, 2, 80),
+      TileProximity("Songstress of the End", 54, 1, 200),
+      TileProximity("Songstress of the End", 55, 1, 200),
+      TileProximity("Void Tree Icon", 53, 1, 100),
+      TileProximity("Lunacy of the Weak", 38, 1, 60),
+      TileProximity("Chaos Butterfly", 43, 1, 100),
+      TileProximity("Crystalline Lens of the Apocalypse", 19, 1, 200),
+      TileProximity("Crystalline Lens of the Apocalypse", 21, 1, 200),
+      TileProximity("Crystalline Lens of the Apocalypse", 20, 1, 200),
+      TileProximity("Chaos Butterfly", 41, 1, 100),
+      TileProximity("Lunacy of the Weak", 78, 1, 60),
+    ]
 
     def __init__(self):
         super().__init__(10, 2, self.enemies, self.proximities, self.tiles, {
@@ -2177,9 +3459,65 @@ class Chaos3F(Floor):
     tiles = [
     ]
 
-    enemies = []
+    enemies = [
+      Enemy("Dream Soul of the Weak", False, [EnemyWeight(50)]),
+      Enemy("Chaos Egg", False, [EnemyWeight(50)]),
+      Enemy("Multiworld Freesia", False, [EnemyWeight(40)]),
+      Enemy("Crystalline Lens of the Apocalypse", False, [EnemyWeight(40)]),
+      Enemy("Abyssal Chimera", True, [EnemyWeight(20)]),
+      Enemy("Phlogiston of the Finale", False, [EnemyWeight(100)]),
+      Enemy("Splendorous Queen of Mysticism", False, [EnemyWeight(100)]),
+      Enemy("Chaos Butterfly", True, [EnemyWeight(66)]),
+      Enemy("Sunken of the Shining Nightmare", True, [EnemyWeight(10)]),
+      Enemy("Void Tree Icon", True, [EnemyWeight(10)]),
+      Enemy("Lunacy of the Weak", True, [EnemyWeight(5)]),
+      Enemy(
+        "Phlogiston Construct", True, [
+          EnemyWeight(110, BoundaryCheck.chaos3f_center_check),
+          EnemyWeight(10),
+        ],
+      ),
+      Enemy("World-Swallowing Blackness", True, [EnemyWeight(5)]),
+      Enemy("Essence Elemental", False, [EnemyWeight(0)]),
+      Enemy("Crystal Guardian", False, [EnemyWeight(0)]),
+      Enemy("Songstress of the End", True, [EnemyWeight(0)]),
+    ]
 
-    proximities = []
+    proximities = [
+      TileProximity("Splendorous Queen of Mysticism", 30, 2, 80),
+      TileProximity("Chaos Egg", 16, 0, 100),
+      TileProximity("Essence Elemental", 24, 3, 160),
+      TileProximity("Crystal Guardian", 27, 3, 160),
+      TileProximity("Crystal Guardian", 28, 3, 160),
+      TileProximity("Songstress of the End", 14, 1, 200),
+      TileProximity("Abyssal Chimera", 9, 1, 200),
+      TileProximity("Abyssal Chimera", 10, 1, 200),
+      TileProximity("Abyssal Chimera", 12, 1, 200),
+      TileProximity("Void Tree Icon", 13, 1, 100),
+      TileProximity("World-Swallowing Blackness", 31, 1, 30),
+      TileProximity("Phlogiston of the Finale", 39, 0, 100),
+      TileProximity("Crystalline Lens of the Apocalypse", 17, 1, 200),
+      TileProximity("Crystalline Lens of the Apocalypse", 18, 1, 200),
+      TileProximity("Essence Elemental", 23, 3, 160),
+      TileProximity("Essence Elemental", 25, 3, 160),
+      TileProximity("Crystal Guardian", 26, 3, 160),
+      TileProximity("Songstress of the End", 15, 1, 200),
+      TileProximity("Abyssal Chimera", 11, 1, 200),
+      TileProximity("Multiworld Freesia", 37, 1, 100),
+      TileProximity("Chaos Butterfly", 42, 1, 100),
+      TileProximity("Phlogiston of the Finale", 40, 0, 100),
+      TileProximity("Splendorous Queen of Mysticism", 70, 2, 80),
+      TileProximity("Songstress of the End", 54, 1, 200),
+      TileProximity("Songstress of the End", 55, 1, 200),
+      TileProximity("Void Tree Icon", 53, 1, 100),
+      TileProximity("Lunacy of the Weak", 38, 1, 60),
+      TileProximity("Chaos Butterfly", 43, 1, 100),
+      TileProximity("Crystalline Lens of the Apocalypse", 19, 1, 200),
+      TileProximity("Crystalline Lens of the Apocalypse", 21, 1, 200),
+      TileProximity("Crystalline Lens of the Apocalypse", 20, 1, 200),
+      TileProximity("Chaos Butterfly", 41, 1, 100),
+      TileProximity("Lunacy of the Weak", 78, 1, 60),
+    ]
 
     def __init__(self):
         super().__init__(10, 3, self.enemies, self.proximities, self.tiles, {
@@ -2191,9 +3529,59 @@ class Chaos4F(Floor):
     tiles = [
     ]
 
-    enemies = []
+    enemies = [
+      Enemy("Dream Soul of the Weak", False, [EnemyWeight(33)]),
+      Enemy("Multiworld Freesia", False, [EnemyWeight(33)]),
+      Enemy("Crystalline Lens of the Apocalypse", False, [EnemyWeight(33)]),
+      Enemy("Songstress of the End", True, [EnemyWeight(16)]),
+      Enemy("Abyssal Chimera", True, [EnemyWeight(16)]),
+      Enemy("Phlogiston of the Finale", False, [EnemyWeight(50)]),
+      Enemy("Chaos Butterfly", True, [EnemyWeight(66)]),
+      Enemy("Splendorous Queen of Spirit", False, [EnemyWeight(100)]),
+      Enemy("Sunken of the Shining Nightmare", True, [EnemyWeight(100)]),
+      Enemy("Void Tree Icon", True, [EnemyWeight(50)]),
+      Enemy("Lunacy of the Weak", True, [EnemyWeight(5)]),
+      Enemy("Phlogiston Construct", True, [EnemyWeight(5)]),
+      Enemy("World-Swallowing Blackness", True, [EnemyWeight(5)]),
+      Enemy("Concept of Ruin", True, [EnemyWeight(10)]),
+      Enemy("Chaos Egg", False, [EnemyWeight(0)]),
+      Enemy("Essence Elemental", False, [EnemyWeight(0)]),
+      Enemy("Crystal Guardian", False, [EnemyWeight(0)]),
+    ]
 
-    proximities = []
+    proximities = [
+      TileProximity("Chaos Egg", 16, 0, 100),
+      TileProximity("Essence Elemental", 24, 3, 160),
+      TileProximity("Crystal Guardian", 27, 3, 160),
+      TileProximity("Crystal Guardian", 28, 3, 160),
+      TileProximity("Songstress of the End", 14, 1, 200),
+      TileProximity("Abyssal Chimera", 9, 1, 200),
+      TileProximity("Abyssal Chimera", 10, 1, 200),
+      TileProximity("Abyssal Chimera", 12, 1, 200),
+      TileProximity("Void Tree Icon", 13, 1, 100),
+      TileProximity("World-Swallowing Blackness", 31, 1, 30),
+      TileProximity("Phlogiston of the Finale", 39, 0, 100),
+      TileProximity("Crystalline Lens of the Apocalypse", 17, 1, 200),
+      TileProximity("Crystalline Lens of the Apocalypse", 18, 1, 200),
+      TileProximity("Essence Elemental", 23, 3, 160),
+      TileProximity("Essence Elemental", 25, 3, 160),
+      TileProximity("Crystal Guardian", 26, 3, 160),
+      TileProximity("Songstress of the End", 15, 1, 200),
+      TileProximity("Abyssal Chimera", 11, 1, 200),
+      TileProximity("Multiworld Freesia", 37, 1, 100),
+      TileProximity("Chaos Butterfly", 42, 1, 100),
+      TileProximity("Phlogiston of the Finale", 40, 0, 100),
+      TileProximity("Songstress of the End", 54, 1, 200),
+      TileProximity("Songstress of the End", 55, 1, 200),
+      TileProximity("Void Tree Icon", 53, 1, 100),
+      TileProximity("Lunacy of the Weak", 38, 1, 60),
+      TileProximity("Chaos Butterfly", 43, 1, 100),
+      TileProximity("Crystalline Lens of the Apocalypse", 19, 1, 200),
+      TileProximity("Crystalline Lens of the Apocalypse", 21, 1, 200),
+      TileProximity("Crystalline Lens of the Apocalypse", 20, 1, 200),
+      TileProximity("Chaos Butterfly", 41, 1, 100),
+      TileProximity("Lunacy of the Weak", 78, 1, 60),
+    ]
 
     def __init__(self):
         super().__init__(10, 4, self.enemies, self.proximities, self.tiles, {
