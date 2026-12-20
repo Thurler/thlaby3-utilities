@@ -406,6 +406,8 @@ Improved Infinites (Mat):
 === Sumireko's Protector - Dream Path 2F ===
 =======================================================================
 
+Characters: Kanako / Suwako
+
 Awakenings:
 - Every character can reach level 1
 
