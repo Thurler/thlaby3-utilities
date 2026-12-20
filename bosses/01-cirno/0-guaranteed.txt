@@ -1,0 +1,191 @@
+=================================================
+            Cirno, Frenzied Ice Fairy            
+=================================================
+
+Boss level: 3
+Challenge level: 3
+Lunatic level: 2
+
+Stat multiplier bonus (Lunatic): 0.06 (1 level + 2 library = 3)
+Stat multiplier bonus (Hard): 0.10 (2 level + 3 library = 5)
+
+Boss offensive elements:
+- PHY
+- CLD
+
+Boss offensive ailments:
+- PAR (60)
+
+Boss offensive debuffs:
+- SPD (70)
+
+Relevant effects:
+- n/a
+
+--- Inventory ------------------------
+
+Characters:
+- Reimu / Renko / Maribel / Meiling / Alice
+
+Sub equips:
+- 013 Power Bracer x1
+  - Oblivion 1F Chest
+- 017 Heavy Leather Armor x1
+  - Oblivion 1F Chest
+- 018 Steel Shield x1
+  - Oblivion 1F Chest
+- 021 Treasure-Bound Manuscript x1
+  - Oblivion 1F Chest
+- 029 Jaggy Leaf x1
+  - Oblivion 1F Chest
+- 039 Frozen Frog x2
+  - Oblivion 1F Chest x2
+- 054 Illegally Modified Stun Gun x1
+  - Oblivion 1F Chest
+- 061 Liko Flower Hair Ornament x1
+  - Oblivion 1F Chest
+
+Materials:
+- 019 Cold Sapphire x4
+  - Oblivion 1F Chest x4
+- 023 Nature's Green Beryl x2
+  - Oblivion 1F Chest x2
+- 041 Tanned Beast Leather x2
+  - Oblivion 1F Chest x2
+
+Specials:
+- Extra Atelier Tools x1
+  - Oblivion 1F Chest
+
+Achievements (1):
+- 001 Start
+[10/300-2000 battles]
+[700/10000 steps]
+[4/10-25-50 copies]
+[8/30-60-100-138 subs]
+[3/20-40-60-77 mats]
+
+--- Crafts and Upgrades ------------------------
+
+Crafts:
+- 017 Heavy Leather Armor x1
+  - Tanned Beast Leather x2
+
+Upgrades:
+- 017 Heavy Leather Armor +1 (A)
+- 039 Frozen Frog +1 (B)
+
+--- Stat Equipment Bonus ------------------------
+
+Guaranteed only:
+- HP:  0.08
+- ATK: 0.12
+- DEF: 0.44 (0.24 / 0.12 / 0.08)
+- MAG: 0.12
+- MND: 0.08
+- SPD: 0.12
+- EVA: 12
+- CLD: 120  (48 / 48 / 24)
+- PAR: 40
+- DBF: 16
+
+Craft + Safe upgrades:
+- HP:  0.08
+- ATK: 0.12
+- DEF: 0.48 (0.24 / 0.12 / 0.12)
+- MAG: 0.12
+- MND: 0.08
+- SPD: 0.12
+- EVA: 12
+- CLD: 120  (48 / 48 / 24)
+- PAR: 40
+- DBF: 16
+
+Aggressive upgrades:
+- HP:  0.08
+- ATK: 0.12
+- DEF: 0.47 (0.24 / 0.15 / 0.08)
+- MAG: 0.12
+- MND: 0.08
+- SPD: 0.12
+- EVA: 12
+- CLD: 75   (51 / 24)
+- PAR: 40
+- DBF: 16
+
+--- Encounters and Drops ------------------------
+
+New tiles covered: 735
+Minimum steps expected: 700
+Expected steps between encounters: 64
+Expected encounters: 10.9375
+
+Expected enemy encounters for one tile / all encounters:
+- Weakling Kedama (1 exp, 2 sen) (8)
+  0.7449949659863886 / 8.148382440476125
+- Seed of Forgetfulness (2 exp, 4 sen) (6)
+  0.6091315646258456 / 6.662376488095187
+- Giant Walnut-Cracking Squirrel (3 exp, 4 sen) (4)
+  0.4405838095238071 / 4.818885416666641
+- Forest Flower Fairy (3 exp, 8 sen) (1)
+  0.13933442176870725 / 1.5239702380952356
+- Fairytale Flower Girl (4 exp, 8 sen) (0)
+  0.06402231292517008 / 0.7002440476190477
+- Sea of Trees Kedama (6 exp, 8 sen) (0)
+  0.0017488435374149662 / 0.019127976190476192
+- Golden Seed (42 exp, 186 sen) (0)
+  0.00017442176870748296 / 0.001907738095238095
+
+Expected new EXP: 43.49757142857118 ~ 43
+Expected new Sen: 80.52338988095194 ~ 80
+
+Total expected EXP: 43
+  - Lv3: All characters
+Total expected Sen: 80
+  (Lunatic)
+  - 8 caps: All characters
+  (Hard)
+  - 4 caps: All characters
+  (Normal)
+  - Lv7: Renko
+  - Lv6: All others
+
+Total subequip drop rolls:
+- 001 Taikan's Pine Sugar (51%)
+  - 8x @ 0.086
+- 002 Mmm, So Tasty! Well-Done Steak (15%)
+  - 8x @ 0.021
+- 003 Healing Blossom (1%)
+  - 1x @ 0.014
+- 005 Faerie Walnut (30%)
+  - 4x @ 0.086
+- 025 Ancient Wooden Letterpress (41%)
+  - 6x @ 0.086
+- 026 Inharmonious Gearset (11%)
+  - 6x @ 0.021
+- 029 Jaggy Leaf (30%)
+  - 4x @ 0.086
+- 030 Counter Scarf (8%)
+  - 4x @ 0.021
+- 039 Frozen Frog (74%)
+  - 8x @ 0.158
+- 061 Liko Flower Hair Ornament (7%)
+  - 1x @ 0.072
+- 062 Mana Flower (23%)
+  - 6x @ 0.043
+
+Total material drop rolls:
+- 006 Amalgam Flask (56%)
+  - 8x @ 0.086
+  - 1x @ 0.115
+- 023 Nature's Green Beryl (8%)
+  - 1x @ 0.086
+- 039 Dream Bamboo Grass Dew (51%)
+  - 6x @ 0.115
+- 041 Tanned Beast Leather (23%)
+  - 4x @ 0.064
+- 045 Tough Shell (63%)
+  - 6x @ 0.072
+  - 4x @ 0.129
+- 059 Big Kedama Mustache (62%)
+  - 8x @ 0.115

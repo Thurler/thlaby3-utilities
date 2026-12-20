@@ -1,0 +1,282 @@
+=================================================
+                Nightmare  Avatar                
+=================================================
+
+Boss level: 7
+Challenge level: 6
+Lunatic level: 4
+
+Stat multiplier bonus (Lunatic): 0.14 (3 level + 4 library = 7)
+Stat multiplier bonus (Hard): 0.22 (5 level + 6 library = 11)
+
+Boss offensive elements:
+- n/a
+
+Boss offensive ailments:
+- n/a
+
+Boss offensive debuffs:
+- n/a
+
+Relevant effects:
+- n/a
+
+--- Inventory ------------------------
+
+Characters:
+- Reimu / Renko / Maribel / Meiling
+- Alice / Nitori / Patchouli / Cirno
+
+Sub equips:
+- 001 Taikan's Pine Sugar x1
+  - Oblivion 1F Chest
+- 013 Power Bracer x1
+  - Oblivion 1F Chest
+- 017 Heavy Leather Armor x1
+  - Oblivion 1F Chest
+- 018 Steel Shield x1
+  - Oblivion 1F Chest
+- 021 Treasure-Bound Manuscript x1
+  - Oblivion 1F Chest
+- 029 Jaggy Leaf x1
+  - Oblivion 1F Chest
+- 039 Frozen Frog x3
+  - Oblivion 1F Chest x2
+  - Drops (96%)
+- 045 Aldebaran Memory Stone x1
+  - Oblivion 1F Chest
+- 049 Ominous Gemstone x1
+  - Oblivion 1F Chest
+- 054 Illegally Modified Stun Gun x1
+  - Oblivion 1F Chest
+- 057 Demon Core x1
+  - Oblivion 1F Chest
+- 058 Songstress' Apron x1
+  - Oblivion 1F Chest
+- 061 Liko Flower Hair Ornament x1
+  - Oblivion 1F Chest
+- 064 Shabby Katashiro x2
+  - Oblivion 1F Chest x2
+
+Materials:
+- 011 Sunstone x1
+  - Oblivion 1F Chest
+- 014 Moonstone x2
+  - Oblivion 1F Chest
+  - Oblivion 1F Chest
+- 019 Cold Sapphire x4
+  - Oblivion 1F Chest x4
+- 023 Nature's Green Beryl x2
+  - Oblivion 1F Chest x2
+- 033 Old Coin Purse x2
+  - Oblivion 1F Chest x2
+- 041 Tanned Beast Leather x2
+  - Oblivion 1F Chest x2
+
+Specials:
+- Lockbox Key x1
+  - Oblivion 1F Chest
+- Dream of Vitality x1
+  - Oblivion 1F Chest
+- Book of Guidance x1
+  - Oblivion 1F Chest
+- Extra Atelier Tools x1
+  - Oblivion 1F Chest
+
+Achievements (2):
+- 001 Start
+- 091 1 boss refight Hard/Lunatic
+[22/300-2000 battles]
+[1500/10000 steps]
+[4/10-25-50 copies]
+[14/30-60-100-138 subs]
+[6/20-40-60-77 mats]
+
+--- Crafts and Upgrades ------------------------
+
+Crafts:
+- 017 Heavy Leather Armor x1
+  - Tanned Beast Leather x2
+- 025 Ancient Wooden Letterpress x1
+  - Old Coin Purse x2
+
+Upgrades:
+- 017 Heavy Leather Armor +1 (A)
+- 039 Frozen Frog +1 (B)
+- 064 Shabby Katashiro +1 (B)
+
+--- Stat Equipment Bonus ------------------------
+
+Stat equipment bonus max:
+- HP:  0.20 (0.12 / 0.08)
+- MP:  8    (4 / 4)
+- ATK: 0.12
+- DEF: 0.44 (0.24 / 0.12 / 0.08)
+- MAG: 0.44 (0.16 / 0.16 / 0.12)
+- MND: 0.40 (0.16 / 0.16 / 0.08)
+- SPD: 0.12
+- EVA: 12
+- CLD: 144  (48 / 48 / 48)
+- MYS: 48
+- SPI: 48   (24 / 24)
+- DRK: 96   (48 / 24 / 24)
+- PAR: 40
+- TRR: 40
+- SIL: 40
+- DBF: 16
+
+Stat equipment bonus max (Craft + Safe upgrades):
+- HP:  0.20 (0.12 / 0.08)
+- MP:  8    (4 / 4)
+- ATK: 0.12
+- DEF: 0.48 (0.24 / 0.12 / 0.12)
+- MAG: 0.44 (0.16 / 0.16 / 0.12)
+- MND: 0.44 (0.16 / 0.16 / 0.12)
+- SPD: 0.12
+- EVA: 12
+- CLD: 144  (48 / 48 / 48)
+- MYS: 48
+- SPI: 48   (24 / 24)
+- DRK: 96   (48 / 24 / 24)
+- PAR: 40
+- TRR: 40
+- SIL: 40
+- DBF: 16
+
+Stat equipment bonus max (Aggressive upgrades):
+- HP:  0.20 (0.12 / 0.08)
+- MP:  4
+- ATK: 0.12
+- DEF: 0.47 (0.24 / 0.15 / 0.08)
+- MAG: 0.29 (0.17 / 0.12)
+- MND: 0.37 (0.17 / 0.12 / 0.08)
+- SPD: 0.12
+- EVA: 12
+- CLD: 126  (51 / 51 / 24)
+- MYS: 48
+- SPI: 26
+- DRK: 74   (48 / 26)
+- PAR: 40
+- TRR: 40
+- SIL: 40
+- DBF: 16
+
+--- Lockbox Key Options ------------------------
+
+- Oblivion 1F (A) [x1]
+  - s014 Imitation Ootengu Masaie x1
+  - s018 Steel Shield x1
+  - s022 Principia First Edition x1
+  - s026 Inharmonious Gearset x1
+  - s030 Counter Scarf x1
+
+--- Encounters and Drops ------------------------
+
+New tiles covered: 848
+Minimum steps expected: 800
+Expected steps between encounters: 64
+Expected encounters: 12.5
+
+Guaranteed enemy encounters:
+- Cirno, Frenzied Ice Fairy (46 exp, 54 sen) (1)
+
+Expected enemy encounters for one tile / all encounters:
+- Weakling Kedama (1 exp, 2 sen) (0)
+  0.0004952830188679245 / 0.006191037735849056
+- Seed of Forgetfulness (2 exp, 4 sen) (4)
+  0.37588514150943186 / 4.698564268867898
+- Giant Walnut-Cracking Squirrel (3 exp, 4 sen) (5)
+  0.4706149764150929 / 5.882687205188661
+- Forest Flower Fairy (3 exp, 8 sen) (5)
+  0.464209551886791 / 5.802619398584888
+- Fairytale Flower Girl (4 exp, 8 sen) (6)
+  0.48116591981131573 / 6.014573997641446
+- Sea of Trees Kedama (6 exp, 8 sen) (2)
+  0.18872983490566236 / 2.3591229363207797
+- Golden Seed (42 exp, 186 sen) (0)
+  0.01886509433962277 / 0.23581367924528462
+
+Expected new EXP: 92.5764475235847 ~ 92
+Expected new Sen: 199.6092629716978 ~ 199
+
+Total expected EXP: 43 + 46 + 92 = 181
+  - Lv5: All characters
+Total expected Sen: 80 + 54 + 199 = 333
+  (Lunatic)
+  - 13 caps: Cirno
+  - 12 caps: Renko, Nitori
+  - 11 caps: All others
+  - 9 caps: Patchouli
+  (Hard)
+  - 6 caps: Renko, Nitori, Cirno
+  - 5 caps: All others
+  - 4 caps: Patchouli
+  (Normal)
+  - Lv16: Renko, Cirno
+  - Lv15: Nitori
+  - Lv14: All others
+  - Lv13: Patchouli
+
+Total subequip drop rolls:
+- 001 Taikan's Pine Sugar (51%)
+  - 8x @ 0.086
+- 002 Mmm, So Tasty! Well-Done Steak (15%)
+  - 8x @ 0.021
+- 003 Healing Blossom (8%)
+  - 6x @ 0.014
+- 005 Faerie Walnut (55%)
+  - 9x @ 0.086
+- 009 Cup of Coffee (41%)
+  - 6x @ 0.086
+- 010 Recovery Izumi (21%)
+  - 1x @ 0.216
+- 013 Power Bracer (16%)
+  - 2x @ 0.086
+- 014 Imitation Ootengu Masaie (4%)
+  - 2x @ 0.021
+- 025 Ancient Wooden Letterpress (59%)
+  - 10x @ 0.086
+- 026 Inharmonious Gearset (19%)
+  - 10x @ 0.021
+- 029 Jaggy Leaf (55%)
+  - 9x @ 0.086
+- 030 Counter Scarf (53%)
+  - 9x @ 0.021
+  - 1x @ 0.432
+- 039 Frozen Frog (96%, 69%)
+  - 8x @ 0.158
+  - 1x @ 0.864
+- 043 Green Dream (11%)
+  - 2x @ 0.057
+- 061 Liko Flower Hair Ornament (36%)
+  - 6x @ 0.072
+- 062 Mana Flower (35%)
+  - 10x @ 0.043
+- 063 Hunting Know-How (29%)
+  - 6x @ 0.057
+- 080 Cloak of the Bat (10%)
+  - 1x @ 0.108
+
+Total material drop rolls:
+- 001 Bronze Ingot (41%)
+  - 6x @ 0.086
+- 006 Amalgam Flask (76%)
+  - 8x @ 0.086
+  - 6x @ 0.115
+- 014 Moonstone (36%)
+  - 1x @ 0.360
+- 023 Nature's Green Beryl (54%)
+  - 6x @ 0.086
+  - 2x @ 0.115
+- 033 Old Coin Purse (56%)
+  - 6x @ 0.129
+- 039 Dream Bamboo Grass Dew (70%)
+  - 10x @ 0.115
+- 041 Tanned Beast Leather (44%)
+  - 9x @ 0.064
+- 045 Tough Shell (86%, 57%)
+  - 10x @ 0.072
+  - 9x @ 0.129
+- 059 Big Kedama Mustache (72%)
+  - 8x @ 0.115
+  - 2x @ 0.144

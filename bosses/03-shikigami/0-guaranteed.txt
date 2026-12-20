@@ -1,0 +1,371 @@
+=================================================
+       Nightmare Avatar - Shikigami Master       
+=================================================
+
+Boss level: 10
+Challenge level: 9
+Lunatic level: 6
+
+Stat multiplier bonus (Lunatic): 0.22 (5 level + 6 library = 11)
+Stat multiplier bonus (Hard): 0.34 (8 level + 9 library = 17)
+
+Boss offensive elements:
+- n/a
+
+Boss offensive ailments:
+- n/a
+
+Boss offensive debuffs:
+- n/a
+
+Relevant effects:
+- n/a
+
+--- Inventory ------------------------
+
+Characters:
+- Reimu / Renko / Maribel / Meiling / Alice
+- Nitori / Aya / Patchouli / Cirno
+
+Sub equips:
+- 001 Taikan's Pine Sugar x1
+  - Oblivion 1F Chest
+- 005 Faerie Walnut x1
+  - Oblivion 2F Chest
+- 009 Cup of Coffee x1
+  - Oblivion 2F Chest
+- 013 Power Bracer x1
+  - Oblivion 1F Chest
+- 017 Heavy Leather Armor x1
+  - Oblivion 1F Chest
+- 018 Steel Shield x1
+  - Oblivion 1F Chest
+- 021 Treasure-Bound Manuscript x1
+  - Oblivion 1F Chest
+- 029 Jaggy Leaf x1
+  - Oblivion 1F Chest
+- 039 Frozen Frog x3
+  - Oblivion 1F Chest x2
+  - Drops (96%)
+- 045 Aldebaran Memory Stone x2
+  - Oblivion 1F Chest
+  - Oblivion 2F Chest
+- 049 Ominous Gemstone x2
+  - Oblivion 1F Chest
+  - Oblivion 2F Chest
+- 054 Illegally Modified Stun Gun x1
+  - Oblivion 1F Chest
+- 057 Demon Core x2
+  - Oblivion 1F Chest
+  - Oblivion 2F Chest
+- 058 Songstress's Apron x2
+  - Oblivion 1F Chest
+  - Oblivion 2F Chest
+- 061 Liko Flower Hair Ornament x1
+  - Oblivion 1F Chest
+- 062 Mana Flower x1
+  - Oblivion 2F Chest
+- 063 Hunting Know-How x1
+  - Oblivion 2F Chest
+- 064 Shabby Katashiro x2
+  - Oblivion 1F Chest x2
+
+Materials:
+- 011 Sunstone x3
+  - Oblivion 1F Chest
+  - Oblivion 2F Chest
+  - Oblivion 2F Chest
+- 014 Moonstone x4
+  - Oblivion 1F Chest
+  - Oblivion 1F Chest
+  - Oblivion 2F Chest
+  - Oblivion 2F Chest
+- 019 Cold Sapphire x4
+  - Oblivion 1F Chest x4
+- 023 Nature's Green Beryl x2
+  - Oblivion 1F Chest x2
+- 033 Old Coin Purse x2
+  - Oblivion 1F Chest x2
+- 041 Tanned Beast Leather x2
+  - Oblivion 1F Chest x2
+- 045 Tough Shell x2
+  - Oblivion 2F Chest x2
+- 057 Nightmare Incisor x2
+  - Oblivion 2F Chest x2
+
+Specials:
+- Lockbox Key x2
+  - Oblivion 1F Chest
+  - Oblivion 2F Chest
+- Dream of Vitality x1
+  - Oblivion 1F Chest
+- Dream of Wisdom x1
+  - Oblivion 2F Chest
+- Dream of Affection x1
+  - Oblivion 2F Chest
+- Book of Guidance x2
+  - Oblivion 1F Chest
+  - Oblivion 2F Chest
+- Extra Atelier Tools x1
+  - Oblivion 1F Chest
+- Phantasmagoria Pouch x1
+  - Oblivion 2F Chest
+
+Achievements (3):
+- 001 Start
+- 078 30 treasures
+- 091 1 boss refight Hard/Lunatic
+[39/300-2000 battles]
+[2600/10000 steps]
+[4/10-25-50 copies]
+[18/30-60-100-138 subs]
+[8/20-40-60-77 mats]
+
+--- Crafts and Upgrades ------------------------
+
+Crafts:
+- 013 Power Bracer x1
+  - Tough Shell x2
+- 017 Heavy Leather Armor x1
+  - Tanned Beast Leather x2
+- 021 Treasure-Bound Manuscript x1
+  - Nightmare Incisor x2
+- 025 Ancient Wooden Letterpress x1
+  - Old Coin Purse x2
+
+Upgrades:
+- 013 Power Bracer +1 (A)
+- 017 Heavy Leather Armor +1 (A)
+- 021 Treasure-Bound Manuscript +1 (A)
+- 039 Frozen Frog +1 (B)
+- 045 Aldebaran Memory Stone +1 (B)
+- 049 Ominous Gemstone +1 (B)
+- 057 Demon Core +1 (B)
+- 058 Songstress's Apron +1 (B)
+- 064 Shabby Katashiro +1 (B)
+
+--- Stat Equipment Bonus ------------------------
+
+Stat equipment bonus max:
+- HP:  0.20 (0.12 / 0.08)
+- MP:  20   (8 / 8 / 4)
+- TP:  2
+- ATK: 0.24 (0.12 / 0.12)
+- DEF: 0.44 (0.24 / 0.12 / 0.08)
+- MAG: 0.44 (0.16 / 0.16 / 0.12)
+- MND: 0.40 (0.16 / 0.16 / 0.08)
+- SPD: 0.12
+- ACC: 12
+- EVA: 12
+- CLD: 144  (48 / 48 / 48)
+- MYS: 96   (48 / 48)
+- SPI: 48   (24 / 24)
+- DRK: 120  (48 / 48 / 24)
+- PAR: 64   (40 / 24)
+- TRR: 96   (40 / 40 / 16)
+- SIL: 96   (40 / 40 / 16)
+- DBF: 16
+
+Stat equipment bonus max (Craft + Safe upgrades):
+- HP:  0.20 (0.12 / 0.08)
+- MP:  20   (8 / 8 / 4)
+- TP:  2
+- ATK: 0.36 (0.12 / 0.12 / 0.12)
+- DEF: 0.48 (0.24 / 0.12 / 0.12)
+- MAG: 0.44 (0.16 / 0.16 / 0.12)
+- MND: 0.44 (0.16 / 0.16 / 0.12)
+- SPD: 0.12
+- ACC: 12
+- EVA: 12
+- CLD: 144  (48 / 48 / 48)
+- MYS: 96   (48 / 48)
+- SPI: 48   (24 / 24)
+- DRK: 120  (48 / 48 / 24)
+- PAR: 64   (40 / 24)
+- TRR: 96   (40 / 40 / 16)
+- SIL: 96   (40 / 40 / 16)
+- DBF: 16
+
+Stat equipment bonus max (Aggressive upgrades):
+- HP:  0.20 (0.12 / 0.08)
+- MP:  20   (8 / 8 / 4)
+- TP:  2
+- ATK: 0.27 (0.15 / 0.12)
+- DEF: 0.47 (0.24 / 0.15 / 0.08)
+- MAG: 0.40 (0.17 / 0.15 / 0.08)
+- MND: 0.37 (0.17 / 0.12 / 0.08)
+- SPD: 0.12
+- ACC: 12
+- EVA: 12
+- CLD: 126  (51 / 51 / 24)
+- MYS: 51   (51)
+- SPI: 26   (26)
+- DRK: 77   (51 / 26)
+- PAR: 64   (40 / 24)
+- TRR: 58   (42 / 16)
+- SIL: 58   (42 / 16)
+- DBF: 16
+
+--- Lockbox Key Options ------------------------
+
+- Oblivion 1F (A) [x1]
+  - s014 Imitation Ootengu Masaie x1
+  - s018 Steel Shield x1
+  - s022 Principia First Edition x1
+  - s026 Inharmonious Gearset x1
+  - s030 Counter Scarf x1
+
+- Oblivion 2F (B) [x1]
+  - Dream of Vitality x2
+  - Dream of Sorcery x2
+  - Dream of Energy x2
+
+--- Encounters and Drops ------------------------
+
+New tiles covered: 1182
+Minimum steps expected: 1100
+Expected steps between encounters: 64
+Expected encounters: 17.1875
+
+Guaranteed enemy encounters:
+- Nightmare Avatar (100 exp, 180 sen) (1)
+
+Expected enemy encounters for one tile / all encounters:
+- Seed of Forgetfulness (2 exp, 4 sen) (0)
+  0.028493993231810507 / 0.48974050867174307
+- Giant Walnut-Cracking Squirrel (3 exp, 4 sen) (0)
+  0.04431049069373943 / 0.7615865587986465
+- Forest Flower Fairy (3 exp, 8 sen) (6)
+  0.40669111675126884 / 6.990003569162433
+- Fairytale Flower Girl (4 exp, 8 sen) (11)
+  0.675592554991545 / 11.61174703891718
+- Sea of Trees Kedama (6 exp, 8 sen) (8)
+  0.4750849407783467 / 8.165522419627834
+- Nightmare Chrysalis (8 exp, 7 sen) (8)
+  0.4750849407783467 / 8.165522419627834
+- Juvenile Great Tree (7 exp, 12 sen) (5)
+  0.302762521150591 / 5.203730832275783
+- Fairytale Man-Eating Wolf (8 exp, 23 sen) (0)
+  0.0429093062605753 / 0.737503701353638
+- Golden Seed (42 exp, 186 sen) (0)
+  0.014264720812182748 / 0.245174888959391
+- Giant Gold-Cracking Squirrel (97 exp, 303 sen) (0)
+  0.014264720812182748 / 0.245174888959391
+- Storybook Assassin Girl (172 exp, 196 sen) (0)
+  0.015163790186125167 / 0.2606276438240263
+- Guardian Great Tree (226 exp, 208 sen) (0)
+  0.005530118443316412 / 0.09504891074450084
+
+Expected new EXP: 327.7130169997898 ~ 327
+Expected new Sen: 546.4532168728865 ~ 546
+
+Total expected EXP: 181 + 100 + 327 = 608
+  - Lv9: Renko, Nitori, Cirno
+  - Lv8: All others
+Total expected Sen: 333 + 180 + 546 = 1059
+  (Lunatic)
+  - 22 caps: Cirno
+  - 20 caps: Renko
+  - 19 caps: Nitori
+  - 18 caps: Alice
+  - 17 caps: All others
+  - 15 caps: Patchouli
+  - 14 caps: Aya
+  (Hard)
+  - 10 caps: Renko, Cirno
+  - 9 caps: Nitori
+  - 8 caps: All others
+  - 7 caps: Aya, Patchouli
+  (Normal)
+  - Lv30: Renko, Cirno
+  - Lv29: Nitori
+  - Lv28: Alice
+  - Lv27: All others
+  - Lv25: Patchouli
+  - Lv24: Aya
+
+Total subequip drop rolls:
+- 001 Taikan's Pine Sugar (51%)
+  - 8x @ 0.086
+- 002 Mmm, So Tasty! Well-Done Steak (15%)
+  - 8x @ 0.021
+- 003 Healing Blossom (15%)
+  - 12x @ 0.014
+- 005 Faerie Walnut (55%)
+  - 9x @ 0.086
+- 009 Cup of Coffee (78%)
+  - 17x @ 0.086
+- 010 Recovery Izumi (21%)
+  - 1x @ 0.216
+- 013 Power Bracer (59%)
+  - 10x @ 0.086
+- 014 Imitation Ootengu Masaie (19%)
+  - 10x @ 0.021
+- 025 Ancient Wooden Letterpress (59%)
+  - 10x @ 0.086
+- 026 Inharmonious Gearset (19%)
+  - 10x @ 0.021
+- 027 Leeuwenhoek Lens (10%)
+  - 1x @ 0.108
+- 029 Jaggy Leaf (55%)
+  - 9x @ 0.086
+- 030 Counter Scarf (53%)
+  - 9x @ 0.021
+  - 1x @ 0.432
+- 039 Frozen Frog (96%, 69%)
+  - 8x @ 0.158
+  - 1x @ 0.864
+- 043 Green Dream (44%)
+  - 10x @ 0.057
+- 045 Aldebaran Memory Stone (43%)
+  - 1x @ 0.432
+- 061 Liko Flower Hair Ornament (59%)
+  - 12x @ 0.072
+- 062 Mana Flower (55%)
+  - 10x @ 0.043
+  - 5x @ 0.072
+- 063 Hunting Know-How (63%)
+  - 17x @ 0.057
+- 064 Shabby Katashiro (11%)
+  - 8x @ 0.015
+- 065 Sticky Aubergine Dream (91%, 33%)
+  - 8x @ 0.057
+  - 1x @ 0.864
+- 066 Forgetting Dayflowers (54%)
+  - 5x @ 0.144
+- 069 Deep Ring (21%)
+  - 1x @ 0.216
+- 080 Cloak of the Bat (10%)
+  - 1x @ 0.108
+
+Total material drop rolls:
+- 001 Bronze Ingot (78%)
+  - 17x @ 0.086
+- 006 Amalgam Flask (88%, 62%)
+  - 8x @ 0.086
+  - 12x @ 0.115
+- 014 Moonstone (63%)
+  - 1x @ 0.360
+  - 1x @ 0.432
+- 023 Nature's Green Beryl (89%, 65%)
+  - 12x @ 0.086
+  - 10x @ 0.115
+- 029 Dark Onyx (66%)
+  - 8x @ 0.129
+- 033 Old Coin Purse (90%, 66%)
+  - 17x @ 0.129
+- 039 Dream Bamboo Grass Dew (82%, 50%)
+  - 10x @ 0.115
+  - 5x @ 0.100
+- 041 Tanned Beast Leather (44%)
+  - 9x @ 0.064
+- 045 Tough Shell (86%, 57%)
+  - 10x @ 0.072
+  - 9x @ 0.129
+- 057 Nightmare Incisor (29%)
+  - 8x @ 0.043
+- 059 Big Kedama Mustache (92%, 70%)
+  - 8x @ 0.115
+  - 10x @ 0.144
+- 061 Everlasting Silicified Wood (40%)
+  - 5x @ 0.100
