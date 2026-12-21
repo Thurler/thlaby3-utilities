@@ -1,0 +1,16 @@
+EVF 28F 2 (unlocks despair system)
+EVF 253 2 (unlocks despair system lv2)
+EVF 25B 2 (unlocks despair system lv3)
+EEF 23E 1 (unlocks despair cystals)
+EEN 8FB 9 (gives despair crystals)
+
+- Level (Lunatic cap)
+- Skills (Exact)
+- Guaranteed Subequip
+- Library (Lunatic cap)
+- Skills (SameTier / OverTierX)
+- Guaranteed Shrine Items
+- Guaranteed Subequip Upgrades (3 / 6 / 10)
+- Grind Subequips
+- Grind Shrine Items
+- Grind Subequip Upgrades (3 / 6 / 10)

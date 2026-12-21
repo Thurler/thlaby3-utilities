@@ -1,0 +1,454 @@
+=================================================
+            Cirno, Frenzied Ice Fairy            
+=================================================
+
+Boss level: 3
+Challenge level: 3
+Lunatic level: 2
+
+Stat multiplier bonus (Lunatic): 0.06 (1 level + 2 library = 3)
+Stat multiplier bonus (Hard): 0.10 (2 level + 3 library = 5)
+
+Boss offensive elements:
+- PHY
+- CLD
+
+Boss offensive ailments:
+- PAR (60)
+
+Boss offensive debuffs:
+- SPD (70)
+
+Relevant effects:
+- n/a
+
+Races: Flier / Phantasmagoria / Other
+
+> Lunatic notes
+
+This was already possible without farming, so the strat is the same.
+
+> Lunatic +1 (Hardship) notes
+
+This was already possible without farming, so the strat is the same. Even with the new equipment, doing this at level 1 seems impossible as the DPS check at the end is too brutal to overcome. It might be possible with the tier 3 skills, but at that point, isn't it more impressive to just do it at level 2 without them?
+
+> Lunatic +2 (Despair) notes
+
+This was already possible without farming, but unlike there we have another way to increase our stats - shrine items that increase our stats. With an effective +10 to every base stat (+20 for evasion), and an array of new powerful sub equips to use, our stats inflate enough that we don't need the buffs or DPS boosts we got from the later skills. The strategy falls back to the Hardship one, just make sure the big damage attacks get used on a multiple of 4.
+
+> Lunatic +3 (Nightmare) notes
+
+Sitting at 5437 HP, there is just no way to make this fight as consistent as previous entries. You might be able to hit the Frost King by turn 8, but you must be ready to face Diamond Blizzard and Perfect Freeze almost back to back past turn 12. And not finishing by turn 16 means eating another Perfect Freeze, so survivability is the name of the game here.
+
+Thankfully, +20 evasion is a godsend against Cirno's base 99 ACC. You will have to rely on your party members dodging often enough that your HP regen and Meiling heals kick in, both of which are vital to stay outside a ohko range.
+
+In addition, we need another stat boost to be able to survive reliably against Cirno's onslaught. One way to go about this is upgrade the sub equips to +10, so that CLD affinities from Frozen Frog and Liko Ornament help reduce incoming damage multiplicatively. This will also improve our DPS, so that Alice and Maribel can keep up with Cirno's HP to end the fight by turn 16. Counter Scarf's ATB gain on evade helps quicken the pace, thanks to the high EVA boosts. Treasure-Bound Manuscript also increases stats and provides a small chance to negate MP cost, both helping immensely in the longevity of our characters as they keep attacking.
+
+The fight itself is similar to lower tiers, with Reimu dishing out buffs and regens, Meiling heals, Renko providing ATB gains and Maribel/Alice spamming damage. You just have to do your best to finish Cirno off before she outpaces your luck / healing.
+
+Another way to go about this is to forgo subequip upgrades in favor of getting to level 22 to unlock the tier 3 skills. Just like in Despair for non-farm, Reimu's GHB is an invaluable source of buffs, with Alice's Doll Guard, Meiling's Qigong and Renko's buffs helping survivability, and Maribel's Disorderly Duplex Barrier providing even more damage options along with TRR. The strat is the same, but it's easier to manage since you have more options open to you.
+
+--- Inventory ------------------------
+
+Characters:
+- Reimu / Renko / Maribel / Meiling / Alice
+
+Awakenings:
+- 100 Slay x1
+  - 35 Achievements Reward
+
+Sub equips:
+- 001 Taikan's Pine Sugar x999
+  - Farm: Weakling Kedama
+- 002 Mmm, So Tasty! Well-Done Steak x999
+  - Farm: Weakling Kedama
+- 003 Healing Blossom x999
+  - Farm: Forest Flower Fairy
+- 005 Faerie Walnut x999
+  - Farm: Giant Walnut Muncher
+- 006 Saviour Schnapps x999
+  - Farm: Golden Seed
+- 009 Cup of Coffee x999
+  - Farm: Fairytale Red Riding Hood
+- 013 Power Bracer x999
+  - Farm: Sea of Trees Kedama
+- 014 Imitation Ootengu Masaie x999
+  - Farm: Sea of Trees Kedama
+- 017 Heavy Leather Armor x999
+  - Farm: Craft
+- 018 Steel Shield x999
+  - Farm: Craft
+- 021 Treasure-Bound Manuscript x999
+  - Farm: Clone
+- 025 Ancient Wooden Letterpress x999
+  - Farm: Seed of Forgetfulness
+- 026 Inharmonious Gearset x999
+  - Farm: Seed of Forgetfulness
+- 029 Jaggy Leaf x999
+  - Farm: Giant Walnut Muncher
+- 030 Counter Scarf x999
+  - Farm: Giant Walnut Muncher
+- 035 Bright Powder x999
+  - Farm: Golden Seed
+- 039 Frozen Frog x999
+  - Farm: Weakling Kedama
+- 043 Green Dream x999
+  - Farm: Sea of Trees Kedama
+- 047 Spirit Barrier Sign x999
+  - Farm: Golden Seed
+- 054 Illegally Modified Stun Gun x1
+  - Oblivion 1F Chest
+- 061 Liko Flower Hair Ornament x999
+  - Farm: Forest Flower Fairy
+- 062 Mana Flower x999
+  - Farm: Seed of Forgetfulness
+- 063 Hunting Know-How x999
+  - Farm: Fairytale Red Riding Hood
+- 075 Arde Dagger x1
+  - 5 Achievements Reward
+- 089 Pure Sake - Wild Boar x1
+  - 25 Achievements Reward
+- 105 Manly Dragon Clothes x1
+  - 45 Achievements Reward
+
+Materials:
+- 001 Bronze Ingot x999
+  - Farm: Fairytale Red Riding Hood
+- 006 Amalgam Flask x999
+  - Farm: Forest Flower Fairy
+- 014 Moonstone x999
+  - Farm: Golden Seed
+- 019 Cold Sapphire x4
+  - Oblivion 1F Chest x4
+- 023 Nature's Green Beryl x999
+  - Farm: Sea of Trees Kedama
+- 033 Old Coin Purse x999
+  - Farm: Fairytale Red Riding Hood
+- 039 Dream Bamboo Grass Dew x999
+  - Farm: Seed of Forgetfulness
+- 041 Tanned Beast Leather x999
+  - Farm: Giant Walnut Muncher
+- 045 Tough Shell x999
+  - Farm: Giant Walnut Muncher
+- 059 Big Kedama Mustache x999
+  - Farm: Sea of Trees Kedama
+
+Specials:
+- Dream of Vitality x999
+  - Farm: All Battles
+- Dream of Sorcery x999
+  - Farm: All Battles
+- Dream of Energy x999
+  - Farm: All Battles
+- Dream of Carnage x999
+  - Farm: All Battles
+- Dream of Protection x999
+  - Farm: All Battles
+- Dream of Wisdom x999
+  - Farm: All Battles
+- Dream of Affection x999
+  - Farm: All Battles
+- Dream of Swiftness x999
+  - Farm: All Battles
+- Dream of Hunting x999
+  - Farm: All Battles
+- Dream of Illusions x999
+  - Farm: All Battles
+- Extra Atelier Tools x1
+  - Oblivion 1F Chest
+- Lockbox Key x999
+  - Farm: Golden Seed
+- Dream Amber Key x5
+  - 10 Achievements Reward
+  - 20 Achievements Reward
+  - 30 Achievements Reward
+  - 40 Achievements Reward
+  - 50 Achievements Reward
+- Dream Soul of the Suffering x1
+  - 15 Achievements Reward
+
+Achievements (51):
+- 001 Start
+- 011 5 hours
+- 012 15 hours
+- 013 30 hours
+- 018 300 battles
+- 019 2000 battles
+- 023 10 rares
+- 024 50 rares
+- 025 200 rares
+- 026 15 chain
+- 027 30 chain
+- 028 50 chain
+- 029 300 BP on 4
+- 043 20 types of break
+- 044 40 types of break
+- 045 60 types of break
+- 046 77 types of break
+- 047 5 stat items
+- 048 20 stat items
+- 049 50 stat items
+- 050 500 library levels
+- 051 1500 library levels
+- 052 5000 library levels
+- 058 Subequip to +3
+- 059 Subequip to +6
+- 060 Subequip to +10
+- 061 9 subequips to +3
+- 062 6 subequips to +6
+- 063 3 subequips to +10
+- 064 10 crafts
+- 065 50 crafts
+- 066 100 crafts
+- 067 15 break prepare
+- 068 40 break prepare
+- 069 80 break prepare
+- 073 10 copies
+- 074 25 copies
+- 075 50 copies
+- 076 5000 sell
+- 077 100000 sell
+- 082 10000 money
+- 083 100000 money
+- 084 1000000 money
+- 085 Wipe
+- 086 8 retreats
+- 093 140 MP
+- 094 160 MP
+- 096 36 TP
+- 097 44 TP
+- 099 10000 steps
+- 100 Level 100
+
+--- Crafts and Upgrades ------------------------
+
+Upgrades:
+- 001 Taikan's Pine Sugar +10
+- 002 Mmm, So Tasty! Well-Done Steak +10
+- 003 Healing Blossom +10
+- 005 Faerie Walnut +10
+- 006 Saviour Schnapps +10
+- 009 Cup of Coffee +10
+- 013 Power Bracer +10
+- 014 Imitation Ootengu Masaie +10
+- 017 Heavy Leather Armor +10
+- 018 Steel Shield +10
+- 021 Treasure-Bound Manuscript +10
+- 025 Ancient Wooden Letterpress +10
+- 026 Inharmonious Gearset +10
+- 029 Jaggy Leaf +10
+- 030 Counter Scarf +10
+- 035 Bright Powder +10
+- 039 Frozen Frog +10
+- 043 Green Dream +10
+- 047 Spirit Barrier Sign +10
+- 061 Liko Flower Hair Ornament +10
+- 062 Mana Flower +10
+- 063 Hunting Know-How +10
+
+--- Stat Equipment Bonus ------------------------
+
+Guaranteed only:
+- HP:  0.08
+- ATK: 0.12
+- DEF: 0.44 (0.24 / 0.12 / 0.08)
+- MAG: 0.12
+- MND: 0.08
+- SPD: 0.12
+- EVA: 12
+- CLD: 120  (48 / 48 / 24)
+- PAR: 40
+- DBF: 16
+
+Craft + Safe upgrades:
+- HP:  0.08
+- ATK: 0.12
+- DEF: 0.48 (0.24 / 0.12 / 0.12)
+- MAG: 0.12
+- MND: 0.08
+- SPD: 0.12
+- EVA: 12
+- CLD: 120  (48 / 48 / 24)
+- PAR: 40
+- DBF: 16
+
+Aggressive upgrades:
+- HP:  0.08
+- ATK: 0.12
+- DEF: 0.47 (0.24 / 0.15 / 0.08)
+- MAG: 0.12
+- MND: 0.08
+- SPD: 0.12
+- EVA: 12
+- CLD: 75   (51 / 24)
+- PAR: 40
+- DBF: 16
+
+--- Awakening Effects (Stats Up) ------------------------
+
+All Up on Enemy Weakness
+- Lv3: s013 Power Bracer +6
+
+All Up on Hit
+- Lv4: s002 Mmm, So Tasty! Well-Done Steak +3
+
+Stats Up under 50% HP
+- Lv10: s017 Heavy Leather Armor +3
+
+Stats Up under 50% MP
+- Lv8: s021 Treasure-Bound Manuscript +3
+- Lv4: s021 Treasure-Bound Manuscript +10
+
+MAG Up
+- Lv2: s062 Mana Flower +6
+
+MND Up
+- Lv2: s061 Liko Flower Hair Ornament +6
+
+HP-Rec Up
+- Lv2: s002 Mmm, So Tasty! Well-Done Steak +6
+- Lv2: s002 Mmm, So Tasty! Well-Done Steak +10
+
+MP-Rec Up
+- Lv2: s006 Saviour Schnapps +3
+- Lv2: s006 Saviour Schnapps +10
+
+--- Awakening Effects (Damage Up) ------------------------
+
+Damage to DBF Enemies
+- Lv8: s025 Ancient Wooden Letterpress +3
+- Lv8: s025 Ancient Wooden Letterpress +10
+
+Weakness Slay
+- Lv8: s063 Hunting Know-How +6
+- Lv5: m100 Slay (Slot 1/4)
+
+CLD Damage Up
+- Lv8: s039 Frozen Frog +3
+- Lv8: s039 Frozen Frog +10
+
+NTR Damage Up
+- Lv8: s043 Green Dream +3
+- Lv8: s043 Green Dream +10
+- Lv6: s005 Faerie Walnut +3
+
+SPI Damage Up
+- Lv8: s047 Spirit Barrier Sign +3
+- Lv8: s047 Spirit Barrier Sign +10
+
+PHY Damage Up
+- Lv6: s013 Power Bracer +10
+
+Fliers Damage Up
+- Lv10: s014 Imitation Ootengu Masaie +6
+
+Ghosts Damage Up
+- Lv12: 048 Spirit Barrier Sign +6
+
+Inorganic Damage Up
+- Lv8: s026 Inharmonious Gearset +6
+
+Other Damage Up
+- Lv10: s013 Power Bracer +3
+
+--- Awakening Effects (Damage Down) ------------------------
+
+Damage from Aquatic Down
+- Lv14: s039 Frozen Frog +6
+
+Damage from Oni Down
+- Lv12: s014 Imitation Ootengu Masaie +10
+
+Damage from Plants Down
+- Lv6: s061 Liko Flower Hair Ornament +3
+- Lv6: s061 Liko Flower Hair Ornament +10
+
+Damage from Inorganic Down
+- Lv8: s018 Steel Shield +3
+- Lv4: s018 Steel Shield +10
+
+Damage from PSN Enemies Down
+- Lv12: Healing Blossom +6
+
+--- Awakening Effects (Turn Gauge) ------------------------
+
+Turn Gauge Up on Being Hit (30 per level)
+- Lv12: s029 Jaggy Leaf +3
+
+Turn Gauge Up on Evade (100 per level)
+- Lv10: s030 Counter Scarf +3
+
+Form Change Delay Down (20 per level)
+- Lv4: s029 Jaggy Leaf +6
+- Lv4: s029 Jaggy Leaf +10
+
+Focus Delay Down (40 per level)
+- Lv4: s030 Counter Scarf +6
+- Lv4: s030 Counter Scarf +10
+
+--- Awakening Effects (Affinity Up) ------------------------
+
+PHY Affinity Up
+- Lv32: s018 Steel Shield +6
+
+FIR/CLD/WND/NTR Affinity Up
+- Lv12: s017 Heavy Leather Armor +6
+
+MYS/SPI/DRK/PHY Affinity Up
+- Lv12: s025 Ancient Wooden Letterpress +6
+
+--- Awakening Effects (Ailment Up) ------------------------
+
+Ailment Duration Up
+- Lv5: s026 Inharmonious Gearset +3
+- Lv3: s026 Inharmonious Gearset +10
+
+PSN/PAR/HVY/SHK Chance Up
+- Lv4: s006 Saviour Schnapps +6
+
+--- Awakening Effects (Heal) ------------------------
+
+Prevent KO
+- Lv10: s043 Green Dream +6
+
+Regen HP/turn
+- Lv3: s017 Heavy Leather Armor +10
+- Lv2: s001 Taikan's Pine Sugar +6
+- Lv2: s001 Taikan's Pine Sugar +10
+- Lv2: s003 Healing Blossom +3
+
+HP on Enemy KO
+- Lv16: s014 Imitation Ootengu Masaie +3
+
+HP 12% on Evade
+- Lv16: s035 Bright Powder +3
+- Lv16: s035 Bright Powder +10
+
+No MP Cost
+- Lv10: s021 Treasure-Bound Manuscript +6
+- Lv8: s062 Mana Flower +3
+- Lv6: s062 Mana Flower +10
+
+Regen 8MP/turn
+- Lv16: s005 Faerie Walnut +3
+- Lv16: s005 Faerie Walnut +10
+
+Regen MP/turn if Ailment
+- Lv6: Healing Blossom +10
+
+MP 12 on Being Hit
+- Lv20: s035 Bright Powder +6
+
+Status Heal
+- Lv16: s001 Taikan's Pine Sugar +3
+
+--- Awakening Effects (Exploration) ------------------------
+
+TP Drain -1
+- Lv7: s009 Cup of Coffee +3
+- Lv7: s009 Cup of Coffee +6
+- Lv6: s009 Cup of Coffee +10
+
+Encounter Rate Down
+- Lv6: s063 Hunting Know-How +3
+- Lv4: s063 Hunting Know-How +10

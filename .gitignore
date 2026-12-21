@@ -1,5 +1,6 @@
 *pycache*
 backup-saves
+bosses/*/save*
 maps/encounter_csv
 maps/assets/tiles
 maps/*.csv

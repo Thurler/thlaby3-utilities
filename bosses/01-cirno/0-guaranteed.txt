@@ -22,6 +22,42 @@ Boss offensive debuffs:
 Relevant effects:
 - n/a
 
+Races: Flier / Phantasmagoria / Other
+
+> Lunatic notes
+
+At level 1, we need that single library bonus to increase our stats by just enough to rely slightly less on evading hits. The main objective is to line up the 75% Diamond Blizzard with her 4th turn to avoid a second cast, and the 50% Frost King with her 8th turn to skip a third one. Ideally the fight ends before her 12th turn, meaning you only see Diamond Blizzard and Perfect Freeze once.
+
+Alice and Maribel alternate damaging her, with no real regard for WRY. Renko can survive Diamond Blizzard with a Barrier Talisman, and you just have to hope Meiling and Reimu survive long enough. Reimu buffs and applies regen, and Meiling spams swaps and heals.
+
+Because damage is so tight, we have to rely on dodging early on, and pray for no SPD debuffs from Icicle Fall. Alice has the highest EVA, so we start with her on slot 1 and pray for some dodges. Alice should be able to survive one hit of any CLD spell, even Perfect Freeze, so if she gets hit just try and heal her between turns. Maribel however is complete paper, so swap her out before Diamond Blizzard and Perfect Freeze.
+
+This is all obviously very inconsistent, but isn't it cool to do the fight at level 1?
+
+> Lunatic +1 (Hardship) notes
+
+We level up to 2 here to do this fight, hitting the lunatic cap. The strategy is exactly the same, we just have more stats to work with from a second library upgrade and level bonus. Time the damage so we only see one Diamond Blizzard and Perfect Freeze, but this time you won't have enough damage to finish before her 12th turn, so time the 25% Perfect Freeze with her 12th turn, so that you increase your time limit to her 16th turn. Her ATB drops to 0 after Perfect Freeze, so it's pretty easy to finish her off if you still have Maribel and Alice.
+
+> Lunatic +2 (Despair) notes
+
+With the offensive inflation here we need a new source of buffs, so we level to 22 to unlock tier 3 skills. We need to make sure we can survive the buffed up spells and keep the damage output steady so we don't get swamped with Diamond Blizzards.
+
+Reimu gets Great Hakurei Barrier and Flash Exorcism Barrier, which are the most vital tools to improve survivability. Using GHB at the start will make sure her, Renko and Meiling have no way to get one-shot for the best part of the fight, and if they take too much damage, they're one FEB away from being healed away from danger.
+
+Meiling gets Qigong to Stats, Pain to Qigong and Initial Qigong Gain. This helps improve her survivability as she takes more hits, coupled with the new buffs Reimu gives her.
+
+Renko gets Warning and Signal Beacons, to add a secondary buff source. Reading the Stars gives a little bit of consistency to the starting ATB, and Mary's Shield increases her survivability. Knowledge of Strange increases the damage output as well, as that is one of Cirno's races.
+
+Maribel gets Disorderly Duplex Barrier and 3rd Layer to give her a stronger spell that helps inflict TRR. TRR will reduce Cirno's defenses to help increase our damage, and reduce her ACC further, indirectly increasing our survivability. Hazy Lucidification also increases our offensive power. Ability to See Barriers and Renko's Eyes improve Maribel even further, ensuring her damage output matches Alice while Renko is in front.
+
+Alice gets Merciless Pursuit to benefit from Maribel inflicting TRR, and Doll Guard to buff her EVA. Tripwire does not provide a high enough PAR chance to make it worth using.
+
+Inflicting TRR is a 46% chance, and SHK 27%. Careful with getting the SHK and messing up the turn thresholds though, you wouldn't want to get hit with back-to-back Diamond Blizzards. Renko now gets to use her Beacon spells alternating with Eager Support, and Reimu gets to relax in the backline with her buffs, only coming in when healing or a more powerful buff is needed. 
+
+> Lunatic +3 (Nightmare) notes
+
+Even with the tier 4 skills, the best run I could get with tons of dodges reached 50% HP and then fizzled out due to her HP being so high. The HP almost tripling is no joke! And with the offensive boost there's just very few resources to go around when it comes to buffs and debuffs. Reimu's PAR is not reliable at all, at only 21% infliction chance, and it expires way too fast thanks to the SPD boost.
+
 --- Inventory ------------------------
 
 Characters:
