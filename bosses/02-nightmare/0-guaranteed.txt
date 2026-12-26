@@ -10,16 +10,66 @@ Stat multiplier bonus (Lunatic): 0.14 (3 level + 4 library = 7)
 Stat multiplier bonus (Hard): 0.22 (5 level + 6 library = 11)
 
 Boss offensive elements:
-- n/a
+- MYS
+- DRK
+- MYS+DRK
 
 Boss offensive ailments:
-- n/a
+- PAR/SIL/TRR (60)
 
 Boss offensive debuffs:
-- n/a
+- ATK (50)
 
 Relevant effects:
 - n/a
+
+Races: Divine / Phantasmagoria
+
+> Lunatic notes
+
+At level 4, winning the fight without library points is almost trivial, as you barely have to rely on misses. Encroaching Nightmare is easy to tank with anyone, specially Alice who resists all ailments. Reimu and Meiling spam their SPI attacks, with Renko swapping the leftmost slot and running Eager Support.
+
+Tanking the DRK moves is a wasted effort, just kill off Nitori, Cirno and Maribel as they have no tools to help in this fight. With some investment into DEF with equips and if she can pull off a Hazy Barrier Defense, Maribel can tank the first single target or the row attack in slot 1.
+
+When the boss swaps to MYS after the second Encroaching Nightmare, Alice needs to tank one hit and dodge another, or dodge both. This gives Reimu and Meiling just enough time to put the boss in low HP, meaning after Arcane Sweep you can finish him off with Patchouli, Reimu and Meiling. Patchy attacks with Metal Fatigue to help get her past the boss's higher MND.
+
+At level 3, winning the damage race without library points seems impossible - there's just not enough damage to deal before he loops back to DRK and starts picking everyone off. Technically Alice can just dodge it all, but there's still the row attack to worry about, and things just become too unlikely as we run out of MP to attack the boss with and need to burn turns focusing.
+
+With library levels, the same analysis applies to level 2. We can survive for a bit, but there's just not enough dps to kill the boss in time. Even if we take the locked chest, there's just not enough offensive power to kill the boss in time. We can reach the same ATK on Meiling OR Reimu, and the same MAG on Patchy, but sadly we need all 3 to attack efficiently. Maybe it's possible if you farm enough dodges?
+
+> Lunatic +1 (Hardship) notes
+
+We level up to 4 here and pick up library levels, as the HP increase means our DPS must go way up. Reimu and Meiling aren't exactly very ATK-oriented characters, so our gains from just library and levels aren't too high, making this a very hard fight to outpace incoming damage.
+
+The strategy is mostly the same, with Maribel coming in to spread some survivability with Hazy Defense Barrier, as Renko makes sure Reimu, Meiling and Patchy are maximizing damage. Nitori, Alice and Cirno are all EVA fodder, chipping in some damage but serving a better role as switchers to refresh the 3 attackers's ATB. Alice in particular will have to dodge some key hits at the end of the fight to make sure the attackers get just a few more turns to finish the boss.
+
+> Lunatic +2 (Despair) notes
+
+With the offensive inflation, we need a new way to reduce the incoming damage from the boss. The only way we have left to do so is to level up past level 4, all the way to 10 so we can get some new enhancements to our characters, that will aid us in our battle:
+
+Reimu gets the PAR upgrade to Yin-Yang Orb, which thanks to the 0 resistance from the boss, is a free ATK reduction by 1/3 of its value. This will make sure we can actually survive hits, as it goes back down to 88% of the original Lunatic value.
+
+Cirno gets the SPD debuff upgrade to Icicle Fall, which helps defensively as the boss will be seeing less and less turns as the debuff stacks. Turn control is the most important aspect for these fights, so improving the turn ratio to our favor is pivotal. Diamond Blizzard helps Reimu stack PAR onto the boss.
+
+Alice gets Tripwire to help inflict PAR alongside Reimu and Cirno, but to also inflict HVY, halving the boss's DEF to increase our damage. We get the Gunpowder upgrade to Artful Sacrifice too, so it can target the appropriate stat, though it most likely isn't going to be used, since Tripwire is pivotal to our strategy. HVY also further reduces SPD, cementing our advantage even further.
+
+Meiling gets Initial Qigong Gain and Qi Crest Light Orb, which helps increase her offensive numbers, even more so after factoring in HVY. Patchouli gets the Metal Fatigue and Philosopher Stone POW upgrades, to help increase her damage in a pinch.
+
+Renko gets her Warning and Signal Beacons, helping with both damage output and survivability. Maribel gets Novice Handmade Barrier to upgrade the damage output even further.
+
+With all this newfound support, it's quite easy to overpower the boss as all key stats are reduced and, despite all the upgrades, our survivability and offensive are upgraded by a larger factor still.
+
+> Lunatic +3 (Nightmare) notes
+
+With the nightmare upgrade, suddenly we're back at taking too much damage and not having enough dps, despite all the support we have amassed with the tier 2 skills. The biggest hurdle is our damage output, as our reliable ailment infliction options don't have the same resilience as on despair. And so, we take the tier 3 skills by levelling to 22.
+
+Reimu gets the Yin-Yang Orb POW upgrade, increasing her numbers slightly. Meiling gets the biggest upgrade though, with Qigong to Stats and PAR Slay. By using Envelopment at the start, we increase her base stats, and PAR Slay increases damage output by 50%, greatly improving our numbers to outpace the boss. Just don't get unlucky with the PAR heals.
+
+Patchouli may get Silver Dragon for a slight offensive upgrade, as well as Bonds of the SDM for a small stat upgrade, assuming Meiling will be alive. Renko and Maribel get their synergy skill, and Renko gets Beacon Specialist to decrease damage taken. Maribel gets the Novice Barrier Boost up, increasing damage output, and Disorderly Barrier 3rd Layer to add TRR as an ailment against the boss, decreasing its ACC.
+
+Alice gets Merciless Pursuit to increase her chip damage, and Doll Guard to buff her high EVA. Cirno gets Petal-Scattering Blizzard Gale to make herself useful in death. Nitori gets Optical Camouflage to increase her chances at dodging something.
+
+The strategy is still the same as Despair, but this time numbers will fly much higher, so some more thought must go into switching and some more luck into landing ailments and dodges.
 
 --- Inventory ------------------------
 
