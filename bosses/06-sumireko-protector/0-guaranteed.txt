@@ -143,7 +143,7 @@ Materials:
   - Oblivion 3F Chest
   - Dream Path 1F Chest x2
   - Dream Path 2F Chest x2
-- 014 Moonstone x10
+- 014 Moonstone x11
   - Oblivion 1F Chest
   - Oblivion 1F Chest
   - Oblivion 2F Chest
@@ -152,6 +152,7 @@ Materials:
   - Oblivion 3F Chest
   - Dream Path 1F Chest x2
   - Dream Path 2F Chest x2
+  - 6 Regular Enemies Archive
 - 019 Cold Sapphire x4
   - Oblivion 1F Chest x4
 - 023 Nature's Green Beryl x3

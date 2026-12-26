@@ -101,13 +101,14 @@ Materials:
   - Oblivion 2F Chest
   - Oblivion 3F Chest
   - Oblivion 3F Chest
-- 014 Moonstone x6
+- 014 Moonstone x7
   - Oblivion 1F Chest
   - Oblivion 1F Chest
   - Oblivion 2F Chest
   - Oblivion 2F Chest
   - Oblivion 3F Chest
   - Oblivion 3F Chest
+  - 6 Regular Enemies Archive
 - 019 Cold Sapphire x4
   - Oblivion 1F Chest x4
 - 023 Nature's Green Beryl x3
