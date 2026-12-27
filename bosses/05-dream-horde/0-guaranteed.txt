@@ -21,6 +21,20 @@ Boss offensive debuffs:
 Relevant effects:
 - n/a
 
+Races: Ghost / Flier / Inorganic / Divine / Phantasmagoria / Other
+
+> Lunatic notes
+
+This isn't quite a proper boss fight, so really we just rush it with PHY and WND spells and call it a day. Surviving the onslaught pretty much guarantees a win if our direct damage output is high enough, so capitalize on the following characters:
+
+Renko to dish buffs and provide a passive race boost; Alice as a dodge tank with a passive race boost; Aya as a secondary damage dealer, and SPD buff + initiative distributor; Cirno as a SPD debuffer; Keine as a secondary buffer; Yukari as a primary attacker with Hyperactive Object; Koishi as a dodge tank; Remilia as a primary attacker with Heartbreak.
+
+With the right amount of luck on the horde's turns, we can survive and keep damaging it. Even at level 10, we have enough power to muscle through its HP just fine. Going below that means giving up a lot of support, but not our main attacks - it might be possible, but for now will go untested.
+
+> Lunatic +1 (Hardship) notes
+> Lunatic +2 (Despair) notes
+> Lunatic +3 (Nightmare) notes
+
 --- Inventory ------------------------
 
 Characters:
@@ -42,6 +56,8 @@ Sub equips:
 - 009 Cup of Coffee x2
   - Oblivion 2F Chest
   - Dream Path 1F Chest
+- 011 Getitup! x1
+  - 18 Regular Enemies Archive
 - 013 Power Bracer x1
   - Oblivion 1F Chest
 - 014 Imitation Ootengu Masaie x1
@@ -198,6 +214,9 @@ Achievements (6):
 [8/10-25-50 copies]
 [33/60-100-138 subs]
 [12/20-40-60-77 mats]
+[18/18-24-30 enemies]
+[0/1-3-4-6 rares]
+[0/1-2-4-5 hordes]
 
 --- Crafts and Upgrades ------------------------
 
@@ -379,58 +398,55 @@ Guaranteed enemy encounters:
 - Yakumo Ran, Protector of Fantasy (541 exp, 473 sen) (1)
 - Yakumo Ran, Protector of Fantasy (54 exp, 46 sen) (1)
 
+Guaranteed sen sources:
+- Dream Path 1F Half Archive (528)
+
 Expected enemy encounters for one tile / all encounters:
-- Nightmare Chrysalis: (8 exp, 7 sen) (1)
+- Nightmare Chrysalis (8 exp, 7 sen) (1)
   0.14398418367346888 / 1.5748270089285659
-- Nightmare Disciple: (10 exp, 18 sen) (2)
+- Nightmare Disciple (10 exp, 18 sen) (2)
   0.2519610969387761 / 2.755824497767864
-- Magic Circle Kedama: (20 exp, 21 sen) (3)
+- Magic Circle Kedama (20 exp, 21 sen) (3)
   0.3599366071428549 / 3.9368066406249755
-- Glaring Magic Doll: (12 exp, 32 sen) (3)
+- Glaring Magic Doll (12 exp, 32 sen) (3)
   0.3599366071428549 / 3.9368066406249755
-- Mind Sphere: (25 exp, 26 sen) (3)
+- Mind Sphere (25 exp, 26 sen) (3)
   0.3546617346938755 / 3.8791127232142637
-- Amethyst Elemental: (20 exp, 43 sen) (4)
+- Amethyst Elemental (20 exp, 43 sen) (4)
   0.40376390306122356 / 4.4161676897321325
-- Shadowcat: (34 exp, 29 sen) (0)
+- Shadowcat (34 exp, 29 sen) (0)
   0.030612244897959183 / 0.33482142857142855
-- Nightmare Foot Soldier: (42 exp, 47 sen) (1)
+- Nightmare Foot Soldier (42 exp, 47 sen) (1)
   0.09151785714285714 / 1.0009765625
-- Hexagonal Mind: (436 exp, 438 sen) (0)
+- Hexagonal Mind (436 exp, 438 sen) (0)
   0.003601147959183664 / 0.039387555803571325
 
 Expected new EXP: 422.0337639508913 ~ 422
 Expected new Sen: 634.0389927455334 ~ 634
 
-Total expected EXP: 1601 + 541 + 54 + 422 = 2618
+Total expected EXP: 1601 + (541 + 54 + 422) * 1.01 = 2628
   - Lv15: Renko, Alice, Nitori, Cirno
   - Lv14: All others
   - Lv13: Aya, Yukari, Remilia
-Total expected Sen: 2838 + 473 + 46 + 634 = 3991
-  (Lunatic)
-  - 10 caps: Cirno
-  - 9 caps: Renko, Nitori
-  - 8 caps: All others
-  - 7 caps: Meiling, Patchouli, Marisa
-  - 13 caps: Aya, Yukari, Remilia
-  (Hard)
-  - 10 caps: Cirno
-  - 9 caps: Renko, Nitori
-  - 8 caps: All others
-  - 7 caps: Meiling, Patchouli, Marisa
-  - 13 caps: Aya, Yukari, Remilia
+Total expected Sen: 3566 + 473 + 46 + 528 + 634 = 5247
+  (Lunatic / Hard)
+  - 13 caps: Cirno
+  - 12 caps: Renko, Nitori
+  - 11 caps: Alice
+  - 10 caps: All others
+  - 9 caps: Patchouli, Marisa
+  - 8 caps: Aya, Yukari, Remilia
   (Normal)
-  - Lv59: Cirno
-  - Lv58: Renko
-  - Lv56: Nitori
-  - Lv53: Maribel, Alice
-  - Lv52: Reimu, Keine, Koishi
-  - Lv51: Meiling
-  - Lv49: Patchouli
-  - Lv48: Marisa
-  - Lv47: Aya
-  - Lv45: Remilia
-  - Lv44: Yukari
+  - Lv65: Renko, Cirno
+  - Lv62: Nitori
+  - Lv60: Alice
+  - Lv59: Maribel, Keine
+  - Lv58: Reimu, Meiling, Koishi
+  - Lv55: Patchouli
+  - Lv54: Marisa
+  - Lv53: Aya
+  - Lv51: Remilia
+  - Lv50: Yukari
 
 Total subequip drop rolls:
 - 001 Taikan's Pine Sugar (51%)
