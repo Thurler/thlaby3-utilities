@@ -10,16 +10,40 @@ Stat multiplier bonus (Lunatic): 0.22 (5 level + 6 library = 11)
 Stat multiplier bonus (Hard): 0.34 (8 level + 9 library = 17)
 
 Boss offensive elements:
-- n/a
+- MYS
+- DRK
+- MYS+DRK
+- FIR+SPI+DRK
 
 Boss offensive ailments:
-- n/a
+- PAR/SIL/TRR (60)
+- TRR (60)
 
 Boss offensive debuffs:
-- n/a
+- ACC (64)
+- ACC (60)
 
 Relevant effects:
-- n/a
+- Summons katashiro every 12% HP
+- Katashiro explodes on turn
+
+Races: Divine / Phantasmagoria
+
+> Lunatic notes
+
+The boss wastes most of its turns summoning katashiros that will never get a turn thanks to our damage output, so a lot of the difficulty here comes from rushing down the boss's HP 12% at a time so that we keep it locked into summoning useless things. Easier said than done, but outside of Encroaching Nightmare, none of its spells pose any risk to our strategy, so try to always have a threshold ready when the boss is at turn 3 in its 6-turn cycle.
+
+The plan is very simple: Patchouli spams Metal Fatigue to hit both the boss and its summons on their weakness, with Renko constantly casting Eager Support on her to recover MP and provide initiative, and everyone else acting as quick swaps. Aya is specially useful for pivoting characters as she slowly buffs everyone's SPD just by getting turns.
+
+Patchouli might run out of MP at the end of the fight, but one cast of Focus should get her enough to finish the fight off. This also means that if she gets hit with TRR, the fight is over as you'll lose too much MP and have to waste turns recovering it, meaning the boss will start wiping your characters.
+
+Because Metal Fatigue has a -10 ACC penalty, we give Patchy the Hunting Know-How to put her at exactly 110 ACC, meaning she will have perfect accuracy against the boss. You could skip this and run the roulette at 88 effective ACC, but you'll soon regret it when you realize how many need to be cast.
+
+Patchy can get enough MAG to finish everything off by level 6 without library levels, or level 5 with them. Alice can help deal damage with her Artful Sacrifice, and together they can just barely get the kill in those conditions. The dps loses viability by level 4 with library levels, as 2hko'ing the katashiros becomes unreliable, and we're not fast enough to attack 3 times in 1 ATB cycle, and involving a second attacker means we lose initiative on Patchouli.
+
+> Lunatic +1 (Hardship) notes
+> Lunatic +2 (Despair) notes
+> Lunatic +3 (Nightmare) notes
 
 --- Inventory ------------------------
 
