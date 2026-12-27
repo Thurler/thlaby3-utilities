@@ -208,6 +208,8 @@ Specials:
   - Oblivion 3F Chest
 - Phantasmagoria Pouch x1
   - Oblivion 2F Chest
+- Single-Minded Studier's Set x1
+  - 12 Regular Enemies Archive
 
 Achievements (7):
 - 001 Start

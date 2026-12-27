@@ -10,16 +10,62 @@ Stat multiplier bonus (Lunatic): 0.42 (10 level + 11 library = 21)
 Stat multiplier bonus (Hard): 0.54 (13 level + 14 library = 27)
 
 Boss offensive elements:
-- n/a
+- SPI (st nuke)
+- MYS (high pierce)
+- DRK
+- MYS+DRK [265 to block]
+- NTR+MYS (low pierce) [243 to block]
 
 Boss offensive ailments:
-- n/a
+- PAR/SIL/TRR (60)
 
 Boss offensive debuffs:
-- n/a
+- ATK/MAG (72)
+- DEF/MND (72)
 
 Relevant effects:
-- n/a
+- Summons shikigami at start and at 0 summons
+
+Races: Youkai / Beast / Divine / Phantasmagoria
+       (Shikigami) Divine / Phantasmagoria
+
+> Lunatic notes
+
+Ran is weakest to CLD (60), DRK (70) and MYS (80). She has no resistance to HVY and SHK, and only 24 for SIL. TRR is 48, so it's unlikely to stick. Also no resistances to SPD debuffs. The summons are weakest to WND and PHY (50), but also weak to CLD (66). With all of this in mind, we can establish a main role for each available character in this fight:
+
+Reimu will focus on buffing and healing. There is a line where she can inflict SIL, but at a 26% rate it's sort of unreliable. It can help make Izuna Gongen tankable, but she only uses that twice in the fight. It can help with Youkai Laser as well, but ideally we're only seeing that once, too. Youkai Buster is a big boost to our offense, so we want to get her involved whenever we're dealing continuous damage to Ran.
+
+Renko will focus on buffs, helping provide initiative for our attackers with Eager Support. Her buffs are favored over everyone else's as they are the only AoE ones.
+
+Maribel has an offensive line with her barrier spells, inflicting SHK at key moments while hitting for weakness, but she can also support by diminishing incoming damage and boosting our own damage.
+
+Meiling can't really do anything other than sponge hits and heal herself, or provide pitiful heals for others.
+
+Alice can provide AoE PHY damage with Tripwire, while at the same time applying HVY on Ran to increase our damage output. Shanghai Dolls can also inflict HVY while hitting Ran's weakness.
+
+Aya focuses entirely on SPD buffs and providing initiative, by switching and using DGA. Because Ran's attacks are very predictable, it's easy to move everyone in and out of combat to survive her blasts.
+
+Nitori and Patchouli are the main offensive units, using AoE CLD and not much else. Cirno also provides CLD damage, focusing on Ran to also apply her SPD debuff from Icicle Fall, and not much else.
+
+Keine acts as an extra support for tanking hits and dishing out buffs, and not much else. Koishi has a similar role in tanking hits and dodging them, while providing healing options for debuffed units to cleanse them. She can also inflict TRR, though at an unreliable 24% rate.
+
+With all this in mind, while having access to tier 2 skills from being level 11, the fight is really straight-forward - rush Ran through her thresholds, making sure to sacrifice someone less impactful on Izuna Gongen, and keeping low MND allies out of harm when Princess Tenko and Youkai Laser show up.
+
+Timing 80% HP to her 4th turn is ideal, so that you do not get hit twice by Princess Tenko. And then reaching 60% on her 6th turn so she uses that for Focus > Izuna Gongen, then overlapping her 40% with her 8th turn to ensure only one Youkai Laser happens. From there, it should be simple to rush her down before her 12th turn arrives with another Princess Tenko.
+
+The summons offer no real threat as Nitori and Patchouli can easily dispatch them. If ever on a pinch, there's a 50% chance Ran re-summons the shikigami when none are present, that can help skip one of her AoE or debuff turns if timed well.
+
+In practice, Ran will always have some buffs up for her first Princess Tenko, so we prioritize survivability so that rushing her down after that is realistic. When she focuses, we can fish for SHK and TRR to maximize our window for damage, but it should be trivial to kill her after Youkai Laser with the proper initiative setup, even without library levels at level 10.
+
+Going below level 10, we lose nearly all of our core support - Alice can no longer apply HVY; Cirno cannot SPD debuff; Aya cannot SPD buff or provide initiative; Nitori loses maintenance 1 and DEF debuff; Renko loses her beacons; Keine her offensive buffs; Maribel loses SHK and damage support; Koishi loses TRR/SIL application; Reimu loses race bonus; Patchouli loses her main attack.
+
+The mere fact that Patchouli would have to swap to Metal Fatigue is already a massive blow to our DPS. The lack of SPD reducing effects means we'll have to somehow find a way to survive Renko's barrage of attacks without really being able to fight back effectively. Even with library levels, going down to level 9 makes this fight all but impossible, with how heavily Ran can buff herself and take KOs.
+
+If we waste her turns with re-summons, she'll buff herself to 100%, making sure we are obliterated by any AoE move. Even assuming Nitori deals 500 damage per hit, that's still 21 turns to KO her, and there is just no way we can survive that long. Which is a shame, because if we could keep the skills, we could easily go down to level 9 and still win.
+
+> Lunatic +1 (Hardship) notes
+> Lunatic +2 (Despair) notes
+> Lunatic +3 (Nightmare) notes
 
 --- Inventory ------------------------
 
@@ -150,6 +196,8 @@ Specials:
   - Oblivion 3F Chest
 - Phantasmagoria Pouch x1
   - Oblivion 2F Chest
+- Single-Minded Studier's Set x1
+  - 12 Regular Enemies Archive
 
 Achievements (3):
 - 001 Start
@@ -160,6 +208,9 @@ Achievements (3):
 [6/10-25-50 copies]
 [26/30-60-100-138 subs]
 [9/20-40-60-77 mats]
+[13/12-18-24 enemies]
+[0/1-3-4-6 rares]
+[0/1-2-4-5 hordes]
 
 --- Crafts and Upgrades ------------------------
 

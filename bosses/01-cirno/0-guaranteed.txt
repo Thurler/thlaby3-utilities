@@ -32,7 +32,7 @@ Alice and Maribel alternate damaging her, with no real regard for WRY. Renko can
 
 Because damage is so tight, we have to rely on dodging early on, and pray for no SPD debuffs from Icicle Fall. Alice has the highest EVA, so we start with her on slot 1 and pray for some dodges. Alice should be able to survive one hit of any CLD spell, even Perfect Freeze, so if she gets hit just try and heal her between turns. Maribel however is complete paper, so swap her out before Diamond Blizzard and Perfect Freeze.
 
-This is all obviously very inconsistent, but isn't it cool to do the fight at level 1?
+This is all obviously very inconsistent, but isn't it cool to do the fight at level 1? At level 2, we don't need the library bonus at all, as the extra level makes up for it.
 
 > Lunatic +1 (Hardship) notes
 
