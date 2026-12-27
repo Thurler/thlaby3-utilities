@@ -10,16 +10,29 @@ Stat multiplier bonus (Lunatic): 0.66 (16 level + 17 library = 33)
 Stat multiplier bonus (Hard): 0.86 (21 level + 22 library = 43)
 
 Boss offensive elements:
-- n/a
+- PHY
+- MYS
+- FIR (low pierce) [330 to block]
+- MYS+DRK (low pierce) [476 to block]
 
 Boss offensive ailments:
-- n/a
+- PAR/SIL/TRR (60)
 
 Boss offensive debuffs:
-- n/a
+- ATK (64)
+- MAG (64)
 
 Relevant effects:
-- n/a
+- Gains 1 Occult stack when afflicted ally present on its turn
+- With 2+ stacks it uses powerful spells
+
+Races: Human / Divine / Phantasmagoria
+
+> Lunatic notes
+
+> Lunatic +1 (Hardship) notes
+> Lunatic +2 (Despair) notes
+> Lunatic +3 (Nightmare) notes
 
 --- Inventory ------------------------
 
@@ -28,9 +41,15 @@ Characters:
 - Cirno / Keine / Yukari / Marisa / Koishi / Kanako / Suwako / Remilia
 
 Main equips:
-- 1 of Reimu, Meiling, Nitori, Aya, Kanako, Suwako, Remilia can reach level 1
+- 2 of Reimu, Meiling, Nitori, Aya, Kanako, Suwako, Remilia can reach level 1
   - Sunstone x1
   - Bronze Ingot x1
+- 1 of Renko, Maribel, Alice, Patchouli, Keine, Yukari, Marisa, Koishi can reach level 1
+  - Sunstone x1
+  - Amalgam Flask x1
+- Cirno can reach level 1
+  - Sunstone x1
+  - Dream Bamboo Grass Dew x1
 
 Sub equips:
 - 001 Taikan's Pine Sugar x1
@@ -43,6 +62,8 @@ Sub equips:
 - 009 Cup of Coffee x2
   - Oblivion 2F Chest
   - Dream Path 1F Chest
+- 011 Getitup! x1
+  - 18 Regular Enemies Archive
 - 013 Power Bracer x1
   - Oblivion 1F Chest
 - 014 Imitation Ootengu Masaie x2
@@ -111,7 +132,7 @@ Sub equips:
 - 065 Sticky Aubergine Dream x3
   - Oblivion 3F Chest
   - Dream Path 1F Chest
-  - Drops (97%)
+  - Drops (98%)
 - 066 Forgetting Dayflowers x1
   - Oblivion 3F Chest
 - 067 Spire-Illuminating Lantern x1
@@ -133,8 +154,11 @@ Sub equips:
   - Dream Path 2F Chest
 
 Materials:
-- 001 Bronze Ingot x1
+- 001 Bronze Ingot x2
+  - Drops (99.7%)
   - Drops (97%)
+- 006 Amalgam Flask x1
+  - Drops (98%)
 - 011 Sunstone x9
   - Oblivion 1F Chest
   - Oblivion 2F Chest
@@ -158,6 +182,10 @@ Materials:
 - 023 Nature's Green Beryl x3
   - Oblivion 1F Chest x2
   - Drops (97%)
+- 025 Mystic Amethyst x1
+  - Drops (97%)
+- 029 Dark Onyx x1
+  - Drops (98%)
 - 033 Old Coin Purse x2
   - Oblivion 1F Chest x2
 - 039 Dream Bamboo Grass Dew x1
@@ -169,10 +197,11 @@ Materials:
   - Drops (95%)
 - 049 Strange Metal Fragment x3
   - Dream Path 2F Chest x3
-- 057 Nightmare Incisor x2
+- 057 Nightmare Incisor x3
   - Oblivion 2F Chest x2
+  - Drops (97%)
 - 059 Big Kedama Mustache x1
-  - Drops (95%)
+  - Drops (98%)
 - 062 Occultic Cube x2
   - Dream Path 1F Chest x2
 
@@ -203,6 +232,8 @@ Specials:
   - Oblivion 3F Chest
   - Dream Path 1F Chest
   - Dream Path 2F Chest
+- Book of Beginnings x1
+  - 1 Horde Enemy Archive
 - Extra Atelier Tools x2
   - Oblivion 1F Chest
   - Oblivion 3F Chest
@@ -211,147 +242,204 @@ Specials:
 - Single-Minded Studier's Set x1
   - 12 Regular Enemies Archive
 
-Achievements (7):
+Achievements (8):
 - 001 Start
 - 002 Defeat Ran
 - 014 12 allies
 - 035 30 types of sub
+- 073 10 copies
 - 078 30 treasures
 - 089 8 mapping bonuses
 - 091 1 boss refight Hard/Lunatic
-[69/300-2000 battles]
-[4600/10000 steps]
-[8/10-25-50 copies]
-[33/60-100-138 subs]
-[12/20-40-60-77 mats]
+[89/300-2000 battles]
+[5900/10000 steps]
+[11/10-25-50 copies]
+[41/60-100-138 subs]
+[16/20-40-60-77 mats]
+[19/24-30-36 enemies]
+[0/1-3-4-6 rares]
+[1/1-2-4-5 hordes]
 
 --- Crafts and Upgrades ------------------------
 
 Crafts:
+- 002 Mmm, So Tasty! Well-Done Steak x1
+  - Taikan's Pine Sugar x1
+  - Bronze Ingot x1
+  - Big Kedama Mustache x1
+  - Dark Onyx x1
+- 009 Cup of Coffee x1
+  - Bronze Ingot x1
+  - Dark Onyx x1
+  - Occultic Cube x1
 - 013 Power Bracer x1
   - Tough Shell x2
+- 014 Imitation Ootengu Masaie x2
+  - Power Bracer x1
+  - Bronze Ingot x1
+  - Tough Shell x1
+  - Cold Sapphire x1
 - 017 Heavy Leather Armor x1
   - Tanned Beast Leather x2
+- 018 Steel Shield x2
+  - Heavy Leather Armor x1
+  - Bronze Ingot x1
+  - Tanned Beast Leather x1
+  - Nature's Green Beryl x1
 - 021 Treasure-Bound Manuscript x1
   - Nightmare Incisor x2
+- 022 Principia First Edition x1
+  - Treasure-Bound Manuscript x1
+  - Amalgam Flask x1
+  - Nightmare Incisor x1
+  - Cold Sapphire x1
 - 025 Ancient Wooden Letterpress x1
   - Old Coin Purse x2
+- 026 Inharmonious Gearset x1
+  - Ancient Wooden Letterpress x1
+  - Amalgam Flask x1
+  - Old Coin Purse x1
+  - Nature's Green Beryl x1
+- 030 Counter Scarf x1
+  - Jaggy Leaf x1
+  - Amalgam Flask x1
+  - Dream Bamboo Grass Dew x1
+  - Dark Onyx x1
 - 039 Frozen Frog x1
   - Bronze Ingot x1
   - Cold Sapphire x3
 - 043 Green Dream x1
   - Bronze Ingot x1
   - Nature's Green Beryl x3
+- 061 Liko Flower Hair Ornament x1
+  - Nature's Green Beryl x2
+  - Amalgam Flask x1
+  - Tough Shell x1
+- 062 Mana Flower x1
+  - Nature's Green Beryl x2
+  - Amalgam Flask x1
+  - Dream Bamboo Grass Dew x1
 - 063 Hunting Know-How x1
   - Old Coin Purse x2
   - Bronze Ingot x1
   - Tanned Beast Leather x1
 
 Upgrades:
-- 009 Cup of Coffee +1 (B)
+- 002 Mmm, So Tasty! Well-Done Steak +1 (A)
+- 005 Faerie Walnut +1 (B)
+- 009 Cup of Coffee +2 (BA)
 - 013 Power Bracer +1 (A)
+- 014 Imitation Ootengu Masaie +2 (AA) (safe +1 A)
 - 017 Heavy Leather Armor +1 (A)
-- 018 Steel Shield +1 (B)
+- 018 Steel Shield +2 (AA) (safe +1 A)
 - 021 Treasure-Bound Manuscript +1 (A)
+- 022 Principia First Edition +1 (A)
 - 025 Ancient Wooden Letterpress +2 (BA)
-- 026 Inharmonious Gearset +1 (B)
-- 039 Frozen Frog +2 (AB) (safe +1 A)
+- 026 Inharmonious Gearset +2 (BA)
+- 030 Counter Scarf +1 (A)
+- 039 Frozen Frog +2 (BA) (safe +1 A)
 - 045 Aldebaran Memory Stone +1 (B)
 - 049 Ominous Gemstone +1 (B)
 - 057 Demon Core +1 (B)
 - 058 Songstress's Apron +1 (B)
-- 061 Liko Flower Hair Ornament +1 (B)
+- 061 Liko Flower Hair Ornament +2 (BA)
+- 062 Mana Flower +1 (A)
 - 063 Hunting Know-How +1 (A)
 - 064 Shabby Katashiro +1 (B)
 - 065 Sticky Aubergine Dream +1 (B)
+- 072 Moon of the Eyeball +1 (B)
 
 --- Stat Equipment Bonus ------------------------
 
 Stat equipment bonus max:
 - HP:  0.52 (0.24 / 0.16 / 0.12)
 - MP:  24   (8 / 8 / 8)
-- TP:  6    (2 / 2 / 2)
-- ATK: 1.16 (0.48 / 0.44 / 0.24)
+- TP:  8    (4 / 2 / 2)
+- ATK: 1.22 (0.48 / 0.44 / 0.30)
 - DEF: 0.68 (0.24 / 0.24 / 0.20)
-- MAG: 0.68 (0.36 / 0.16 / 0.16)
-- MND: 0.72 (0.24 / 0.24 / 0.24)
-- SPD: 0.70 (0.30 / 0.24 / 0.16)
-- ACC: 30   (12 / 10 / 8)
-- EVA: 32   (12 / 12 / 8)
-- FIR: 32
-- CLD: 144  (48 / 48 / 48)
-- MYS: 144  (48 / 48 / 48)
-- SPI: 80   (32 / 24 / 24)
-- DRK: 144  (48 / 48 / 48)
-- PHY: 48   (24 / 24)
-- PSN: 15
-- PAR: 80   (40 / 24 / 16)
-- HVY: 15
-- SHK: 15
-- TRR: 96   (40 / 40 / 16)
-- SIL: 96   (40 / 40 / 16)
-- DTH: 27   (15 / 12)
-- DBF: 48   (16 / 16 / 16)
-- HPR: 2
-- MPR: 1
-
-Stat equipment bonus max (Craft + Safe upgrades):
-- HP:  0.52 (0.24 / 0.16 / 0.12)
-- MP:  24   (8 / 8 / 8)
-- TP:  6    (2 / 2 / 2)
-- ATK: 1.16 (0.48 / 0.44 / 0.24)
-- DEF: 0.68 (0.24 / 0.24 / 0.20)
-- MAG: 0.68 (0.36 / 0.16 / 0.16)
-- MND: 0.72 (0.24 / 0.24 / 0.24)
-- SPD: 0.70 (0.30 / 0.24 / 0.16)
+- MAG: 0.96 (0.36 / 0.30 / 0.30)
+- MND: 1.24 (0.44 / 0.44 / 0.36)
+- SPD: 0.74 (0.30 / 0.24 / 0.20)
 - ACC: 34   (12 / 12 / 10)
 - EVA: 32   (12 / 12 / 8)
 - FIR: 32
-- CLD: 153  (51 / 51 / 51)
-- NTR: 48
+- CLD: 144  (48 / 48 / 48)
+- WND: 20
+- NTR: 20
 - MYS: 144  (48 / 48 / 48)
-- SPI: 80   (32 / 24 / 24)
+- SPI: 104  (48 / 32 / 24)
 - DRK: 144  (48 / 48 / 48)
-- PHY: 48   (24 / 24)
-- PSN: 15
-- PAR: 88   (40 / 24 / 24)
-- HVY: 15
+- PHY: 70   (24 / 24 / 22)
+- PSN: 23   (15 / 8)
+- PAR: 80   (40 / 24 / 16)
+- HVY: 25   (15 / 10)
 - SHK: 15
 - TRR: 96   (40 / 40 / 16)
-- SIL: 96   (40 / 40 / 16)
+- SIL: 102  (40 / 40 / 22)
 - DTH: 27   (15 / 12)
 - DBF: 48   (16 / 16 / 16)
-- HPR: 2
-- MPR: 1
+- HPR: 4    (2 / 1 / 1)
+- MPR: 3    (1 / 1 / 1)
+
+Stat equipment bonus max (Craft + Safe upgrades):
+- HP:  0.64 (0.24 / 0.24 / 0.16)
+- MP:  24   (8 / 8 / 8)
+- TP:  8    (4 / 2 / 2)
+- ATK: 1.22 (0.48 / 0.44 / 0.30)
+- DEF: 0.84 (0.28 / 0.28 / 0.28)
+- MAG: 0.96 (0.36 / 0.30 / 0.30)
+- MND: 1.24 (0.44 / 0.44 / 0.36)
+- SPD: 0.78 (0.30 / 0.24 / 0.24)
+- ACC: 36   (12 / 12 / 12)
+- EVA: 36   (12 / 12 / 12)
+- FIR: 32
+- CLD: 153  (51 / 51 / 51)
+- WND: 20
+- NTR: 68   (48 / 20)
+- MYS: 144  (48 / 48 / 48)
+- SPI: 104  (48 / 32 / 24)
+- DRK: 144  (48 / 48 / 48)
+- PHY: 70   (24 / 24 / 22)
+- PSN: 23   (15 / 8)
+- PAR: 88   (40 / 24 / 24)
+- HVY: 25   (15 / 10)
+- SHK: 15
+- TRR: 96   (40 / 40 / 16)
+- SIL: 102  (40 / 40 / 22)
+- DTH: 27   (15 / 12)
+- DBF: 48   (16 / 16 / 16)
+- HPR: 4    (2 / 1 / 1)
+- MPR: 3    (1 / 1 / 1)
 
 Stat equipment bonus max (Aggressive upgrades):
-- HP:  0.52 (0.24 / 0.16 / 0.12)
-- MP:  24   (8 / 8 / 8)
-- TP:  6    (2 / 2 / 2)
-- ATK: 1.16 (0.48 / 0.44 / 0.24)
-- DEF: 0.65 (0.28 / 0.20 / 0.17)
-- MAG: 0.70 (0.36 / 0.17 / 0.17)
-- MND: 0.71 (0.28 / 0.24 / 0.19)
-- SPD: 0.70 (0.30 / 0.24 / 0.16)
-- ACC: 31   (13 / 10 / 8)
-- EVA: 25   (13 / 8 / 4)
+- HP:  0.56 (0.28 / 0.16 / 0.12)
+- MP:  26   (9 / 9 / 8)
+- TP:  8    (4 / 2 / 2)
+- ATK: 1.24 (0.48 / 0.44 / 0.32)
+- DEF: 0.84 (0.32 / 0.32 / 0.20)
+- MAG: 0.96 (0.36 / 0.30 / 0.30)
+- MND: 1.15 (0.47 / 0.36 / 0.32)
+- SPD: 0.78 (0.30 / 0.28 / 0.20)
+- ACC: 35   (13 / 12 / 10)
+- EVA: 26   (14 / 8 / 4)
 - FIR: 32
-- CLD: 134  (54 / 54 / 26)
-- NTR: 48
+- CLD: 137  (54 / 54 / 29)
+- WND: 20
+- NTR: 68   (48 / 20)
 - MYS: 126  (51 / 51 / 24)
-- SPI: 84   (32 / 26 / 26)
-- DRK: 128  (51 / 51 / 26)
-- PHY: 48   (24 / 24)
-- PSN: 15
+- SPI: 106  (48 / 32 / 26)
+- DRK: 149  (51 / 51 / 47)
+- PHY: 71   (24 / 24 / 23)
+- PSN: 23   (15 / 8)
 - PAR: 82   (40 / 26 / 16)
-- HVY: 15
+- HVY: 25   (15 / 10)
 - SHK: 15
-- TRR: 73   (42 / 16 / 15)
-- SIL: 74   (42 / 16 / 16)
+- TRR: 75   (42 / 18 / 15)
+- SIL: 83   (42 / 23 / 18)
 - DTH: 27   (15 / 12)
-- DBF: 33   (17 / 16)
-- HPR: 2
-- MPR: 1
+- DBF: 35   (19 / 16)
+- HPR: 3    (2 / 1)
+- MPR: 2    (1 / 1)
 
 --- Lockbox Key Options ------------------------
 
@@ -412,61 +500,71 @@ Expected steps between encounters: 64
 Expected encounters: 20.3125
 
 Guaranteed enemy encounters:
-- Yakumo Ran, Protector of Fantasy (541 exp, 473 sen) (1)
-- Yakumo Ran, Protector of Fantasy (54 exp, 46 sen) (1)
+- Dream Path Team (709 exp, 848 sen) (1)
+
+Guaranteed sen sources:
+- Dream Path 2F Half Archive (660)
 
 Expected enemy encounters for one tile / all encounters:
 - Nightmare Chrysalis: (8 exp, 7 sen) (1)
-  0.14398418367346888 / 1.5748270089285659
-- Nightmare Disciple: (10 exp, 18 sen) (2)
-  0.2519610969387761 / 2.755824497767864
-- Magic Circle Kedama: (20 exp, 21 sen) (3)
-  0.3599366071428549 / 3.9368066406249755
-- Glaring Magic Doll: (12 exp, 32 sen) (3)
-  0.3599366071428549 / 3.9368066406249755
-- Mind Sphere: (25 exp, 26 sen) (3)
-  0.3546617346938755 / 3.8791127232142637
-- Amethyst Elemental: (20 exp, 43 sen) (4)
-  0.40376390306122356 / 4.4161676897321325
-- Shadowcat: (34 exp, 29 sen) (0)
-  0.030612244897959183 / 0.33482142857142855
-- Nightmare Foot Soldier: (42 exp, 47 sen) (1)
-  0.09151785714285714 / 1.0009765625
+  0.08228423831070916 / 1.6713985906862798
+- Nightmare Disciple: (10 exp, 18 sen) (3)
+  0.1645562594268481 / 3.342549019607852
+- Magic Circle Kedama: (20 exp, 21 sen) (5)
+  0.24682579185520215 / 5.013648897058793
+- Glaring Magic Doll: (12 exp, 32 sen) (6)
+  0.3291008295625964 / 6.684860600490239
+- Mind Sphere: (25 exp, 26 sen) (9)
+  0.4827908748114729 / 9.806689644608044
+- Amethyst Elemental: (20 exp, 43 sen) (12)
+  0.6301159125188643 / 12.799229473039432
+- Shadowcat: (34 exp, 29 sen) (6)
+  0.333147511312223 / 6.7670588235295295
+- Nightmare Foot Soldier: (42 exp, 47 sen) (4)
+  0.21882677224736047 / 4.444918811274509
 - Hexagonal Mind: (436 exp, 438 sen) (0)
-  0.003601147959183664 / 0.039387555803571325
+  0.012349773755656277 / 0.25085477941176815
 
-Expected new EXP: 422.0337639508913 ~ 422
-Expected new Sen: 634.0389927455334 ~ 634
+Expected new EXP: 1254.5790885416816 ~ 1254
+Expected new Sen: 1711.438920036785 ~ 1711
 
-Total expected EXP: 1601 + 541 + 54 + 422 = 2618
-  - Lv15: Renko, Alice, Nitori, Cirno
-  - Lv14: All others
-  - Lv13: Aya, Yukari, Remilia
-Total expected Sen: 2838 + 473 + 46 + 634 = 3991
+Total expected EXP: 2628 + (709 + 1254) * 1.01 = 4610
+  - Lv19: Renko, Cirno
+  - Lv18: All others
+  - Lv17: Meiling, Patchouli, Marisa, Suwako
+  - Lv16: Aya, Yukari, Kanako, Remilia
+Total expected Sen: 5247 + 848 + 660 + 1711 = 8466
   (Lunatic)
-  - 10 caps: Cirno
-  - 9 caps: Renko, Nitori
-  - 8 caps: All others
-  - 7 caps: Meiling, Patchouli, Marisa
-  - 13 caps: Aya, Yukari, Remilia
+  - 26 caps: Cirno
+  - 25 caps: Renko
+  - 24 caps: Nitori
+  - 22 caps: Alice
+  - 21 caps: All others
+  - 19 caps: Suwako
+  - 18 caps: Patchouli, Marisa
+  - 17 caps: Aya, Kanako
+  - 15 caps: Yukari, Remilia
   (Hard)
-  - 10 caps: Cirno
-  - 9 caps: Renko, Nitori
-  - 8 caps: All others
-  - 7 caps: Meiling, Patchouli, Marisa
-  - 13 caps: Aya, Yukari, Remilia
+  - 16 caps: Cirno
+  - 15 caps: Renko
+  - 14 caps: Nitori
+  - 13 caps: All others
+  - 12 caps: Meiling, Suwako
+  - 11 caps: Patchouli, Marisa
+  - 10 caps: Aya, Kanako, Remilia
+  - 9 caps: Yukari
   (Normal)
-  - Lv59: Cirno
-  - Lv58: Renko
-  - Lv56: Nitori
-  - Lv53: Maribel, Alice
-  - Lv52: Reimu, Keine, Koishi
-  - Lv51: Meiling
-  - Lv49: Patchouli
-  - Lv48: Marisa
-  - Lv47: Aya
-  - Lv45: Remilia
-  - Lv44: Yukari
+  - Lv80: Cirno
+  - Lv79: Renko
+  - Lv77: Nitori
+  - Lv74: Alice
+  - Lv73: Maribel, Keine
+  - Lv72: Reimu, Meiling, Koishi
+  - Lv70: Suwako
+  - Lv68: Patchouli, Marisa
+  - Lv66: Aya, Kanako
+  - Lv64: Remilia
+  - Lv63: Yukari
 
 Total subequip drop rolls:
 - 001 Taikan's Pine Sugar (51%)
@@ -487,37 +585,37 @@ Total subequip drop rolls:
 - 011 Getitup! (11%)
   - 1x @ 0.108
   - 1x @ 0.010
-- 013 Power Bracer (72%)
+- 013 Power Bracer (83%, 52%)
   - 11x @ 0.086
-  - 3x @ 0.097
+  - 8x @ 0.097
 - 014 Imitation Ootengu Masaie (40%)
   - 11x @ 0.021
   - 8x @ 0.036
-- 015 Shuten Douji's Armband (2%)
-  - 3x @ 0.010
-- 017 Heavy Leather Armor (8%)
-  - 1x @ 0.086
+- 015 Shuten Douji's Armband (7%)
+  - 8x @ 0.010
+- 017 Heavy Leather Armor (36%)
+  - 5x @ 0.086
 - 018 Steel Shield (68%)
   - 8x @ 0.100
   - 11x @ 0.028
 - 021 Treasure-Bound Manuscript (66%)
   - 9x @ 0.115
-- 022 Principia First Edition (6%)
-  - 3x @ 0.021
-- 023 Symbol of Faith (9%)
-  - 10x @ 0.010
-- 024 Enigma Machine (2%)
-  - 10x @ 0.003
-- 025 Ancient Wooden Letterpress (68%)
+- 022 Principia First Edition (15%)
+  - 8x @ 0.021
+- 023 Symbol of Faith (12%)
+  - 13x @ 0.010
+- 024 Enigma Machine (3%)
+  - 13x @ 0.003
+- 025 Ancient Wooden Letterpress (86%, 57%)
   - 10x @ 0.086
-  - 3x @ 0.086
+  - 12x @ 0.086
 - 026 Inharmonious Gearset (56%)
   - 10x @ 0.021
   - 1x @ 0.432
   - 1x @ 0.043
-- 027 Leeuwenhoek Lens (18%)
+- 027 Leeuwenhoek Lens (36%)
   - 1x @ 0.108
-  - 3x @ 0.028
+  - 12x @ 0.028
 - 029 Jaggy Leaf (55%)
   - 9x @ 0.086
 - 030 Counter Scarf (53%)
@@ -529,13 +627,15 @@ Total subequip drop rolls:
 - 043 Green Dream (63%)
   - 11x @ 0.057
   - 6x @ 0.057
-- 045 Aldebaran Memory Stone (55%)
+- 045 Aldebaran Memory Stone (77%)
   - 1x @ 0.432
-  - 4x @ 0.057
-- 050 Coagulated Blood Gem (3%)
-  - 1x @ 0.036
-- 057 Demon Core (16%)
-  - 3x @ 0.057
+  - 16x @ 0.057
+- 049 Ominous Gemstone (29%)
+  - 6x @ 0.057
+- 050 Coagulated Blood Gem (16%)
+  - 5x @ 0.036
+- 057 Demon Core (41%)
+  - 9x @ 0.057
 - 061 Liko Flower Hair Ornament (59%)
   - 12x @ 0.072
 - 062 Mana Flower (71%)
@@ -543,28 +643,29 @@ Total subequip drop rolls:
   - 11x @ 0.072
 - 063 Hunting Know-How (67%)
   - 19x @ 0.057
-- 064 Shabby Katashiro (89%, 19%)
-  - 11x @ 0.015
+- 064 Shabby Katashiro (89%, 20%)
+  - 12x @ 0.015
   - 1x @ 0.864
   - 1x @ 0.086
-- 065 Sticky Aubergine Dream (97%, 80%, 37%)
-  - 11x @ 0.057
+- 065 Sticky Aubergine Dream (98%, 86%, 52%)
+  - 12x @ 0.057
   - 1x @ 0.864
-  - 10x @ 0.115
+  - 13x @ 0.115
 - 066 Forgetting Dayflowers (89%, 64%)
   - 11x @ 0.144
   - 6x @ 0.086
-- 067 Spire-Illuminating Lantern (17%)
-  - 3x @ 0.064
-- 068 CatClaw (13%)
+- 067 Spire-Illuminating Lantern (44%)
+  - 9x @ 0.064
+- 068 CatClaw (44%)
   - 8x @ 0.018
-- 069 Deep Ring (45%)
+  - 6x @ 0.072
+- 069 Deep Ring (81%, 48%)
   - 1x @ 0.216
-  - 4x @ 0.086
-- 070 Environmental Puzzle Hallucination (16%)
-  - 3x @ 0.057
-- 071 Bone Scrap (6%)
-  - 1x @ 0.064
+  - 16x @ 0.086
+- 070 Environmental Puzzle Hallucination (50%)
+  - 12x @ 0.057
+- 071 Bone Scrap (28%)
+  - 5x @ 0.064
 - 077 Momijihime (23%)
   - 1x @ 0.216
   - 1x @ 0.021
@@ -572,22 +673,24 @@ Total subequip drop rolls:
   - 6x @ 0.018
 - 080 Cloak of the Bat (10%)
   - 1x @ 0.108
-- 083 Broken Lead Heart (0.5%)
-  - 3x @ 0.002
+- 083 Broken Lead Heart (1%)
+  - 9x @ 0.002
 - 086 Sword, Sorcery & Smokepowder Barrel (3%)
   - 11x @ 0.003
-- 091 Blood-Soaked Scoria (0.7%)
-  - 4x @ 0.002
+- 091 Blood-Soaked Scoria (3%)
+  - 16x @ 0.002
+- 095 Unusual Box (1%)
+  - 6x @ 0.002
 
 Total material drop rolls:
-- 001 Bronze Ingot (97%, 86%, 62%)
+- 001 Bronze Ingot (99.7%, 97%, 92%, 80%, 64%)
   - 19x @ 0.086
   - 9x @ 0.115
-  - 4x @ 0.172
-- 006 Amalgam Flask (93%, 74%)
+  - 16x @ 0.172
+- 006 Amalgam Flask (98%, 93%, 80%, 60%)
   - 8x @ 0.086
   - 12x @ 0.115
-  - 3x @ 0.172
+  - 12x @ 0.172
 - 014 Moonstone (85%, 45%)
   - 1x @ 0.360
   - 1x @ 0.432
@@ -597,16 +700,18 @@ Total material drop rolls:
   - 12x @ 0.086
   - 11x @ 0.115
   - 9x @ 0.144
-- 025 Mystic Amethyst (67%)
-  - 3x @ 0.158
-  - 4x @ 0.144
-- 029 Dark Onyx (93%, 75%)
-  - 11x @ 0.129
-  - 10x @ 0.064
-  - 3x @ 0.138
-  - 1x @ 0.138
+- 025 Mystic Amethyst (97%, 89%, 71%)
+  - 8x @ 0.158
+  - 16x @ 0.144
+- 029 Dark Onyx (98%, 94%, 82%, 64%)
+  - 12x @ 0.129
+  - 13x @ 0.064
+  - 9x @ 0.138
+  - 5x @ 0.138
 - 033 Old Coin Purse (92%, 72%)
   - 19x @ 0.129
+- 037 Ghost's Withered Silvergrass (49%)
+  - 6x @ 0.108
 - 039 Dream Bamboo Grass Dew (97%, 88%)
   - 10x @ 0.115
   - 11x @ 0.100
@@ -618,18 +723,19 @@ Total material drop rolls:
   - 10x @ 0.072
   - 9x @ 0.129
   - 11x @ 0.100
-- 049 Strange Metal Fragment (33%)
-  - 3x @ 0.126
-- 057 Nightmare Incisor (89%, 63%)
-  - 11x @ 0.043
-  - 10x @ 0.138
-  - 1x @ 0.230
-- 059 Big Kedama Mustache (95%, 81%, 52%)
+- 049 Strange Metal Fragment (70%)
+  - 9x @ 0.126
+- 057 Nightmare Incisor (97%, 88%, 69%)
+  - 12x @ 0.043
+  - 13x @ 0.138
+  - 5x @ 0.230
+- 059 Big Kedama Mustache (98%, 89%, 72%)
   - 8x @ 0.115
   - 11x @ 0.144
-  - 3x @ 0.144
+  - 8x @ 0.144
 - 061 Everlasting Silicified Wood (94%, 76%)
   - 11x @ 0.100
   - 11x @ 0.144
-- 062 Occultic Cube (30%)
-  - 3x @ 0.115
+- 062 Occultic Cube (91%, 69%)
+  - 12x @ 0.115
+  - 6x @ 0.158
