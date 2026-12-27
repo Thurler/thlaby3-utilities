@@ -73,6 +73,11 @@ Characters:
 - Reimu / Renko / Maribel / Meiling / Alice / Nitori
 - Aya / Patchouli / Cirno / Keine / Koishi
 
+Main equips:
+- Cirno can reach level 1
+  - Sunstone x1
+  - Dream Bamboo Grass Dew x1
+
 Sub equips:
 - 001 Taikan's Pine Sugar x1
   - Oblivion 1F Chest

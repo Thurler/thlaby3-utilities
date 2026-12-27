@@ -45,6 +45,9 @@ Main equips:
 - 1 of Reimu, Meiling, Nitori, Aya, Remilia can reach level 1
   - Sunstone x1
   - Bronze Ingot x1
+- Cirno can reach level 1
+  - Sunstone x1
+  - Dream Bamboo Grass Dew x1
 
 Sub equips:
 - 001 Taikan's Pine Sugar x1
