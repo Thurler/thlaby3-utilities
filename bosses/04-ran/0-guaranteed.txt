@@ -354,6 +354,11 @@ Expected encounters: 20.3125
 Guaranteed enemy encounters:
 - Nightmare Avatar - Shikigami Master (187 exp, 303 sen) (1)
 
+Guaranteed sen sources:
+- Oblivion 1F Half Archive (128)
+- Oblivion 2F Half Archive (240)
+- Oblivion 3F Half Archive (360)
+
 Expected enemy encounters for one tile / all encounters:
 - Seed of Forgetfulness (2 exp, 4 sen) (0)
   0.01931624180626367 / 0.3923611616897308
@@ -395,27 +400,30 @@ Total expected EXP: 608 + 187 + 806 = 1601
   - Lv13: Renko, Cirno
   - Lv12: All others
   - Lv11: Aya, Patchouli
-Total expected Sen: 1059 + 303 + 1476 = 2838
+Total expected Sen: 1059 + 303 + 728 + 1476 = 3566
   (Lunatic)
-  - 19 caps: Renko, Cirno
-  - 18 caps: Nitori
-  - 16 caps: All others
-  - 14 caps: Patchouli
-  - 13 caps: Aya
+  - 24 caps: Cirno
+  - 23 caps: Renko
+  - 22 caps: Nitori
+  - 20 caps: All others
+  - 19 caps: Meiling
+  - 17 caps: Patchouli
+  - 16 caps: Aya
   (Hard)
-  - 12 caps: Renko, Cirno
-  - 11 caps: Nitori
-  - 10 caps: All others
-  - 9 caps: Patchouli
-  - 8 caps: Aya
+  - 15 caps: Renko, Cirno
+  - 14 caps: Nitori
+  - 13 caps: Maribel, Alice, Keine
+  - 12 caps: Reimu, Meiling, Koishi
+  - 11 caps: Patchouli
+  - 10 caps: Aya
   (Normal)
-  - Lv51: Renko, Cirno
-  - Lv49: Nitori
-  - Lv47: Alice
-  - Lv46: Maribel, Keine
-  - Lv45: All others
-  - Lv42: Patchouli
-  - Lv40: Aya
+  - Lv56: Renko, Cirno
+  - Lv54: Nitori
+  - Lv51: Alice
+  - Lv50: All others
+  - Lv49: Meiling
+  - Lv46: Patchouli
+  - Lv44: Aya
 
 Total subequip drop rolls:
 - 001 Taikan's Pine Sugar (51%)
