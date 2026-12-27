@@ -8,9 +8,10 @@ EEN 8FB 9 (gives despair crystals)
 - Skills (Exact)
 - Guaranteed Subequip
 - Library (Lunatic cap)
-- Skills (SameTier / OverTierX)
+- Guaranteed Main Equips
 - Guaranteed Shrine Items
 - Guaranteed Subequip Upgrades (3 / 6 / 10)
+- Skills (SameTier / OverTierX)
 - Grind Subequips
 - Grind Shrine Items
 - Grind Subequip Upgrades (3 / 6 / 10)
