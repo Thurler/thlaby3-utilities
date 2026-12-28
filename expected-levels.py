@@ -3,12 +3,12 @@ from pathlib import Path
 ids_path = Path(__file__).with_name('character-ids.txt')
 character_ids = ids_path.read_text(encoding='utf-8-sig').splitlines()
 growths = [
-    0.96, 0.80, 0.94, 0.98, 0.92, 0.85, 1.16, 1.08, 0.79, 0.95, 9.99, 1.28,
-    1.10, 0.96, 9.99, 9.99, 9.99, 9.99, 1.18, 1.04, 1.24,
+    0.96, 0.80, 0.94, 0.98, 0.92, 0.85, 1.16, 1.08, 0.79, 0.95, 1.24, 1.28,
+    1.10, 0.96, 9.99, 9.99, 9.99, 9.99, 1.18, 1.04, 1.24, 9.99, 1.25, 1.32,
 ]
-exp = 4610
-money = 8466
-library_cap = 22
+exp = 9105
+money = 13967
+library_cap = 27
 
 
 def level_needed(level, growth):

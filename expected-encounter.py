@@ -18,9 +18,17 @@ def oblivion1fend(x, y):
     return not oblivion1fstart(x, y)
 
 
-target = 'dreampath_2f'
-func = always
-factor = 20.3125
+def anguish2fstart(x, y):
+    return y > 79
+
+
+def anguish2fend(x, y):
+    return not anguish2fstart(x, y)
+
+
+target = 'anguish_2f'
+func = anguish2fstart
+factor = 18.75
 
 with open(f'maps/encounter-csvs/{target}_expected.csv', 'r') as f:
     rawdata = [x[:-1].split(',') for x in f.readlines()]
