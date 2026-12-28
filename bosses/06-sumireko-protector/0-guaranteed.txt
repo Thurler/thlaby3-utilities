@@ -30,6 +30,44 @@ Races: Human / Divine / Phantasmagoria
 
 > Lunatic notes
 
+The protector is weakest to NTR (65), FIR (75) and WND (75). It has no resistance to PAR, SIL and HVY, and a minor (24) resistance to TRR. Also no resistances to any debuffs of any kind, except ACC. Keeping in mind the occult buff gimmick and how the only real damage from this fight comes from Encroaching Nightmare and Psychexplosion, we can establish a main role for each available character in this fight:
+
+Reimu can provide SIL with her orb, and some decent damage with Persuasion Needle if the boss is HVY after a Focused Recitation. She can provide ST buffs and regen, and can receive big buffs with Protagonist Privileges after a Psychexplosion.
+
+Renko can provide MT buffing and ST initiative, both very important for maximizing damage and mitigating some of Psychexplosion. That's about it, really.
+
+Maribel hits a resistance with her DRK damage, so offensively she has nothing to add, with the boss's SHK resistance stopping her only alternative. She can reduce incoming ST damage and apply a MT multiplier buff, but that's about it.
+
+Meiling would have been a fantastic attacker if she got access to PAR Slay, but as is she can hit for weakness with Mountain Breaking Cannon, but that's about it. It can deal some damage if HVY is applied, but otherwise all she can do is ST heal or self heal to tank the incoming hits.
+
+Alice has no offensive presence here, but she can apply PAR and HVY with Tripwire, or just HVY with Shanghai Dolls. It can be useful to create opportunities for physical attackers. Otherwise, she's just a good dodge tank.
+
+Nitori can hit for weakness with Extending Arm, offering a physical NTR attack that features a big cooldown. Can be useful to rush the boss right before/after Psychexplosion.
+
+Aya provides quick switching and SPD buffs + initiative, which makes her very important for rushing damage into the boss. That's it, but it's a very important role!
+
+Patchouli can hit for weakness with Agni Shine, Ginger Gust and Satellite Himawari. Out of those, Agni Shine will deal the most damage, but if TRR is applied, Ginger Gust offers a higher multiplier as there is less MND to pierce. She will need swapping, but can pack quite a punch.
+
+Cirno offers SPD debuffs, and that's it. Very important to increase initiative, but don't expect any actual damage. She can also apply PAR, but there's no one to take advantage of that.
+
+Keine has ST buffing, and nothing else other than some solid defenses. Great for switching characters while applying buffs to them, but for raw switching there are faster options out there.
+
+Yukari can deal massive damage with Hyperactive Object, and it would feel like a waste, but she can apply PAR and SPD debuffs as well. Like Patchouli, she'll need switching and initiative to work.
+
+Marisa offers no offensive potential, as she hits both resistances of the boss, and has no support to provide.
+
+Koishi is the best dodge tank for the fight, and can provide both SIL and TRR with her All Ancestors attack. She can also provide healing via Selfless Love in a pinch.
+
+Kanako offers nothing offensively, as her spells don't hit for weakness, and target the bigger defensive stat. Defensively, she works as a tank, but she's too slow compared to our other, better tanks and dodge tanks.
+
+Suwako sadly misses out on her NTR nuke below level 22, so her offensive capabilities will require applying HVY. She can passively increase all damage dealt via race skill, so she at least has that going for her. She can also apply defensive debuffs with her spells, so that's another source of support.
+
+Remilia can only really provide PHY damage, and offers no support. If HVY is applied, she can help deal some damage, but otherwise has nothing of worth.
+
+With all this in mind, our strategy is to manage the occult effects while giving ample opportunity for our heavy hitters to deal damage - namely, Patchouli, Yukari and Suwako. Applying SPD debuffs, HVY, TRR and SIL are all good ways to reduce the incoming damage, improve initiative and increase our own damage, so that's the main objective.
+
+We need to make sure we navigate around Encroaching Nightmare properly, keeping fodder or an appropriate tank in that slot. Then, by 33% HP we need to make sure SIL is applied to reduce incoming Psychexplosion damage, and find some way to survive it. The fight is really all about maximizing damage while navigating the occult buffs in fodder characters.
+
 > Lunatic +1 (Hardship) notes
 > Lunatic +2 (Despair) notes
 > Lunatic +3 (Nightmare) notes
