@@ -636,6 +636,8 @@ Total subequip drop rolls:
 - 018 Steel Shield (68%)
   - 8x @ 0.100
   - 11x @ 0.028
+- 019 Lorica Segmentata (14%)
+  - 1x @ 0.144
 - 021 Treasure-Bound Manuscript (66%)
   - 9x @ 0.115
 - 022 Principia First Edition (15%)
@@ -692,8 +694,9 @@ Total subequip drop rolls:
 - 066 Forgetting Dayflowers (89%, 64%)
   - 11x @ 0.144
   - 6x @ 0.086
-- 067 Spire-Illuminating Lantern (44%)
+- 067 Spire-Illuminating Lantern (64%)
   - 9x @ 0.064
+  - 1x @ 0.360
 - 068 CatClaw (44%)
   - 8x @ 0.018
   - 6x @ 0.072
@@ -715,6 +718,8 @@ Total subequip drop rolls:
   - 9x @ 0.002
 - 086 Sword, Sorcery & Smokepowder Barrel (3%)
   - 11x @ 0.003
+- 088 Double-Barreled Boomstick (3%)
+  - 1x @ 0.036
 - 091 Blood-Soaked Scoria (3%)
   - 16x @ 0.002
 - 095 Unusual Box (1%)
@@ -729,6 +734,8 @@ Total material drop rolls:
   - 8x @ 0.086
   - 12x @ 0.115
   - 12x @ 0.172
+- 011 Sunstone (57%)
+  - 1x @ 0.576
 - 014 Moonstone (85%, 45%)
   - 1x @ 0.360
   - 1x @ 0.432
@@ -777,3 +784,7 @@ Total material drop rolls:
 - 062 Occultic Cube (91%, 69%)
   - 12x @ 0.115
   - 6x @ 0.158
+
+Total special drop rolls:
+- Lockbox Key (43%)
+  - 1x @ 0.432
