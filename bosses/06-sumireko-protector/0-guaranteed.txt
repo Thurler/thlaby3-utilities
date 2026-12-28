@@ -280,13 +280,14 @@ Specials:
 - Single-Minded Studier's Set x1
   - 12 Regular Enemies Archive
 
-Achievements (8):
+Achievements (9):
 - 001 Start
 - 002 Defeat Ran
 - 014 12 allies
 - 035 30 types of sub
 - 073 10 copies
 - 078 30 treasures
+- 080 5 locked treasures
 - 089 8 mapping bonuses
 - 091 1 boss refight Hard/Lunatic
 [89/300-2000 battles]
