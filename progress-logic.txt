@@ -772,7 +772,7 @@ New Infinites (Sub):
 - 117 Stellar Twister [Symbol of Light and Wind 4.6%]
 
 New Infinites (Mat):
-- 002 Tamahane Ingot [Topaz Elemental 10%]
+- 002 Tamahagane Ingot [Topaz Elemental 10%]
 - 015 Blue Moonstone [Oni Ginkgo Sage 10.8%]
 - 019 Cold Sapphire [Maneater Carp 8.6%]
 - 021 Wind Topaz [Topaz Elemental 11.5%]
@@ -974,7 +974,7 @@ Improved Infinites (Sub):
 - 081 Mist Piercer [Sumireko Protector 3.6% -> 21.6%]
 
 Improved Infinites (Mat):
-- 002 Tamahane Ingot [Oni Ginkgo Blossom 10% -> 12.9%]
+- 002 Tamahagane Ingot [Oni Ginkgo Blossom 10% -> 12.9%]
 - 011 Sunstone [Anguish Squad 79.2% -> 86.4%]
 - 012 Star Sunstone [Anguish Squad 11.5% -> 17.2%]
 - 021 Wind Topaz [Spring Breeze Kedama 11.5% -> 12.9%]
@@ -1080,7 +1080,7 @@ Improved Infinites (Mat):
 - 043 Green Dream [Terror-Gluttonizing Tree 5.7% -> 9%]
 - 058 Great Nightmare Weapon [Soldier of the Sorrowful Dream 2.8% -> 4.3%]
 (Requires shortcut miniboss)
-- 002 Tamahane Ingot [Frost Golem 12.9% -> 17.2%]
+- 002 Tamahagane Ingot [Frost Golem 12.9% -> 17.2%]
 - 015 Blue Moonstone [Ruby Blaze Golem 16.2% -> 25.2%]
 - 019 Cold Sapphire [Sapphire Elemental 11.5% -> 12.9%]
 
@@ -1172,7 +1172,7 @@ Improved Infinites (Sub):
 - 037 Dragon's Breath [Ruby Elemental 11.5% -> 15.8%]
 
 Improved Infinites (Mat):
-- 002 Tamahane Ingot [Lava Child 12.9% -> 14.4%]
+- 002 Tamahagane Ingot [Lava Child 12.9% -> 14.4%]
 - 006 Amalgam Flask [Scarlet Fairy 17.2% -> 19.4%]
 - 007 Element Flask [Scarlet Fairy 11.5% -> 14.4%]
 - 012 Star Sunstone [Battlefield Band 28.8% -> 50.4%]
@@ -1185,7 +1185,7 @@ Improved Infinites (Mat):
 (no longer requires Reimu shortcut miniboss)
 - 058 Great Nightmare Weapon [Nightmare Premonition 4.3% -> 5%]
 (Requires Kogasa shortcut miniboss)
-- 002 Tamahane Ingot [Frost Golem 14.4% -> 17.2%]
+- 002 Tamahagane Ingot [Frost Golem 14.4% -> 17.2%]
 - 003 Damascus Steel Ingot [Sapphire Elemental 8.6% -> 12.9%]
 (Requires shortcut miniboss)
 - 015 Blue Moonstone [Untouchable Holystone 28.8% -> 46.8%]
@@ -1289,7 +1289,7 @@ Improved Infinites (Mat):
 - 058 Great Nightmare Weapon [Nightmare Manifest 5% -> 5.7%]
 - 071 Determination Polycrystal [Prison Team 54% -> 63%]
 (no longer requires Kogasa shortcut miniboss)
-- 002 Tamahane Ingot [Frost Golem 14.4% -> 17.2%]
+- 002 Tamahagane Ingot [Frost Golem 14.4% -> 17.2%]
 (Requires Kogasa shortcut miniboss)
 - 003 Damascus Steel Ingot [Sapphire Elemental 10.8% -> 12.9%]
 (Requires Kasen shortcut miniboss)
@@ -1609,7 +1609,7 @@ Subequips:
 - 113 Double-Edged Spatha x1 [Archive-SotF-All]
 
 Materials:
-- 002 Tamahane Ingot x5 [Chest x5]
+- 002 Tamahagane Ingot x5 [Chest x5]
 - 004 Titan Steel Ingot x1 [Kogasa 18%]
 - 012 Star Sunstone x2 [Chest, Chest]
 - 015 Blue Moonstone x1 [Chest]
