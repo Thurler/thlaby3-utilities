@@ -31,14 +31,60 @@ Races: Human / Flier / Phantasmagoria
 
 > Lunatic notes
 
+Marisa is weakest to CLD (70), DRK (70) and NTR (80). She has no resistance to PSN, PAR, TRR, SIL or DTH, with a mild SHK resist (20) and a big HVY one (80). All debuff resists are alright (40). The gimmick of the fight surrounds ailment application, so we'll focus on characters than can do that while damaging her in a meaningful way. Let's analyze the main role for each character in this fight:
+
+Renko can inflict ailments reliably with Encroaching Nightmare and Evil-Sealing Circle. She could also spec into damage dealing with Supercompressed Ice Spray, though she needs 400 effective ATK to start dealing damage with it. Hear beacon spells are your best source of buffs, and Eager Support can still provide initiative, making Renko indispensable in this fight.
+
+Maribel can take her Third Layer Disorderly Barrier upgrade to inflict TRR. This can also deal good damage if TRR sticks, as it will halve Marisa's MND. Hazy Barrier Defense is mandatory to survive Final Master Spark, and Novice Handmade Barrier can provide healing and a damage boost. Because of this, she is also indispensable in the fight.
+
+Meiling can hit Marisa's NTR weakness with Mountain Breaking Cannon, and benefits from PAR Slay, as ailments will be present as part of the gimmick, and any damage augment is very welcome, considering the limited options we have. Taking the Qigong skills will also buff her stats as the fight goes on, increasing her survivability and damage output, though it might be better to bring her self heals instead?
+
+Koishi can inflict ailments with Ancestors Standing, though with the high delay she might be better off prioritizing switches. She's the best mind tank you have, so she has the best shot at surviving Final Master Spark.
+
+Doremy has access to the race skill that increases damage dealt, and can deal weakness damage that scales based on the ailments present, amplifying potency as well, which goes along great with the fight's gimmick. Her absurd HP and good EVA make her a good dodge tank, though less reliable than Koishi thanks to the lack of MND. She is also a candidate for surviving Final Master Spark, as her insane HP coupled with some affinity items can reduce incoming damage considerably.
+
+Junko isn't the best at playing offensively, hitting for CLD weakness with a MND-targetting spell, but her purification stacks and passives, along with her high MND, make her the best MND tank for the fight. Final Master Spark pierces a lot of MND though, so it would be unlikely for her to be the most proficient survivor for that.
+
+Hecatia can hit Marisa's CLD weakness, but can't really provide any ailment support and her tanking capabilities, although atunned for this fight thanks to her high MYS affinity and high HP, doesn't feel like the ideal pick, considering the other elites available.
+
+With all this in mind, our main strategy is to pile up ailments onto Marisa, so that Doremy can inflict severe damage onto her, rushing through the fight and then preparing for the Final Master Spark. Her pattern is easy to manipulate, with the 13th turn being the only dangerous one with a guaranteed Earthlight Ray. Dodging her scripted attacks isn't too hard as you get a turn of Focus to prepare, too.
+
+What you will need to cope with is to have a character lose all MP for Magic Missile, unless you can trigger her 75% threshold before her 4th turn. For Final Master Spark, we stack Maribel's defensive buff with the Defend command, as well as WRY. This should help Doremy survive, specially with the extra MYS affinity gained through the sub equips.
+
+Because of our very limited options, for now I had to resort to library levels at level 23 to clear the fight. The hardest part is surviving Final Master Spark, as Doremy requires a lot of HP investment to have enough to survive at the end.
+
+We can use one of our dream amber keys to bring one extra character: Nitori, Cirno, Alice, Aya or Rumia. We can also choose some strong equipment, instead: tier 4 single stat item set, tier 2 affinity item set, or two different sets of midgame equips. While tempting to get the +80 MYS or +48% items, a character will prove much more worth it.
+
+Cirno gets to hit Marisa on CLD weakness while severely debuffing her SPD, which will provide an enormous advantage in the fight. The damage is actually quite good too, with the POW upgrade. Not only that, she can die to trigger Petal-Scattering Blizzard, further slowing Marisa while doing big damage. Her solo team 9 skill also gives a sizable stat boost. Overall she's our biggest upgrade out of the available characters.
+
+Nitori can hit Marisa in both CLD and NTR weaknesses with the better offensive stat, but provides no ailment or debuff support. While her numbers are good, specially with her CLD damage increasing passive, she might have trouble surviving any stray hits. You could gear her towards an EVA build and hope for dodges, which paired with Thrilling Quench gives her a big damage boost.
+
+Alice can help inflict ailments while surviving and dodging hits, but if that's all she's there for, Koishi accomplishes the same task with much better results. SIL/TRR is a much better combo than PAR/HVY for Marisa, even though HVY's SPD reduction would be beneficial.
+
+Rumia can hit Marisa on her DRK weakness, with a MND-ignoring Dark Side of the Moon or a Night Bird that hits harder when TRR is in place. She gets access to both the element and race damage boosts, so just by being there she increases your party's damage output by 44%. She also gets the solo team 9 skill, boosting her stats further. Unlike Cirno, she can actually take some hits, but the lack of ailment and debuff capabilities means Rumia falls a bit short of her icy companion in team composition. Easily the second best pick, however.
+
+Aya provides her usual kit of SPD buffs and initiative, not really bringing in anything offensive or disruptive. She can be an alternative to Cirno in terms of initiative, but Cirno's usefulness in damage-dealing makes her outshine Aya in this scenario. Would be nice if we could have both!
+
+Subscenarios where we use these characters have not been explored yet.
+
 > Lunatic +1 (Hardship) notes
 > Lunatic +2 (Despair) notes
 > Lunatic +3 (Nightmare) notes
 
 --- Inventory ------------------------
 
+Subscenarios:
+- (a) Use amber key on Nitori
+- (b) Use amber key on Cirno
+- (c) Use amber key on Alice
+- (d) Use amber key on Aya, despite unreliable drops
+- (e) Use amber key on Rumia, despite unreliable drops
+
 Characters:
 - Renko / Maribel / Meiling / Doremy / Koishi / Junko / Hecatia
+
+Dream Souls:
+- Nitori / Cirno / Alice / Aya / Rumia [Unreliable]
 
 Renko spells:
 - Encroaching Nightmare (HP/ATK/MAG +10)
@@ -54,22 +100,36 @@ Renko spells:
 [0/6 Hexaflame]
 [0/5 Sakura Petalgale]
 
-Main equips (must have been done before reset):
-- 2 of Meiling, ??? can reach level 1
+Main equips:
+- 3 of Meiling, Nitori, Aya, Doremy, Hecatia can reach level 1
   - Sunstone x1
   - Bronze Ingot x1
-- 1 of Renko, Maribel, Koishi, ??? can reach level 1
+- 2 of Renko, Maribel, Alice, Koishi, Junko, Rumia can reach level 1
   - Sunstone x1
   - Amalgam Flask x1
 - Cirno can reach level 1
   - Sunstone x1
   - Dream Bamboo Grass Dew x1
+- 3 of Maribel, Alice, Koishi, Rumia can reach level 2
+  - Sunstone x2
+  - Element Flask x1
+  - Character-specific x1
+    - Maribel: Nightmare Incisor
+    - Alice: Strange Metal Fragment
+    - Koishi: Dark Onyx
+    - Rumia: Youkai's Geta [81% drop]
+
+Awakenings:
+- 059 Form of Wind x3
+  - Anguish 2F Half Archive x3 [Requires Keine]
+- 063 Form of Mysticism x1
+  - Anguish 1F Half Archive [Requires Keine]
 
 Sub equips:
 - 001 Taikan's Pine Sugar x1
   - Oblivion 1F Chest
 - 002 Mmm, So Tasty! Well-Done Steak x1
-  - Dream Path 1F Chest
+  - Dream Path 1F Chest [Rumia needs x1]
 - 005 Faerie Walnut x2
   - Oblivion 2F Chest
   - Dream Path 2F Chest
@@ -95,10 +155,10 @@ Sub equips:
   - Oblivion 1F Chest
   - Oblivion 1F Full Archive
 - 021 Treasure-Bound Manuscript x2
-  - Oblivion 1F Chest
+  - Oblivion 1F Chest [Patchouli needs x1]
   - Drops (96%)
 - 022 Principia First Edition x1
-  - Dream Path 2F Chest
+  - Dream Path 2F Chest [Patchouli needs x1]
 - 023 Symbol of Faith x3
   - Dream Path 1F Full Archive
   - Anguish 2F Chest x2
@@ -119,10 +179,10 @@ Sub equips:
 - 035 Bright Powder x1
   - Dream Path 1F Chest
 - 039 Frozen Frog x3
-  - Oblivion 1F Chest x2
+  - Oblivion 1F Chest x2 [Cirno needs x2]
   - Drops (96%)
 - 040 Flowing Dress x1
-  - Anguish 2F Chest
+  - Anguish 2F Chest [Nitori needs x1]
 - 041 Safety Goggles x1
   - Anguish 1F Chest
 - 042 Flying Machine x1
@@ -137,7 +197,7 @@ Sub equips:
   - Dream Path 2F Chest
   - Anguish 2F Chest
 - 049 Ominous Gemstone x3
-  - Oblivion 1F Chest
+  - Oblivion 1F Chest [Rumia needs x1]
   - Oblivion 2F Chest
   - Oblivion 3F Chest
 - 054 Illegally Modified Stun Gun x1
@@ -199,10 +259,15 @@ Sub equips:
   - Dream Path 1F Chest
 - 080 Cloak of the Bat x1
   - Dream Path 2F Chest
-- 081 Mist Piercer x1
+- 081 Mist Piercer x2
   - Anguish 1F Chest
+  - Anguish 1F Full Archive [Requires Keine]
 - 083 Broken Lead Heart x1
   - Anguish 2F Chest
+- 120 Juicy Queenbeet x1
+  - 1 Lunatic Boss Reward [Requires Keine]
+- 121 Ouroboros Loop x1
+  - 3 Lunatic Bosses Reward [Requires Keine]
 
 Materials:
 - 001 Bronze Ingot x3
@@ -239,7 +304,7 @@ Materials:
   - Drops (99.6%)
   - Drops (97%)
 - 019 Cold Sapphire x4
-  - Oblivion 1F Chest x4
+  - Oblivion 1F Chest x4 [Cirno needs x2]
 - 023 Nature's Green Beryl x3
   - Oblivion 1F Chest x2
   - Drops (97%)
@@ -249,20 +314,22 @@ Materials:
   - Drops (99.94%)
   - Drops (99.5%)
   - Drops (97%)
+- 030 Lightless Black Onyx x3
+  - Despair 1F Half Archive x3 [Requires Keine]
 - 033 Old Coin Purse x3
   - Oblivion 1F Chest x2
   - Drops (95%)
 - 039 Dream Bamboo Grass Dew x1
   - Drops (97%)
 - 041 Tanned Beast Leather x4
-  - Oblivion 1F Chest x2
+  - Oblivion 1F Chest x2 [Alice needs x1]
   - Drops (99.4%)
   - Drops (96%)
 - 045 Tough Shell x3
-  - Oblivion 2F Chest x2
+  - Oblivion 2F Chest x2 [Alice needs x1]
   - Drops (95%)
 - 049 Strange Metal Fragment x3
-  - Dream Path 2F Chest x3
+  - Dream Path 2F Chest x3 [Alice needs x1]
 - 057 Nightmare Incisor x6
   - Oblivion 2F Chest x2
   - Drops (99.97%)
@@ -275,7 +342,7 @@ Materials:
   - Dream Path 1F Chest x2
 
 Specials:
-- Lockbox Key x7
+- Lockbox Key x9
   - Oblivion 1F Chest
   - Oblivion 2F Chest
   - Oblivion 3F Chest
@@ -283,10 +350,13 @@ Specials:
   - Dream Path 2F Chest
   - Anguish 1F Chest
   - Anguish 2F Chest
+  - 24 Regular Enemies Archive x2 [Requires Aya]
 - Dream Soul of the Paradise-Yearning x1
-  - Ray of Hope Chest
-- Dream Amber Key x1
+  - Despair 1F Chest [Meiling needs x1]
+- Dream Amber Key x3
   - 10 Achievements Reward
+  - 2 Lunatic Bosses Reward
+  - 4 Lunatic Bosses Reward
 - Dream of Vitality x1
   - Oblivion 1F Chest
 - Dream of Sorcery x1
@@ -316,8 +386,9 @@ Specials:
   - Oblivion 1F Chest
   - Oblivion 3F Chest
   - Anguish 1F Chest
-- Phantasmagoria Pouch x1
+- Phantasmagoria Pouch x2
   - Oblivion 2F Chest
+  - 5 Lunatic Bosses Reward
 - Single-Minded Studier's Set x1
   - 12 Regular Enemies Archive
 
@@ -640,6 +711,45 @@ Stat equipment bonus max (Aggressive upgrades):
   - Coveted Ice Sword x1
   - Whirlwind Mixer Blade x1
 
+--- Character Options ------------------------
+
+- Nitori [Unlocks main upgrades and craft] [---OK---]
+  - Suffering Soul [Needs 1-A]
+  - Flowing Dress x1 [OK]
+
+- Patchouli [Unlocks main gacha] [---NO---]
+  - Suffering Soul [Needs 1-A]
+  - Treasure-Bound Manuscript x1 [OK]
+  - Principia First Edition x1 [OK]
+  - Determination Polycrystal x1 [NO]
+
+- Cirno [Unlocks treasure shop] [---OK---]
+  - Suffering Soul [Needs 1-A]
+  - Cold Sapphire x2 [OK]
+  - Frozen Frog x2 [OK]
+
+- Rumia [Unlocks gathering w/ team 9] [---OK?---]
+  - Suffering Soul [Needs 1-A]
+  - Sage-Wrapped Beast Meat x1 [2 Herbs, 5 Meat, 2 Salt (21 -> 31)]
+  - Mmm, So Tasty! Well-Done Steak x1 [OK]
+  - Ominous Gemstone x1 [OK]
+
+- Alice [Unlocks sub upgrades and clone] [---OK---]
+  - Fragile Soul [Needs 1-B]
+  - Tanned Beast Leather x1 [OK]
+  - Tough Shell x1 [OK]
+  - Strange Metal Fragment x1 [OK]
+
+- Aya [Unlocks bestiary rewards] [---OK?---]
+  - Fragile Soul [Needs 1-B]
+  - Fool's Petal x1 [74% drop]
+  - Large Feather x1 [78% drop]
+
+- Keine [Unlocks mapping rewards and lunatic rewards] [---NO---]
+  - Fragile Soul [Needs 1-B]
+  - Despondent Peat x1 [NO]
+  - Tamahagane Ingot x1 [NO]
+
 --- Encounters and Drops ------------------------
 
 Guaranteed enemy encounters:
@@ -735,31 +845,39 @@ Expected enemy encounters for one tile / all encounters:
 Expected new EXP: 1756.0174843875902 ~ 1756
 Expected new Sen: 2232.0659981869453 ~ 2232
 
-Renko / Maribel / Meiling / Doremy / Koishi / Junko / Hecatia
-
 Total expected EXP: 4610 + (804 + 500 + 349 + 1042 + 1756) * 1.01 = 9105
-  - Lv24: Renko
-  - Lv23: Maribel, Koishi
+  - Lv24: Renko | Nitori, Cirno, Rumia
+  - Lv23: Maribel, Koishi | Alice
   - Lv22: Meiling
-  - Lv21: Doremy
+  - Lv21: Doremy | Aya
   - Lv20: Junko, Hecatia
 Total expected Sen: 8466 + 845 + 900 + 349 + 1175 + 2232 = 13967
   (Lunatic)
-  - 23 caps: Renko
-  - 20 caps: Maribel
+  - 24 caps: --- | Cirno
+  - 23 caps: Renko | Rumia
+  - 22 caps: --- | Nitori
+  - 20 caps: Maribel | Alice
   - 19 caps: Meiling, Koishi
+  - 16 caps: --- | Aya
   - 15 caps: Doremy, Junko
   - 14 caps: Hecatia
   (Hard)
-  - 17 caps: Renko
+  - 17 caps: Renko | Cirno, Rumia
+  - 16 caps: --- | Nitori
+  - 15 caps: --- | Alice
   - 14 caps: Maribel, Meiling, Koishi
+  - 12 caps: --- | Aya
   - 11 caps: Doremy, Junko
   - 10 caps: Hecatia
   (Normal)
-  - Lv99: Renko
+  - Lv100: --- | Cirno
+  - Lv99: Renko | Rumia
+  - Lv97: --- | Nitori
+  - Lv93: --- | Alice
   - Lv92: Maribel
   - Lv91: Koishi
   - Lv90: Meiling
+  - Lv82: --- | Aya
   - Lv80: Doremy
   - Lv79: Junko
   - Lv77: Hecatia
