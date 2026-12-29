@@ -51,6 +51,10 @@ With all this in mind, our main strategy is to pile up ailments onto Marisa, so 
 
 What you will need to cope with is to have a character lose all MP for Magic Missile, unless you can trigger her 75% threshold before her 4th turn. For Final Master Spark, we stack Maribel's defensive buff with the Defend command, as well as WRY. This should help Doremy survive, specially with the extra MYS affinity gained through the sub equips.
 
+Her effective MAG at the time of casting is 308 (accounting for WRY), so the offensive factor is 924. Subtract half your character's MND, then multiply by 6 and divide by the affinity to get your expected damage. At 800 MND and 300 affinity, that's still 1048 damage. At 300 MND and 200 affinity, that's 2322 damage.
+
+If we factor in Maribel's 20% damage reduction, the 15% reduction from Defend, along with a 60% MND buff and the 15% MND increase from Defend: 800 MND becomes 1472, making for 256 damage at 300 affinity; 300 MND becomes 552, so 1322 damage at 200 affinity. These two scenarios try to match what it would be like for Koishi and Doremy to survive, respectively.
+
 Because of our very limited options, for now I had to resort to library levels at level 23 to clear the fight. The hardest part is surviving Final Master Spark, as Doremy requires a lot of HP investment to have enough to survive at the end.
 
 We can use one of our dream amber keys to bring one extra character: Nitori, Cirno, Alice, Aya or Rumia. We can also choose some strong equipment, instead: tier 4 single stat item set, tier 2 affinity item set, or two different sets of midgame equips. While tempting to get the +80 MYS or +48% items, a character will prove much more worth it.
