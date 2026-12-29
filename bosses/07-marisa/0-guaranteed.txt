@@ -47,13 +47,17 @@ Junko isn't the best at playing offensively, hitting for CLD weakness with a MND
 
 Hecatia can hit Marisa's CLD weakness, but can't really provide any ailment support and her tanking capabilities, although atunned for this fight thanks to her high MYS affinity and high HP, doesn't feel like the ideal pick, considering the other elites available.
 
-With all this in mind, our main strategy is to pile up ailments onto Marisa, so that Doremy can inflict severe damage onto her, rushing through the fight and then preparing for the Final Master Spark. Her pattern is easy to manipulate, with the 13th turn being the only dangerous one with a guaranteed Earthlight Ray. Dodging her scripted attacks isn't too hard as you get a turn of Focus to prepare, too.
+With all this in mind, our main strategy is to pile up ailments onto Marisa, so that Doremy can inflict severe damage onto her, rushing through the fight and then preparing for the Final Master Spark. Her pattern would be easy to manipulate, if not for her really good SPD. The 13th turn should be the only dangerous one with a guaranteed Earthlight Ray, if you can time your attacks well. The good news is that with TRR, dodging the attacks you weren't prepared for is not as hard.
 
 What you will need to cope with is to have a character lose all MP for Magic Missile, unless you can trigger her 75% threshold before her 4th turn. For Final Master Spark, we stack Maribel's defensive buff with the Defend command, as well as WRY. This should help Doremy survive, specially with the extra MYS affinity gained through the sub equips.
 
 Her effective MAG at the time of casting is 308 (accounting for WRY), so the offensive factor is 924. Subtract half your character's MND, then multiply by 6 and divide by the affinity to get your expected damage. At 800 MND and 300 affinity, that's still 1048 damage. At 300 MND and 200 affinity, that's 2322 damage.
 
-If we factor in Maribel's 20% damage reduction, the 15% reduction from Defend, along with a 60% MND buff and the 15% MND increase from Defend: 800 MND becomes 1472, making for 256 damage at 300 affinity; 300 MND becomes 552, so 1322 damage at 200 affinity. These two scenarios try to match what it would be like for Koishi and Doremy to survive, respectively.
+If we factor in Maribel's 20% damage reduction, the 15% reduction from Defend, along with a 60% MND buff and the 15% MND increase from Defend: 800 MND becomes 1472, making for 383 damage at 200 affinity; 300 MND becomes 552, so 1322 damage at 200 affinity. These two scenarios try to match what it would be like for Koishi and Doremy to survive, respectively.
+
+Another option that is available, but requires exceptional timing, is to time her MAG debuff on turn modulo 7 with the KO, so that the debuff carries on to the Final Master Spark. Because debuffs and permanent debuffs stack additively, you can transform the -60% into -80% (she takes at least 2 turns to attack), reducing the effective offensive factor to 459. In the same scenarios, 800 MND takes 0 damage, and 300 takes 373. These are guaranteed to survive, though they require exceptional timing.
+
+Realistically, you'll end up with about 7% debuff, which puts the offensive factor at 759. Repeating the scenarios, 800 MND ends up with 46 damage, 300 with 985. The high MND scenario is much more attractive, almost negating the damage taken, thanks to Marisa's much lower MAG.
 
 Because of our very limited options, for now I had to resort to library levels at level 23 to clear the fight. The hardest part is surviving Final Master Spark, as Doremy requires a lot of HP investment to have enough to survive at the end.
 
