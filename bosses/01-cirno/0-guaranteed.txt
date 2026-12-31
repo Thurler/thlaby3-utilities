@@ -78,8 +78,8 @@ Sub equips:
   - Oblivion 1F Chest x2
 - 054 Illegally Modified Stun Gun x1
   - Oblivion 1F Chest
-- 061 Liko Flower Hair Ornament x1
-  - Oblivion 1F Chest
+- 061 Liko Flower Hair Ornament x2
+  - Oblivion 1F Chest x2
 
 Materials:
 - 019 Cold Sapphire x4

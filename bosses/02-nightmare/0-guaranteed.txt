@@ -103,8 +103,8 @@ Sub equips:
   - Oblivion 1F Chest
 - 058 Songstress' Apron x1
   - Oblivion 1F Chest
-- 061 Liko Flower Hair Ornament x1
-  - Oblivion 1F Chest
+- 061 Liko Flower Hair Ornament x2
+  - Oblivion 1F Chest x2
 - 064 Shabby Katashiro x2
   - Oblivion 1F Chest x2
 

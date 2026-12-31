@@ -13,7 +13,7 @@
 > Pre-Alice
 
 (Frozen Frog x1) (95, 37)
-(Liko Flower Hair Ornament x1) (104, 43)
+(Liko Flower Hair Ornament x2) (104, 43)
 (Cold Sapphire x2) (110, 53)
 (Cold Sapphire x2) (89, 56)
 (Heavy Leather Armor x1) (109, 59)
