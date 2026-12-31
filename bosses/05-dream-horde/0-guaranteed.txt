@@ -405,6 +405,7 @@ Guaranteed enemy encounters:
 
 Guaranteed sen sources:
 - Dream Path 1F Half Archive (528)
+- Dream Path 1F Chest (880)
 
 Expected enemy encounters for one tile / all encounters:
 - Nightmare Chrysalis (8 exp, 7 sen) (1)
@@ -433,25 +434,25 @@ Total expected EXP: 1601 + (541 + 54 + 422) * 1.01 = 2628
   - Lv15: Renko, Alice, Nitori, Cirno
   - Lv14: All others
   - Lv13: Aya, Yukari, Remilia
-Total expected Sen: 3566 + 473 + 46 + 528 + 634 = 5247
+Total expected Sen: 3686 + 473 + 46 + 528 + 880 + 634 = 6247
   (Lunatic / Hard)
-  - 13 caps: Cirno
-  - 12 caps: Renko, Nitori
-  - 11 caps: Alice
-  - 10 caps: All others
-  - 9 caps: Patchouli, Marisa
-  - 8 caps: Aya, Yukari, Remilia
+  - 15 caps: Renko, Cirno
+  - 14 caps: Nitori
+  - 13 caps: Maribel, Alice
+  - 12 caps: All others
+  - 11 caps: Patchouli, Marisa
+  - 10 caps: Aya
+  - 9 caps: Yukari, Remilia
   (Normal)
-  - Lv65: Renko, Cirno
-  - Lv62: Nitori
-  - Lv60: Alice
-  - Lv59: Maribel, Keine
-  - Lv58: Reimu, Meiling, Koishi
-  - Lv55: Patchouli
-  - Lv54: Marisa
-  - Lv53: Aya
-  - Lv51: Remilia
-  - Lv50: Yukari
+  - Lv70: Cirno
+  - Lv69: Renko
+  - Lv67: Nitori
+  - Lv64: Maribel, Alice, Keine
+  - Lv63: Reimu, Koishi
+  - Lv62: Meiling, Koishi
+  - Lv59: Patchouli, Marisa
+  - Lv57: Aya
+  - Lv55: Yukari, Remilia
 
 Total subequip drop rolls:
 - 001 Taikan's Pine Sugar (51%)

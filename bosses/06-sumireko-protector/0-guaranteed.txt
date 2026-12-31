@@ -573,38 +573,41 @@ Total expected EXP: 2628 + (709 + 1254) * 1.01 = 4610
   - Lv18: All others
   - Lv17: Meiling, Patchouli, Marisa, Suwako
   - Lv16: Aya, Yukari, Kanako, Remilia
-Total expected Sen: 5247 + 848 + 660 + 1711 = 8466
+Total expected Sen: 6247 + 848 + 660 + 1711 = 9466
   (Lunatic)
-  - 26 caps: Cirno
-  - 25 caps: Renko
-  - 24 caps: Nitori
-  - 22 caps: Alice
-  - 21 caps: All others
-  - 19 caps: Suwako
-  - 18 caps: Patchouli, Marisa
-  - 17 caps: Aya, Kanako
-  - 15 caps: Yukari, Remilia
+  - 29 caps: Cirno
+  - 28 caps: Renko
+  - 27 caps: Nitori
+  - 24 caps: Maribel, Alice, Keine
+  - 23 caps: Reimu, Meiling, Koishi
+  - 22 caps: Suwako
+  - 21 caps: Patchouli
+  - 20 caps: Marisa
+  - 19 caps: Aya, Kanako
+  - 18 caps: Remilia
+  - 17 caps: Yukari
   (Hard)
-  - 16 caps: Cirno
-  - 15 caps: Renko
-  - 14 caps: Nitori
-  - 13 caps: All others
-  - 12 caps: Meiling, Suwako
-  - 11 caps: Patchouli, Marisa
-  - 10 caps: Aya, Kanako, Remilia
-  - 9 caps: Yukari
+  - 17 caps: Renko, Cirno
+  - 16 caps: Nitori
+  - 15 caps: Maribel, Alice
+  - 14 caps: All others
+  - 13 caps: Patchouli, Suwako
+  - 12 caps: Aya, Marisa
+  - 11 caps: Kanako, Remilia
+  - 10 caps: Yukari
   (Normal)
-  - Lv80: Cirno
-  - Lv79: Renko
-  - Lv77: Nitori
-  - Lv74: Alice
-  - Lv73: Maribel, Keine
-  - Lv72: Reimu, Meiling, Koishi
-  - Lv70: Suwako
-  - Lv68: Patchouli, Marisa
-  - Lv66: Aya, Kanako
-  - Lv64: Remilia
-  - Lv63: Yukari
+  - Lv84: Cirno
+  - Lv83: Renko
+  - Lv81: Nitori
+  - Lv78: Alice
+  - Lv77: Maribel, Keine
+  - Lv76: Reimu, Meiling, Koishi
+  - Lv74: Suwako
+  - Lv72: Patchouli, Marisa
+  - Lv70: Aya
+  - Lv69: Kanako
+  - Lv68: Remilia
+  - Lv67: Yukari
 
 Total subequip drop rolls:
 - 001 Taikan's Pine Sugar (51%)

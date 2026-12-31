@@ -259,6 +259,9 @@ Expected encounters: 17.1875
 Guaranteed enemy encounters:
 - Nightmare Avatar (100 exp, 180 sen) (1)
 
+Guaranteed sen sources:
+- Oblivion 2F Chest (120)
+
 Expected enemy encounters for one tile / all encounters:
 - Seed of Forgetfulness (2 exp, 4 sen) (0)
   0.028493993231810507 / 0.48974050867174307
@@ -291,27 +294,28 @@ Expected new Sen: 546.4532168728865 ~ 546
 Total expected EXP: 181 + 100 + 327 = 608
   - Lv9: Renko, Nitori, Cirno
   - Lv8: All others
-Total expected Sen: 333 + 180 + 546 = 1059
+Total expected Sen: 333 + 180 + 546 + 120 = 1179
   (Lunatic)
-  - 22 caps: Cirno
-  - 20 caps: Renko
-  - 19 caps: Nitori
-  - 18 caps: Alice
-  - 17 caps: All others
-  - 15 caps: Patchouli
-  - 14 caps: Aya
+  - 24 caps: Cirno
+  - 23 caps: Renko
+  - 22 caps: Nitori
+  - 20 caps: Alice
+  - 19 caps: All others
+  - 17 caps: Patchouli
+  - 16 caps: Aya
   (Hard)
-  - 10 caps: Renko, Cirno
-  - 9 caps: Nitori
-  - 8 caps: All others
-  - 7 caps: Aya, Patchouli
+  - 11 caps: Renko, Cirno
+  - 10 caps: Nitori
+  - 9 caps: All others
+  - 8 caps: Patchouli
+  - 7 caps: Aya
   (Normal)
-  - Lv30: Renko, Cirno
-  - Lv29: Nitori
-  - Lv28: Alice
-  - Lv27: All others
-  - Lv25: Patchouli
-  - Lv24: Aya
+  - Lv32: Renko, Cirno
+  - Lv31: Nitori
+  - Lv29: All others
+  - Lv28: Meiling
+  - Lv27: Patchouli
+  - Lv26: Aya
 
 Total subequip drop rolls:
 - 001 Taikan's Pine Sugar (51%)

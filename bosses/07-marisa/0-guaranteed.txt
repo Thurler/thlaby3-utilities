@@ -860,36 +860,36 @@ Total expected EXP: 4610 + (804 + 500 + 349 + 1042 + 1756) * 1.01 = 9105
   - Lv22: Meiling
   - Lv21: Doremy | Aya
   - Lv20: Junko, Hecatia
-Total expected Sen: 8466 + 845 + 900 + 349 + 1175 + 2232 = 13967
+Total expected Sen: 9466 + 845 + 900 + 349 + 1175 + 2232 = 14967
   (Lunatic)
-  - 24 caps: --- | Cirno
-  - 23 caps: Renko | Rumia
-  - 22 caps: --- | Nitori
-  - 20 caps: Maribel | Alice
-  - 19 caps: Meiling, Koishi
-  - 16 caps: --- | Aya
-  - 15 caps: Doremy, Junko
-  - 14 caps: Hecatia
+  - 26 caps: --- | Cirno
+  - 25 caps: Renko | Rumia
+  - 24 caps: --- | Nitori
+  - 22 caps: --- | Alice
+  - 21 caps: Maribel, Koishi
+  - 20 caps: Meiling
+  - 17 caps: --- | Aya
+  - 16 caps: Doremy, Junko
+  - 15 caps: Hecatia
   (Hard)
-  - 17 caps: Renko | Cirno, Rumia
-  - 16 caps: --- | Nitori
-  - 15 caps: --- | Alice
-  - 14 caps: Maribel, Meiling, Koishi
-  - 12 caps: --- | Aya
-  - 11 caps: Doremy, Junko
-  - 10 caps: Hecatia
+  - 19 caps: --- | Cirno
+  - 18 caps: Renko | Rumia
+  - 17 caps: --- | Nitori
+  - 16 caps: Maribel | Alice
+  - 15 caps: Meiling, Koishi
+  - 12 caps: Doremy, Junko | Aya
+  - 11 caps: Hecatia
   (Normal)
-  - Lv100: --- | Cirno
-  - Lv99: Renko | Rumia
-  - Lv97: --- | Nitori
-  - Lv93: --- | Alice
-  - Lv92: Maribel
-  - Lv91: Koishi
-  - Lv90: Meiling
-  - Lv82: --- | Aya
-  - Lv80: Doremy
-  - Lv79: Junko
-  - Lv77: Hecatia
+  - Lv103: --- | Cirno
+  - Lv102: Renko | Rumia
+  - Lv100: --- | Nitori
+  - Lv96: --- | Alice
+  - Lv95: Maribel
+  - Lv94: Koishi
+  - Lv93: Meiling
+  - Lv85: --- | Aya
+  - Lv82: Doremy, Junko
+  - Lv79: Hecatia
 
 Total subequip drop rolls:
 - 001 Taikan's Pine Sugar (70%)

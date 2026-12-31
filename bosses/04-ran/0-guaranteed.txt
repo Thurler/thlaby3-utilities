@@ -406,30 +406,30 @@ Total expected EXP: 608 + 187 + 806 = 1601
   - Lv13: Renko, Cirno
   - Lv12: All others
   - Lv11: Aya, Patchouli
-Total expected Sen: 1059 + 303 + 728 + 1476 = 3566
+Total expected Sen: 1179 + 303 + 728 + 1476 = 3686
   (Lunatic)
-  - 24 caps: Cirno
-  - 23 caps: Renko
-  - 22 caps: Nitori
-  - 20 caps: All others
-  - 19 caps: Meiling
-  - 17 caps: Patchouli
-  - 16 caps: Aya
+  - 25 caps: Cirno
+  - 24 caps: Renko
+  - 23 caps: Nitori
+  - 21 caps: Maribel, Alice, Keine
+  - 20 caps: Reimu, Meiling, Koishi
+  - 18 caps: Patchouli
+  - 17 caps: Aya
   (Hard)
-  - 15 caps: Renko, Cirno
+  - 16 caps: Cirno
+  - 15 caps: Renko
   - 14 caps: Nitori
-  - 13 caps: Maribel, Alice, Keine
-  - 12 caps: Reimu, Meiling, Koishi
-  - 11 caps: Patchouli
-  - 10 caps: Aya
+  - 13 caps: All others
+  - 11 caps: Aya, Patchouli
   (Normal)
-  - Lv56: Renko, Cirno
+  - Lv57: Cirno
+  - Lv56: Renko
   - Lv54: Nitori
-  - Lv51: Alice
+  - Lv52: Alice
+  - Lv51: Maribel, Keine
   - Lv50: All others
-  - Lv49: Meiling
-  - Lv46: Patchouli
-  - Lv44: Aya
+  - Lv47: Patchouli
+  - Lv45: Aya
 
 Total subequip drop rolls:
 - 001 Taikan's Pine Sugar (51%)
