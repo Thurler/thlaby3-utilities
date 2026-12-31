@@ -346,7 +346,7 @@
 [Locked-2] (Determination Polycrystal x8) (80, 75)
 (Dream Soul of the Suffering x1) (75, 13)
 (Momijihime x1) (97, 19)
-(Phantasmagora Pouch x1) (53, 20)
+(Phantasmagoria Pouch x1) (53, 20)
 (Aldebaran Memory Stone x1) (64, 25)
 (Recovery Izumi x1) (86, 25)
 (Bangle of the Star Realm x1) (97, 27)
@@ -355,7 +355,7 @@
 (Safety Goggles x1) (107, 42)
 (Dream of Energy x1) (75, 44)
 (Environmental Puzzle Hallucination x1) (34, 55)
-(Minette Mage's Silverline x1) (97, 55)
+(Minette Mage's Silvervine x1) (97, 55)
 (Shuten Douji's Armband x1) (116, 55)
 (Ominous Gemstone x1) (53, 63)
 
@@ -481,14 +481,14 @@
 (Impact-Resistant Polymer Liquid x1) (49, 71)
 (Green Dream x1) (82, 71)
 (Star Sunstone x1) (71, 75)
-(Leeunwenhoek Lens x1) (71, 80)
+(Leeuwenhoek Lens x1) (71, 80)
 (Plague Doctor Mask x1) (109, 80)
 (Healing Blossom x1) (46, 84)
 (Extra Atelier Tools x1) (37, 87)
 (Plague Doctor Mask x1) (100, 87)
 (Impact-Resistant Polymer Liquid x1) (88, 94)
 (Summon Giga Disc x1) (78, 108)
-(Tamahane Ingot x5) (54, 117)
+(Tamahagane Ingot x5) (54, 117)
 
 =======================================================================
 ===== Battleground of the Unforgiven - 1F =====
@@ -512,7 +512,7 @@
 (Lockbox Key x1) (72, 83)
 (Extra Atelier Tools x1) (65, 87)
 (Huscarl's Round Shield x1) (48, 89)
-(1200 sen) (75, 91)
+(1200 Sen) (75, 91)
 (Dream Soul of the Unforgiven x1) (63, 100)
 (Star Sunstone x1) (37, 108)
 (Cloak of the Bat x1) (82, 119)
