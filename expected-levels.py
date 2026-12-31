@@ -8,7 +8,7 @@ growths = [
     9.99, 0.80,
 ]
 exp = 9105
-money = 13967
+money = 14967
 library_cap = 27
 
 
@@ -22,7 +22,8 @@ def library_needed(level, growth):
     return int(a + b)
 
 
-for index, growth in enumerate(growths):
+characters = sorted(zip(growths, character_ids), key=lambda pair: pair[0])
+for index, (growth, character_id) in enumerate(characters):
     if index:
         print('---')
 
@@ -34,7 +35,7 @@ for index, growth in enumerate(growths):
             break
         available -= needed
         level += 1
-    print(f'Level: {level} ({character_ids[index]})')
+    print(f'Level: {level} ({character_id})')
 
     total = 0
     for i in range(library_cap):
