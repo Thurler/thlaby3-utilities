@@ -138,87 +138,96 @@ Event flags (1 usually means available, 2 means seen/opened/activated/etc)
 
 > Generic Flags
 
-FLAGS 0 to 99: set to 1 after prologue, seems to be tied to generic dungeon events like stairs and shortcuts
+FLAGS 0 to 99: set to 1 after prologue, seems to be tied to generic dungeon events like stairs and shortcuts, and are used to indicate what type of event is being interacted with. In case of the save file, it tells which events are interactable, hence why everything is set to 1
 
 > Facility/Town Cutscene Flags
 
 FLAG 100: unused
-FLAG 101: Hakurei Shrine first tutorial
-FLAG 102: Magic Library first tutorial
-FLAG 103: Archives first tutorial
-FLAG 104: Atelier first tutorial
-FLAG 105: Lounge first tutorial
-FLAG 106: Akyuu's Study first tutorial
-FLAG 107: Keine and Aya cutscene on archives (set to 1 after 2f relay circle)
-FLAG 108: Alice recruit cutscene (set to 1 after FLAG 1035)
-FLAG 109: Cirno recruit cutscene (automatic after beating her)
-FLAG 110: Town cutscene post first battle (2 after first dungeon battle)
-FLAG 111: Meiling recruit cutscene (set to 1 after FLAG 1034)
-FLAG 112: Shikigami at base explanation quick cutscene (unlocked after 1112 is seen) (set to 100 after watched)
-FLAG 113: Cirno shop tutorial (set to 1 after recruiting her)
-FLAG 114: Akyuu eavesdropping on Renko and Mary cutscene (set to 1 after watching 117) (set to 100 after watched)
-FLAG 115: One of the dejavu cutscenes post Cirno fight (goes to 100 after multiple 1f explores?)
-FLAG 116: Weird note memo cutscene in lounge area (set to 1 after using 2f relay)
-FLAG 117: One of the dejavu cutscenes post Nightmare fight (triggers after exploring 2f)
-FLAG 118: Renko and Mary cutscene while exploring 2F (set to 1 after entering 2f)
-FLAG 119: Post-2F Nightmare boss memory cutscene
-FLAG 120: Hakurei Shrine level up points tutorial (set to 1 after 2F Nightmare)
-FLAG 121: Keine recruit cutscene + Archive Rewards tutorial (set to 1 after 2F Nightmare)
-FLAG 122: Koishi base introduction cutscene
-FLAG 123: Lounge recruit Marisa and Remilia (set to 1 after Ran fight)
-FLAG 124: unused?
+FLAG 101: Hakurei Shrine first tutorial (set to 1 after 1029)
+FLAG 102: Magic Library first tutorial (set to 1 after 1029)
+FLAG 103: Archives first tutorial (set to 1 after 1029)
+FLAG 104: Atelier first tutorial (set to 1 after 1029)
+FLAG 105: Lounge first tutorial (set to 1 after 1029)
+FLAG 106: Akyuu's Study first tutorial (set to 1 after 1029)
+FLAG 107: Keine and Aya cutscene on archives (set to 1 after 131, forced to 2 after 1215)
+FLAG 108: Alice recruit cutscene (set to 1 after 1035)
+FLAG 109: Cirno recruit cutscene (set to 1 after 1036)
+FLAG 110: Town cutscene post first battle (set to 1 after 1031)
+FLAG 111: Meiling recruit cutscene (set to 1 after 1034)
+FLAG 112: Shikigami at base explanation quick cutscene (set to 1 after 1112) (set to 100 after watched, for some reason)
+FLAG 113: Cirno shop tutorial (set to 1 after 109)
+FLAG 114: Akyuu eavesdropping on Renko and Mary cutscene (incremented by 1 per town visit after 117, plays on 2 or more) (set to 100 after watched)
+FLAG 115: One of the dejavu cutscenes post Cirno fight (incremented by 1 per town visit after 109, plays on 3 or more) (set to 100 after watched, forced to 100 after 1037)
+FLAG 116: Weird note memo cutscene in lounge area (set to 1 after 117, forced to 2 after 1215)
+FLAG 117: One of the dejavu cutscenes post Nightmare fight (set to 1 after 1113)
+FLAG 118: Renko and Mary cutscene while exploring 2F (set to 1 after 1111, requires 1101 to be 2, forced to 2 after 1114)
+FLAG 119: Post-2F Nightmare boss memory cutscene (set to 1 after 1114)
+FLAG 120: Hakurei Shrine level up points tutorial (set to 1 after 1114) (up until this cutscene is viewed, level up bonuses are NOT applied)
+FLAG 121: Keine recruit cutscene + Archive Rewards tutorial (set to 1 after 1114)
+FLAG 122: Koishi base introduction cutscene (set to 1 after 1213)
+FLAG 123: Lounge recruit Marisa and Remilia (set to 1 after 132)
+FLAG 124: unused
 FLAG 125: Exploration cutscene before first dream path visit (set to 1 after 123)
 FLAG 126: Shrine cutscene post dream path lounge recruit (set to 1 after 123)
-FLAG 127: Akyuu cutscene that unlocks character recruits (set to 1 after Cirno recruit) (value 100 after post-Cirno dungeon dive)
-FLAG 128: Nitori recruit cutscene (set to 1 after seeing 127)
-FLAG 129: Aya recruit cutscene (set to 1 after seeing 127)
-FLAG 130: Patchouli recruit cutscene (set to 1 after seeing 127)
-FLAG 131: Back from 2F cutscene
-FLAG 132: Back from Ran fight cutscene
-FLAG 133: Akyuu cutscene after first exploration of Dream Path
-FLAG 134: Renko and Maribel cutscene that buffs Maribel stats (set to 1 after horde boss)
+FLAG 127: Akyuu cutscene that unlocks character recruits (incremented by 1 per town visit after 109, plays on 2 or more) (set to 100 after watched)
+FLAG 128: Nitori recruit cutscene (set to 1 after seeing 127, triggered on 3rd craft)
+FLAG 129: Aya recruit cutscene (set to 1 after seeing 127, triggered if more than 12 bestiary entries)
+FLAG 130: Patchouli recruit cutscene (set to 1 after seeing 127, triggered if any character has more than 8 on all library stats)
+FLAG 131: Back from Oblivion 2F cutscene (set to 1 after 1110)
+FLAG 132: Back from Ran fight cutscene (set to 1 after 1215) (this also renames Forest of Oblivion to Nightmare of Paradise / Forest of Oblivion)
+FLAG 133: Akyuu cutscene after first exploration of Dream Path (set to 1 after 2010)
+FLAG 134: Renko and Maribel cutscene that buffs Maribel stats (set to 1 after 2011) (this gives +16 MP and base ATK/DEF/MAG/MND/SPD)
 FLAG 135: Renko and Doremy cutscene when coming back from exploring (set to 1 after 134)
-FLAG 136: Back at base from nightmare of hope cutscene
+FLAG 136: Back at base from nightmare of hope cutscene (set to 1 after 3016)
 FLAG 137: Dream souls lounge tutorial cutscene (set to 1 after 136)
 FLAG 138: Meiling re-recruit cutscene (set to 1 after 137)
-FLAG 139: Elite character explanation cutscene (set to 1 after 138)
+FLAG 139: Elite character explanation cutscene (set to 1 after 138) (up until this point, there was no elite character cap)
 FLAG 140: Renko spell learning tutorial in library cutscene (set to 1 after 136)
 FLAG 141: Akyuu survived the nightmare reset cutscene (set to 1 after 136)
 FLAG 142: Suwako and Kanako recruit cutscene while in Dream Path (set to 1 after 2110)
-FLAG 143: Boss refight tutorial cutscene
-FLAG 144: Back to town after re-recruiting Reimu cutscene
-FLAG 145: New characters to save from nightmares cutscene (set to 1 after 144)
-FLAG 146: ???
-FLAG 147: ???
-FLAG 148: Back to town after re-recruiting Reisen, Yuugi, and Eirin cutscene
-FLAG 149: ??? (set to 1 after 8211)
-FLAG 150: Back to town after re-recruiting Yukari cutscene (set to 1 after 8213)
-FLAG 151: Party talks in lounge cutscene (set to 1 after 9011)
+FLAG 143: Boss refight tutorial cutscene (triggered if 2112 is seen and Keine is recruited)
+FLAG 144: Back to town after re-recruiting Reimu cutscene (set to 1 after 4211)
+FLAG 145: New characters to save from nightmares cutscene (set to 1 after 4211)
+FLAG 146: unused
+FLAG 147: unused
+FLAG 148: Back to town after re-recruiting Reisen, Yuugi, and Eirin cutscene (triggered if 5211, 6211, and 7211 are all seen) (this unlocks despair lv2, making 163 obsolete for that)
+FLAG 149: Cirno plays with the kid villagers (set to 1 after 8211)
+FLAG 150: Back to town after re-recruiting Yukari cutscene (set to 1 after 8213) (this unlocks despair lv3, making 148 obsolete for that)
+FLAG 151: Party talks in lounge over Hecatia's power cutscene (set to 1 after 9011)
 FLAG 152: Kanako and party talk in lounge cutscene (set to 1 after 9012)
 FLAG 153: Sumireko and party talk at base cutscene (set to 1 after 9111)
 FLAG 154: Villagers and Byakuren talk at base cutscene (set to 1 after 9310)
-
-[...]
-
+FLAG 155: Post Sumireko fight talk at base cutscene (set to 1 after 9311)
+FLAG 156: ??? (set to 1 after 10010)
+FLAG 157: ??? (set to 1 after 10010)
+FLAG 158: ??? (set to 1 after 10010)
 FLAG 159: Yukari cutscene that explains increased enemy odds based on terrain (set to 1 after 135)
-FLAG 160: Patchouli gacha tutorial (set to 1 after re-recruiting her)
+FLAG 160: Patchouli gacha tutorial (triggered if 139 seen and Patchy is recruited)
+FLAG 161: Training skills tutorial (triggered if Ran and Momiji are recruited)
+FLAG 162: Prayer Fragment tutorial (triggered if 150 seen and Patchy is recruited)
+FLAG 163: Hope and Despair crystal system tutorial cutscene (set to 1 after 144) (this unlocks despair lv1)
+FLAG 164: Material Gathering tutorial (triggered if Cirno, Rumia, Wriggle, Mystia, Nitori, and Alice are recruited)
+FLAG 165: Remnants of Life tutorial (triggered if 136 seen and Mokou recruited)
+FLAG 166: Remnants of Emotion tutorial (triggered if 136 seen and Kokoro recruited)
+FLAG 167: Remnants of Destruction tutorial (triggered if 136 seen and Flandre recruited)
+FLAG 168: Suwako advanced craft tutorial (triggered if 136 seen and Suwako recruited)
+FLAG 169: ??? (triggered if 10315 seen)
+FLAG 170: ??? (set to 1 after 1311)
+FLAG 171: ??? (set to 1 after 169 and all six powered up occult balls acquired)
+FLAG 172: unused event that raises the subequip cap to +20
 
-[...]
+> More Generic Flags
 
-FLAG 163: Hope and Despair crystal system tutorial cutscene (triggers after Reimu defeated)
+FLAGS 901 to 929: set to 1 after prologue, also seem to be tied to generic dungeon events like interacting with orbs and special tiles, following the logic form 0 to 99
 
-> Unknown Flags
-
-FLAGS 901 to 929: set to 1 after prologue, also seem to be tied to generic dungeon events like interacting with orbs and special tiles
-
-[...]
+> Character Recruit Hint Flags
 
 FLAG 991: Kaguya recruit hint (set to 1 on rock interaction) (set to 2 on rock destroy)
 FLAG 992: Yuyuko recruit hint (set to 1 on rock interaction) (set to 2 on rock destroy)
 FLAG 993: Tenshi recruit hint (set to 1 on rock interaction) (set to 2 on rock destroy)
 FLAG 994: Suika recruit hint (set to 1 on rock interaction) (set to 2 on rock destroy)
 FLAG 995: Satori recruit hint (set to 1 on rock interaction) (set to 2 on rock destroy)
-FLAG 996: unused?
+FLAG 996: Sanae recruit hint (never actually shows up in regular gameplay)
 FLAG 997: Rin recruit hint (set to 1 on rock interaction) (set to 2 on rock destroy)
 FLAG 998: Youmu recruit hint (set to 1 on rock interaction) (set to 2 on rock destroy)
 FLAG 999: Chen recruit hint (set to 1 on rock interaction) (set to 2 on rock destroy)
