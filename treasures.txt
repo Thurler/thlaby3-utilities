@@ -732,7 +732,7 @@
 (Heavy EM Worm Cannon x1) (42, 75)
 (Phantasmagoria Pouch x1) (108, 75)
 (Book of Discipline x1) (70, 78)
-(Safety Googles x1) (84, 84)
+(Safety Goggles x1) (84, 84)
 (Spirit Barrier Sign x1) (27, 92)
 (Flying Machine x1) (84, 93)
 (Star Sunstone x2) (50, 103)
