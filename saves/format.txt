@@ -241,59 +241,59 @@ FLAG 1013: Shortcut before Meiling (2 = opened) (79, 73)
 
 > Forest of Oblivion 1F Event Flags
 
-FLAG 1025: Tutorial Sumireko fight
-FLAG 1026: First Sumireko event
-FLAG 1027: Sumireko boss event
-FLAG 1028: Tutorial Reimu fight
-FLAG 1029: Intro cutscene with Renko and Mary
-FLAG 1030: Dungeon tutorial (1 after prologue, 2 first dungeon dive)
-FLAG 1031: Dungeon post-battle tutorial (2 after first dungeon battle)
-FLAG 1032: In-dungeon large ice chunk cutscene (set to 1 after prologue)
-FLAG 1033: In-dungeon small ice chunk cutscene (set to 1 after prologue)
-FLAG 1034: Event to unlock Meiling (88, 67)
-FLAG 1035: Event to unlock Alice (114, 62)
-FLAG 1036: Cirno boss fight (82, 43)
-FLAG 1037: Nightmare boss fight (76, 82)
-FLAG 1038: Post-Cirno cutscene that forces back to town (set to 1 after Alice recruit) (82, 42)
-FLAG 1039: Interactions with Cirno's ice rocks (set to 2 after prologue)
-FLAG 1040: Pre-boss Cirno event (set to 1 after Alice recruit) (82, 45)
-FLAG 1041: Difficulty lock event (set to 1 after pre-Cirno event) (82, 44)
+FLAG 1025: Tutorial Sumireko fight (started on new game)
+FLAG 1026: First Sumireko event (set to 1 after 1025) (74, 135)
+FLAG 1027: Sumireko boss event (set to 1 after 1025) (79, 143)
+FLAG 1028: Tutorial Reimu fight (set to 1 after 1025) (76, 58)
+FLAG 1029: Intro cutscene with Renko and Mary (set to 1 after 1025) (76, 48)
+FLAG 1030: Dungeon tutorial (set to 1 after 1029) (Auto)
+FLAG 1031: Dungeon post-battle tutorial (set to 1 after your first battle) (Auto)
+FLAG 1032: In-dungeon large ice chunk cutscene (set to 1 after 1029)
+FLAG 1033: In-dungeon small ice chunk cutscene (set to 1 after 1029)
+FLAG 1034: Event to unlock Meiling (set to 1 after 1029) (88, 67)
+FLAG 1035: Event to unlock Alice (set to 1 after 1029) (114, 62)
+FLAG 1036: Cirno boss fight (set to 1 after 1029) (82, 43)
+FLAG 1037: Nightmare boss fight (set to 1 after 1029) (76, 82)
+FLAG 1038: Post-Cirno cutscene that forces back to town (set to 1 after 1029) (82, 42)
+FLAG 1039: Interactions with Cirno's ice rocks (set to 1 after 1025, to 2 after 1029)
+FLAG 1040: Pre-boss Cirno event (set to 1 after 108) (82, 45)
+FLAG 1041: Difficulty lock event (set to 1 after loading town) (82, 44)
 
 > Forest of Oblivion 1F Treasure Flags
 
 FLAG 1073: Locked Treasure (
-  Imitation Ootengu Masaie x1,
-  Steel Shield x1,
-  Principal First Edition x1,
-  Inharmonious Gearset x1,
-  Counter Scarf x1,
+  Imitation Ootengu Masaie x1
+  Steel Shield x1
+  Principia First Edition x1
+  Inharmonious Gearset x1
+  Counter Scarf x1
 ) (76, 38)
-FLAG 1074: Treasure before Nightmare (?)
-FLAG 1075: Treasure before Nightmare (?)
-FLAG 1076: Treasure before Nightmare (?)
-FLAG 1077: Treasure before Nightmare (?)
-FLAG 1078: Treasure before Nightmare (?)
-FLAG 1079: Treasure before Nightmare (?)
-FLAG 1080: Treasure before Nightmare (?)
-FLAG 1081: Treasure before Nightmare (?)
-FLAG 1082: Treasure before Nightmare (?)
-FLAG 1083: Treasure before Nightmare (?)
-FLAG 1084: Treasure before Nightmare (?)
-FLAG 1085: Treasure before Nightmare (?)
-FLAG 1086: Treasure before Alice (?)
-FLAG 1087: Treasure before Nightmare (?)
-FLAG 1088: Treasure before Alice (?)
-FLAG 1089: Treasure before Alice (?)
-FLAG 1090: Treasure before Alice (?)
-FLAG 1091: Treasure before Alice (?)
-FLAG 1092: Treasure before Alice (?)
-FLAG 1093: Treasure before Alice (?)
-FLAG 1094: Treasure before Meiling (?)
-FLAG 1095: Treasure before Meiling (?)
-FLAG 1096: Treasure before Meiling (?)
-FLAG 1097: Treasure before Meiling (?)
-FLAG 1098: Treasure before Meiling (?)
-FLAG 1099: Treasure before Cirno (Steel Shield x1) (95, 63)
+FLAG 1074: Treasure (Shabby Katashiro x2) (45, 62)
+FLAG 1075: Treasure (Dream of Vitality x1) (73, 75)
+FLAG 1076: Treasure (Demon Core x1) (56, 62)
+FLAG 1077: Treasure (Old Coin Purse x2) (57, 87)
+FLAG 1078: Treasure (Lockbox Key x1) (33, 62)
+FLAG 1079: Treasure (Sunstone x1) (70, 78)
+FLAG 1080: Treasure (Moonstone x1) (57, 83)
+FLAG 1081: Treasure (Taikan's Pine Sugar x1) (55, 69)
+FLAG 1082: Treasure (Aldebaran Memory Stone x1) (63, 56)
+FLAG 1083: Treasure (Songstress's Apron x1) (57, 41)
+FLAG 1084: Treasure (Ominous Gemstone x1) (57, 37)
+FLAG 1085: Treasure (Book of Guidance x1) (76, 46)
+FLAG 1086: Treasure (Liko Flower Hair Ornament x2) (104, 43)
+FLAG 1087: Treasure (Moonstone x1) (81, 83)
+FLAG 1088: Treasure (Frozen Frog x1) (88, 73)
+FLAG 1089: Treasure (Cold Sapphire x2) (110, 53)
+FLAG 1090: Treasure (Cold Sapphire x2) (89, 56)
+FLAG 1091: Treasure (Frozen Frog x1) (95, 37)
+FLAG 1092: Treasure (Heavy Leather Armor x1) (109, 59)
+FLAG 1093: Treasure (Illegally Modified Stun Gun x1) (109, 65)
+FLAG 1094: Treasure (Nature's Green Beryl x2) (95, 83)
+FLAG 1095: Treasure (Tanned Beast Leather x2) (88, 70)
+FLAG 1096: Treasure (Treasure-Bound Manuscript x1) (109, 70)
+FLAG 1097: Treasure (Power Bracer x1) (95, 71)
+FLAG 1098: Treasure (Jaggy Leaf x1) (95, 87)
+FLAG 1099: Treasure (Steel Shield x1) (95, 63)
 
 > Forest of Oblivion 2F Relay Circles
 
@@ -302,41 +302,41 @@ FLAG 1101: 2F Inner Relay unlock
 
 > Forest of Oblivion 2F Event Flags
 
-FLAG 1110: 2F intro cutscene (set to 1 after nightmare boss, 2 after entering 2f)
-FLAG 1111: Relay circle tutorial cutscene
-FLAG 1112: Memo left on 2F northwest event (set to 1 after entering 2f) (52, 53)
-FLAG 1113: First relay circle enter cutscene (set to 1 after 2f relay circle)
-FLAG 1114: Nightmare boss fight (set to 1 after entering 2f) (57, 86)
-FLAG 1115: Relay circle tutorial event that forces back to town
-FLAG 1116: Post-Nightmare cutscene that forces you back to town
+FLAG 1110: 2F intro cutscene (set to 1 after 1037, 2 after 1037)
+FLAG 1111: Relay circle tutorial cutscene (set to 1 after 1110)
+FLAG 1112: Memo left on 2F northwest event (set to 1 after 1110) (52, 53)
+FLAG 1113: First relay circle enter cutscene (set to 1 after 131)
+FLAG 1114: Nightmare boss fight (set to 1 after 1110) (57, 86)
+FLAG 1115: Relay circle tutorial event that forces back to town (set to 1 after 1111)
+FLAG 1116: Post-Nightmare cutscene that forces you back to town (set to 1 after 1114)
 
 > Forest of Oblivion 2F Treasure Flags
 
-FLAG 1179: Treasure (?)
-FLAG 1180: Treasure (?)
-FLAG 1181: Treasure (?)
-FLAG 1182: Treasure (?)
-FLAG 1183: Treasure (?)
-FLAG 1184: Treasure (?)
-FLAG 1185: Treasure (?)
-FLAG 1186: Treasure (?)
-FLAG 1187: Treasure (?)
-FLAG 1188: Treasure (?)
-FLAG 1189: Treasure (?)
-FLAG 1190: Treasure (?)
-FLAG 1191: Treasure (?)
+FLAG 1179: Treasure (Dream of Affection x1) (82, 53)
+FLAG 1180: Treasure (Sunstone x1) (95, 72)
+FLAG 1181: Treasure (Aldebaran Memory Stone x1) (90, 61)
+FLAG 1182: Treasure (Mana Flower x1) (71, 72)
+FLAG 1183: Treasure (Book of Guidance x1) (71, 48)
+FLAG 1184: Treasure (Nightmare Incisor x2) (77, 56)
+FLAG 1185: Treasure (Cup of Coffee x1) (56, 57)
+FLAG 1186: Treasure (Ominous Gemstone x1) (49, 50)
+FLAG 1187: Treasure (Songstress's Apron x1) (57, 74)
+FLAG 1188: Treasure (Demon Core x1) (47, 72)
+FLAG 1189: Treasure (Faerie Walnut x1) (74, 83)
+FLAG 1190: Treasure (Moonstone x1) (67, 73)
+FLAG 1191: Treasure (Tough Shell x2) (67, 71)
 FLAG 1192: Locked Treasure (
-  Dream of Vitality x2,
-  Dream of Sorcery x2,
-  Dream of Energy x2,
+  Dream of Vitality x2
+  Dream of Sorcery x2
+  Dream of Energy x2
 ) (66, 60)
-FLAG 1193: Treasure (?)
-FLAG 1194: Treasure (?)
-FLAG 1195: Treasure (?)
-FLAG 1196: Treasure (?)
-FLAG 1197: Treasure (?)
-FLAG 1198: Treasure (?)
-FLAG 1199: Treasure (?)
+FLAG 1193: Treasure (Sunstone x1) (76, 60)
+FLAG 1194: Treasure (Lockbox Key x1) (83, 60)
+FLAG 1195: Treasure (Money x120) (86, 82)
+FLAG 1196: Treasure (Phantasmagoria Pouch x1) (89, 90)
+FLAG 1197: Treasure (Dream of Wisdom x1) (92, 93)
+FLAG 1198: Treasure (Moonstone x1) (65, 90)
+FLAG 1199: Treasure (Hunting Know-How x1) (71, 96)
 
 > Forest of Oblivion 3F Relay Circles
 
@@ -344,51 +344,52 @@ FLAG 1200: 3F Relay unlock
 
 > Forest of Oblivion 3F Event Flags
 
-FLAG 1211: 3F relay cutscene that triggers on use (set to 1 after entering 2f)
-FLAG 1212: Cutscene in 3F rocks when Avatar hasn't been killed yet (set to 1 after entering 2f)
-FLAG 1213: Koishi recruit cutscene (set to 1 after entering 2f) (60, 60)
-FLAG 1214: Pre-orb event that shows Shikigami (set to 1 after entering 2f) (98, 98)
-FLAG 1215: Ran boss fight (set to 1 after entering 2f) (73, 73)
+FLAG 1211: 3F relay cutscene that triggers on use (set to 1 after 1110)
+FLAG 1212: Cutscene in 3F rocks when Avatar hasn't been killed yet (set to 1 after 1110, to 2 after 119)
+FLAG 1213: Koishi recruit cutscene (set to 1 after 1110) (60, 60)
+FLAG 1214: Pre-orb event that shows Shikigami (set to 1 after 1110) (98, 98)
+FLAG 1215: Ran boss fight (set to 1 after 1110) (73, 73)
 FLAG 1216: 3F Orb pressed status (set to 1 after interacting) (96, 96)
-FLAG 1217: ??? (set to 1 after ??? or updating to 1.100)
+FLAG 1217: Shortcut miniboss (set to 1 after loading town)
+FLAG 1218: Shortcut miniboss cleared cutscene (set to 1 after 1217)
 
 > Forest of Oblivion 3F Treasure Flags
 
-FLAG 1278: Treasure before Koishi (?)
-FLAG 1279: Treasure before Koishi (?)
-FLAG 1280: Treasure before Koishi (?)
-FLAG 1281: Treasure before Koishi (?)
-FLAG 1282: Treasure before Koishi (?)
-FLAG 1283: Treasure before Koishi (?)
-FLAG 1284: Treasure before Koishi (?)
-FLAG 1285: Locked Treasure before Koishi (
-  Aldebaram Gemstone x1,
-  Bangle of the Star Realm x1,
-  Spirit Barrier Sign x1,
-  Yin-Yang Shift Stone x1,
-  Ominous Gemstone x1,
-  Coagulated Blood Gem x1,
+FLAG 1278: Treasure (Moonstone x1) (54, 70)
+FLAG 1279: Treasure (Book of Guidance x1) (35, 65)
+FLAG 1280: Treasure (Dream of Carnage x1) (43, 57)
+FLAG 1281: Treasure (Inharmonious Gearset x1) (38, 54)
+FLAG 1282: Treasure (Sunstone x1) (35, 43)
+FLAG 1283: Treasure (Deep Ring x1) (43, 37)
+FLAG 1284: Treasure (Aldebaran Memory Stone x1) (54, 38)
+FLAG 1285: Locked Treasure (
+  Aldebaran Memory Stone x1
+  Bangle of the Star Realm x1
+  Spirit Barrier Sign x1
+  Yin-Yang Shift Stone x1
+  Ominous Gemstone x1
+  Coagulated Blood Gem x1
 ) (65, 43)
-FLAG 1286: Treasure before Koishi (?)
-FLAG 1287: Treasure before Koishi (?)
-FLAG 1288: Treasure before Ran (?)
-FLAG 1289: Treasure before Ran (?)
-FLAG 1290: Treasure before Ran (?)
-FLAG 1291: Treasure before Ran (?)
-FLAG 1292: Treasure before Ran (?)
-FLAG 1293: Treasure before Ran (?)
-FLAG 1294: Treasure before Ran (?)
-FLAG 1295: Treasure before Ran (?)
-FLAG 1296: Treasure before Ran (?)
-FLAG 1297: Treasure before Ran (?)
-FLAG 1298: Treasure before Ran (?)
-FLAG 1299: Locked Treasure before Ran (
-  Liko Flower Hair Ornament x1,
-  Mana Flower x1,
-  Hunting Know-How x1,
-  Shabby Katashiro x1,
-  Sticky Aubergine Dream x1,
-  Forgetting Dayflowers x1,
+FLAG 1286: Treasure (Sticky Aubergine Dream x1) (65, 35)
+FLAG 1287: Treasure (Ancient Wooden Letterpress x1) (70, 54)
+FLAG 1288: Treasure (Sunstone x1) (76, 54)
+FLAG 1289: Treasure (Ominous Gemstone x1) (88, 55)
+FLAG 1290: Treasure (Thief Gloves x1) (84, 70)
+FLAG 1291: Treasure (Shabby Katashiro x1) (95, 57)
+FLAG 1292: Treasure (Moonstone x1) (100, 76)
+FLAG 1293: Treasure (Ancient Wooden Letterpress x1) (94, 81)
+FLAG 1294: Treasure (Forgetting Dayflowers x1) (70, 84)
+FLAG 1295: Treasure (Lockbox Key x1) (96, 90)
+FLAG 1296: Treasure (Liko Flower Hair Ornament x1) (76, 100)
+FLAG 1297: Treasure (Extra Atelier Tools x1) (57, 95)
+FLAG 1298: Treasure (Dream of Protection x1) (61, 91)
+FLAG 1299: Locked Treasure (
+  Liko Flower Hair Ornament x1
+  Mana Flower x1
+  Hunting Know-How x1
+  Shabby Katashiro x1
+  Sticky Aubergine Dream x1
+  Forgetting Dayflowers x1
 ) (54, 76)
 
 > Dream Path to the Occult Balls 1F Relay Circles
@@ -402,31 +403,31 @@ FLAG 2011: Horde boss fight (set to 1 after 2010) (53, 53)
 
 > Dream Path to the Occult Balls 1F Treasure Flags
 
-FLAG 2084: Treasure (?)
-FLAG 2085: Treasure (?)
+FLAG 2084: Treasure (Moonstone x2) (72, 72)
+FLAG 2085: Treasure (Occultic Cube x2) (72, 62)
 FLAG 2086: Locked Treasure (
-  Spire-Illuminating Lantern x1,
-  CatClaw x1,
-  Moon of the Eyeball x1,
-  Huscarl's Round Shield x1,
+  Spire-Illuminating Lantern x1
+  CatClaw x1
+  Moon of the Eyeball x1
+  Huscarl's Round Shield x1
 ) (66, 56)
-FLAG 2087: Treasure (?)
-FLAG 2088: Treasure (?)
-FLAG 2089: Treasure (?)
-FLAG 2090: Treasure (?)
-FLAG 2091: Treasure (?)
-FLAG 2092: Treasure (?)
-FLAG 2093: Treasure (?)
-FLAG 2094: Treasure (?)
-FLAG 2095: Treasure (?)
+FLAG 2087: Treasure (Money x880) (90, 54)
+FLAG 2088: Treasure (Mmm, So Tasty! Well-Done Steak x1) (88, 56)
+FLAG 2089: Treasure (Sticky Aubergine Dream x1) (92, 72)
+FLAG 2090: Treasure (Dream of Swiftness x1) (82, 72)
+FLAG 2091: Treasure (Spire-Illuminating Lantern x1) (88, 78)
+FLAG 2092: Treasure (Cup of Coffee x1) (64, 80)
+FLAG 2093: Treasure (Bright Powder x1) (58, 68)
+FLAG 2094: Treasure (Sunstone x2) (52, 73)
+FLAG 2095: Treasure (Counter Scarf x1) (61, 87)
 FLAG 2096: Locked Treasure (
-  Single-Minded Studier's Set x3,
-  Money Tree Koban x3,
-  Itemfinders Weekly x3,
+  Single-Minded Studier's Set x3
+  Money Tree Koban x3
+  Itemfinders Weekly x3
 ) (78, 84)
-FLAG 2097: Treasure (?)
-FLAG 2098: Treasure (?)
-FLAG 2099: Treasure (?)
+FLAG 2097: Treasure (Club of Hill Giant Strength x1) (91, 91)
+FLAG 2098: Treasure (Lockbox Key x1) (53, 91)
+FLAG 2099: Treasure (Book of Guidance x1) (58, 81)
 
 > Dream Path to the Occult Balls 2F Relay Circles
 
@@ -441,48 +442,124 @@ FLAG 2112: Post Sumireko Protector cutscene (set to 1 after 2110) (80, 52)
 
 > Dream Path to the Occult Balls 2F Treasure Flags
 
-FLAG 2184: Treasure (?)
+FLAG 2184: Treasure (Book of Guidance x1) (73, 60)
 FLAG 2185: Locked Treasure (Coveted Ice Sword x1) (45, 45)
-FLAG 2186: Treasure (?)
-FLAG 2187: Treasure (?)
-FLAG 2188: Treasure (?)
-FLAG 2189: Treasure (?)
-FLAG 2190: Treasure (?)
-FLAG 2191: Treasure (?)
-FLAG 2192: Treasure (?)
+FLAG 2186: Treasure (Eyetrack Orbitars x1) (74, 48)
+FLAG 2187: Treasure (Principia First Edition x1) (74, 56)
+FLAG 2188: Treasure (Cloak of the Bat x1) (69, 52)
+FLAG 2189: Treasure (Dream of Sorcery x1) (52, 69)
+FLAG 2190: Treasure (Moon of the Eyeball x1) (72, 72)
+FLAG 2191: Treasure (Lockbox Key x1) (52, 82)
+FLAG 2192: Treasure (Strange Metal Fragment x3) (85, 61)
 FLAG 2193: Locked Treasure (
-  Deep Ring x1,
-  Environmental Puzzle Hallucination x1,
-  Bone Scrap x1,
-  Bangle of the Star Realm x1,
+  Deep Ring x1
+  Environmental Puzzle Hallucination x1
+  Bone Scrap x1
+  Bangle of the Star Realm x1
 ) (92, 68)
-FLAG 2194: Treasure (?)
-FLAG 2195: Treasure (?)
-FLAG 2196: Treasure (?)
-FLAG 2197: Treasure (?)
-FLAG 2198: Treasure (?)
-FLAG 2199: Treasure (?)
+FLAG 2194: Treasure (Imitation Ootengu Masaie x1) (82, 82)
+FLAG 2195: Treasure (Sunstone x2) (92, 99)
+FLAG 2196: Treasure (Moonstone x2) (99, 92)
+FLAG 2197: Treasure (Momijihime x1) (96, 96)
+FLAG 2198: Treasure (Faerie Walnut x1) (52, 116)
+FLAG 2199: Treasure (Spirit Barrier Sign x1) (116, 52)
 
 > Nightmare of a Ray of Hope Wrapped in Despair 1F Event Flags
 
-FLAG 3011: Renko rescuing Maribel from nightmare cutscene (75, 64)
-FLAG 3012: Hecatia fangirling over Renko and Maribel cutscene
-FLAG 3013: Koishi re-recruit cutscene (64, 75)
-FLAG 3014: Dream soul explanation cutscene
-FLAG 3015: Dream amber key explanation cutscene
-FLAG 3016: Escape back to base cutscene (90, 90)
+FLAG 3011: Renko rescuing Maribel from nightmare cutscene (set to 1 after 2112) (75, 64)
+FLAG 3012: Hecatia fangirling over Renko and Maribel cutscene (set to 1 after 2112)
+FLAG 3013: Koishi re-recruit cutscene (set to 1 after 2112) (64, 75)
+FLAG 3014: Dream soul explanation cutscene (set to 1 after 2112)
+FLAG 3015: Dream amber key explanation cutscene (set to 1 after 2112)
+FLAG 3016: Escape back to base cutscene (set to 1 after 2112) (90, 90)
 FLAG 3017: Game over cutscene that plays on wipe during reset (set to 2 after coming back to base, even if you never see it)
 FLAG 3050: Treasure (Dream Soul of the Paradise-Yearning x1) (90, 75)
 
 > Nightmare of a Ray of Hope Wrapped in Despair 1F Treasure Flags
 
-FLAG 3088: Dream Treasure (?)
-FLAG 3089: Dream Treasure (?)
-FLAG 3090: Dream Treasure (?)
-FLAG 3094: Dream Treasure (?)
-FLAG 3095: Dream Treasure (?)
-FLAG 3098: Dream Treasure (?)
-FLAG 3099: Dream Treasure (?)
+FLAG 3075: Dream Amber Treasure (Divine Vessel x1) (47, 47)
+FLAG 3076: Dream Amber Treasure (Chaos Fragment x5) (55, 49)
+FLAG 3077: Dream Amber Treasure (Gensokyo Fragment x5) (53, 48)
+FLAG 3078: Dream Amber Treasure (
+  Determination Monocrystal x30
+  Hope Crystal x30
+) (52, 49)
+FLAG 3079: Dream Amber Treasure (
+  Hero's Sword x1
+  Shining Hellstar x1
+) (49, 52)
+FLAG 3080: Dream Amber Treasure (
+  Dream of Vitality x5
+  Dream of Sorcery x5
+  Dream of Energy x5
+  Dream of Carnage x5
+  Dream of Protection x5
+  Dream of Wisdom x5
+  Dream of Affection x5
+  Dream of Swiftness x5
+  Dream of Hunting x5
+  Dream of Illusions x5
+) (48, 53)
+FLAG 3081: Dream Amber Treasure (Dream Soul of the Paradise-Yearning x2) (49, 55)
+FLAG 3082: Dream Amber Treasure (
+  Guiding Moonlight x1
+  Aleksander's Magic Meteor x1
+) (58, 52)
+FLAG 3083: Dream Amber Treasure (
+  Gensokyo Fragment x2
+  Chaos Fragment x2
+) (56, 51)
+FLAG 3084: Dream Amber Treasure (
+  Determination Polycrystal x40
+  Despair Crystal x20
+) (55, 52)
+FLAG 3085: Dream Amber Treasure (Explorer's Helmet x1) (52, 55)
+FLAG 3086: Dream Amber Treasure (Book of Discipline x50) (51, 56)
+FLAG 3087: Dream Amber Treasure (Dream Soul of the Solitude x1) (52, 58)
+FLAG 3088: Dream Amber Treasure (
+  Star Pendant x2
+  Ouroboros Loop x1
+) (61, 55)
+FLAG 3089: Dream Amber Treasure (Extra Atelier Tools x1) (59, 54)
+FLAG 3090: Dream Amber Treasure (
+  Sunstone x5
+  Star Sunstone x5
+  Lattice Sunstone x5
+  Moonstone x5
+  Blue Moonstone x5
+  Royal Blue Moonstone x5
+) (58, 55)
+FLAG 3091: Dream Amber Treasure (Book of Guidance x20) (55, 58)
+FLAG 3092: Dream Amber Treasure (Lockbox Key x12) (54, 59)
+FLAG 3093: Dream Amber Treasure (Dream Soul of the Unforgiven x1) (55, 61)
+FLAG 3094: Dream Amber Treasure (
+  Momijihime x1
+  Coveted Ice Sword x1
+  Whirlwind Mixer Blade x1
+) (64, 58)
+FLAG 3095: Dream Amber Treasure (
+  Love Machine 3322 x2
+  Flowing Dress x2
+  Flying Machine x2
+  Last Leaf x2
+  Bangle of the Star Realm x2
+  Yin-Yang Shift Stone x2
+  Coagulated Blood Gem x2
+  Huscarl's Round Shield x2
+) (62, 57)
+FLAG 3096: Dream Amber Treasure (
+  Hero Gep's Potion x2
+  Master's Emblem x2
+  Tokyo Metronome x2
+  Diamond Edge x2
+  Gothic Plate Armor x2
+  Enigma Machine x2
+  Timekeeping Crystal Oscillator x2
+  Immortal Salamander Scale x2
+) (61, 58)
+FLAG 3097: Dream Amber Treasure (Sun Shades x2) (58, 61)
+FLAG 3098: Dream Amber Treasure (Dream Soul of the Fragile x1) (57, 62)
+FLAG 3099: Dream Amber Treasure (Dream Soul of the Suffering x1) (58, 64)
 
 > Anguish of the Lost 1F Event Flags
 
@@ -494,27 +571,27 @@ FLAG 4014: Difficulty lock event for post-demo players (set to 2 on any difficul
 
 > Anguish of the Lost 1F Treasure Flags
 
-FLAG 4084: Treasure (?)
-FLAG 4085: Treasure (?)
-FLAG 4086: Treasure (?)
-FLAG 4087: Treasure (?)
-FLAG 4088: Treasure (?)
-FLAG 4089: Treasure (?)
-FLAG 4090: Treasure (?)
-FLAG 4091: Treasure (?)
+FLAG 4084: Treasure (Plague Doctor Mask x1) (79, 55)
+FLAG 4085: Treasure (Sunstone x2) (61, 57)
+FLAG 4086: Treasure (Extra Atelier Tools x1) (76, 52)
+FLAG 4087: Treasure (Book of Guidance x1) (84, 51)
+FLAG 4088: Treasure (Lockbox Key x1) (87, 59)
+FLAG 4089: Treasure (Dream of Hunting x1) (92, 70)
+FLAG 4090: Treasure (Safety Goggles x1) (77, 60)
+FLAG 4091: Treasure (CatClaw x1) (75, 77)
 FLAG 4092: Locked Treasure (
   Aldebaran Memory Stone x2
   Bangle of the Star Realm x1
   Thief Gloves x1
   Mist Piercer x1
 ) (63, 60)
-FLAG 4093: Treasure (?)
-FLAG 4094: Treasure (?)
-FLAG 4095: Treasure (?)
-FLAG 4096: Treasure (?)
-FLAG 4097: Treasure (?)
-FLAG 4098: Treasure (?)
-FLAG 4099: Treasure (?)
+FLAG 4093: Treasure (Aldebaran Memory Stone x1) (65, 77)
+FLAG 4094: Treasure (Champion's Windbomb x1) (49, 58)
+FLAG 4095: Treasure (Arde Dagger x1) (44, 70)
+FLAG 4096: Treasure (Moonstone x2) (41, 70)
+FLAG 4097: Treasure (Saviour Schnapps x1) (66, 100)
+FLAG 4098: Treasure (Thief Gloves x1) (70, 105)
+FLAG 4099: Treasure (Mist Piercer x1) (70, 35)
 
 > Anguish of the Lost 2F Relay Circles
 
@@ -523,7 +600,7 @@ FLAG 4101: 2F Center Relay unlock
 
 > Anguish of the Lost 2F Event Flags
 
-FLAG 4110: unused even though text exists? (set to 1 after 4010)
+FLAG 4110: unused even though text exists (set to 1 after 4010)
 FLAG 4111: Marisa boss fight (set to 1 after 4010) (75, 79)
 FLAG 4112: Nightmare Reimu into cutscene (set to 1 after 4010) (75, 62)
 FLAG 4113: Chen recruit cutscene (set to 1 after 4010) (70, 75)
@@ -534,17 +611,17 @@ FLAG 4117: Difficulty lock event for post-demo players before a boss fight (set 
 
 > Anguish of the Lost 2F Treasure Flags
 
-FLAG 4170: Treasure after Marisa (?)
-FLAG 4171: Treasure after Marisa (?)
-FLAG 4172: Treasure after Marisa (?)
-FLAG 4173: Treasure after Marisa (?)
-FLAG 4174: Treasure after Marisa (?)
-FLAG 4175: Treasure after Marisa (?)
-FLAG 4176: Treasure after Marisa (?)
-FLAG 4177: Treasure after Marisa (?)
-FLAG 4178: Treasure after Marisa (?)
-FLAG 4179: Treasure after Marisa (?)
-FLAG 4180: Locked Treasure after Marisa (
+FLAG 4170: Treasure (Dream of Energy x1) (75, 44)
+FLAG 4171: Treasure (CatClaw x1) (107, 41)
+FLAG 4172: Treasure (Safety Goggles x1) (107, 42)
+FLAG 4173: Treasure (Shuten Douji's Armband x1) (116, 55)
+FLAG 4174: Treasure (Minette Mage's Silvervine x1) (97, 55)
+FLAG 4175: Treasure (Bangle of the Star Realm x1) (97, 27)
+FLAG 4176: Treasure (Momijihime x1) (97, 19)
+FLAG 4177: Treasure (Recovery Izumi x1) (86, 25)
+FLAG 4178: Treasure (Aldebaran Memory Stone x1) (64, 25)
+FLAG 4179: Treasure (Plague Doctor Mask x1) (43, 41)
+FLAG 4180: Locked Treasure (
   Minette Mage's Silvervine x1
   Champion's Windbomb x1
   Arde Dagger x1
@@ -553,34 +630,34 @@ FLAG 4180: Locked Treasure after Marisa (
   Club of Hill Giant Strength x1
   Ninja Palm x1
 ) (43, 42)
-FLAG 4181: Treasure after Marisa (?)
-FLAG 4182: Treasure after Marisa (?)
-FLAG 4183: Treasure after Marisa (?)
-FLAG 4184: Treasure after Marisa (?)
-FLAG 4185: Treasure before Marisa (?)
-FLAG 4186: Treasure before Marisa (?)
-FLAG 4187: Treasure before Marisa (?)
-FLAG 4188: Treasure before Marisa (?)
-FLAG 4189: Treasure before Marisa (?)
-FLAG 4190: Treasure before Marisa (?)
-FLAG 4191: Treasure before Marisa (?)
-FLAG 4192: Treasure before Marisa (?)
-FLAG 4193: Treasure before Marisa (?)
-FLAG 4194: Treasure before Marisa (?)
-FLAG 4195: Treasure before Marisa (?)
-FLAG 4196: Treasure before Marisa (?)
-FLAG 4197: Treasure before Marisa (?)
-FLAG 4198: Treasure before Marisa (?)
-FLAG 4199: Locked Treasure after Marisa (Determination Polycrystal x8) (80, 75)
+FLAG 4181: Treasure (Ominous Gemstone x1) (53, 63)
+FLAG 4182: Treasure (Environmental Puzzle Hallucination x1) (34, 55)
+FLAG 4183: Treasure (Phantasmagoria Pouch x1) (53, 20)
+FLAG 4184: Treasure (Dream Soul of the Suffering x1) (75, 13)
+FLAG 4185: Treasure (Bone Scrap x1) (83, 85)
+FLAG 4186: Treasure (Spirit Barrier Sign x1) (102, 90)
+FLAG 4187: Treasure (Moonstone x2) (98, 96)
+FLAG 4188: Treasure (Arde Dagger x1) (109, 131)
+FLAG 4189: Treasure (CatClaw x1) (96, 111)
+FLAG 4190: Treasure (Source of Magic x1) (83, 129)
+FLAG 4191: Treasure (Broken Lead Heart x1) (76, 100)
+FLAG 4192: Treasure (Flowing Dress x1) (71, 107)
+FLAG 4193: Treasure (Flying Machine x1) (67, 85)
+FLAG 4194: Treasure (Lockbox Key x1) (48, 90)
+FLAG 4195: Treasure (Element Flask x3) (54, 103)
+FLAG 4196: Treasure (Sunstone x2) (52, 118)
+FLAG 4197: Treasure (Symbol of Faith x2) (67, 129)
+FLAG 4198: Treasure (Minette Mage's Silvervine x1) (41, 131)
+FLAG 4199: Locked Treasure (Determination Polycrystal x8) (80, 75)
 
 > Anguish of the Lost 3F Relay Circles and Shortcuts
 
 FLAG 4200: 3F Relay unlock
 FLAG 4201: 3F Inner Relay unlock
-FLAG 4206: Final vertical shortcut unlock
-FLAG 4207: Final horizontal shortcut unlock
-FLAG 4208: Halfway vertical shortcut unlock
-FLAG 4209: Halfway horizontal shortcut unlock
+FLAG 4206: Final vertical shortcut unlock (71, 70)
+FLAG 4207: Final horizontal shortcut unlock (70, 71)
+FLAG 4208: Halfway vertical shortcut unlock (79, 78)
+FLAG 4209: Halfway horizontal shortcut unlock (78, 79)
 
 > Anguish of the Lost 3F Event Flags
 
@@ -591,24 +668,24 @@ FLAG 4213: Shortcut miniboss (set to 1 after 4010) (87, 83)
 
 > Anguish of the Lost 3F Treasure Flags
 
-FLAG 4282: Treasure (?)
-FLAG 4283: Treasure (?)
-FLAG 4284: Treasure (?)
-FLAG 4285: Treasure (?)
-FLAG 4286: Treasure (?)
-FLAG 4287: Treasure (?)
+FLAG 4282: Treasure (Illegally Modified Stun Gun x1) (89, 69)
+FLAG 4283: Treasure (Lockbox Key x1) (89, 65)
+FLAG 4284: Treasure (Dream of Illusions x1) (65, 53)
+FLAG 4285: Treasure (Ominous Gemstone x1) (113, 53)
+FLAG 4286: Treasure (Safety Goggles x1) (91, 39)
+FLAG 4287: Treasure (Yin-Yang Shift Stone x1) (89, 42)
 FLAG 4288: Locked Treasure (
   Blue Chemistry Pack x1
   Elysium System x1
   Flowing Dress x1
 ) (92, 56)
-FLAG 4289: Treasure (?)
-FLAG 4290: Treasure (?)
-FLAG 4291: Treasure (?)
-FLAG 4292: Treasure (?)
-FLAG 4293: Treasure (?)
-FLAG 4294: Treasure (?)
-FLAG 4295: Treasure (?)
+FLAG 4289: Treasure (Book of Guidance x1) (84, 73)
+FLAG 4290: Treasure (Dream Soul of the Suffering x1) (89, 29)
+FLAG 4291: Treasure (Pure Sake - Wild Boar x1) (66, 77)
+FLAG 4292: Treasure (Songstress's Apron x1) (37, 97)
+FLAG 4293: Treasure (Club of Hill Giant Strength x1) (48, 110)
+FLAG 4294: Treasure (Extra Atelier Tools x1) (61, 84)
+FLAG 4295: Treasure (Dwarven Axe x1) (69, 85)
 FLAG 4296: Locked Treasure (
   Flying Machine x1
   Yin-Yang Shift Stone x1
@@ -616,9 +693,9 @@ FLAG 4296: Locked Treasure (
   Broken Lead Heart x1
   Pure Sake - Wild Boar x1
 ) (64, 100)
-FLAG 4297: Treasure (?)
-FLAG 4298: Treasure (?)
-FLAG 4299: Treasure (?)
+FLAG 4297: Treasure (Sunstone x2) (61, 121)
+FLAG 4298: Treasure (Moonstone x2) (74, 110)
+FLAG 4299: Treasure (Ninja Palm x1) (85, 97)
 
 > Sorrow of the Fragile 1F Event Flags
 
@@ -630,26 +707,26 @@ FLAG 5014: Shortcut miniboss (set to 1 after 5010) (76, 70)
 
 > Sorrow of the Fragile 1F Treasure Flags
 
-FLAG 5085: Treasure (?)
-FLAG 5086: Treasure (?)
-FLAG 5087: Treasure (?)
-FLAG 5088: Treasure (?)
-FLAG 5089: Treasure (?)
-FLAG 5090: Treasure (?)
+FLAG 5085: Treasure (Venomfly's Scales x1) (93, 47)
+FLAG 5086: Treasure (Book of Guidance x1) (108, 48)
+FLAG 5087: Treasure (Extra Atelier Tools x1) (121, 70)
+FLAG 5088: Treasure (Ominous Gemstone x1) (108, 92)
+FLAG 5089: Treasure (Blue Moonstone x1) (93, 93)
+FLAG 5090: Treasure (Dream of Swiftness x1) (82, 67)
 FLAG 5091: Locked Treasure (
   Coagulated Blood Gem x1
   Demon Core x2
   Hoplite's Spear x1
   Blood-Soaked Scoria x1
 ) (82, 73)
-FLAG 5092: Treasure (?)
-FLAG 5093: Treasure (?)
-FLAG 5094: Treasure (?)
-FLAG 5095: Treasure (?)
-FLAG 5096: Treasure (?)
-FLAG 5097: Treasure (?)
-FLAG 5098: Treasure (?)
-FLAG 5099: Treasure (?)
+FLAG 5092: Treasure (Star Sunstone x1) (54, 48)
+FLAG 5093: Treasure (Lockbox Key x1) (45, 51)
+FLAG 5094: Treasure (Lucky Horseshoe x1) (36, 56)
+FLAG 5095: Treasure (Coagulated Blood Gem x1) (29, 70)
+FLAG 5096: Treasure (Demon Core x1) (36, 84)
+FLAG 5097: Treasure (Frozen Frog x1) (45, 89)
+FLAG 5098: Treasure (Blood-Soaked Scoria x1) (54, 92)
+FLAG 5099: Treasure (Dream Soul of the Fragile x1) (75, 47)
 
 > Sorrow of the Fragile 2F Relay Circles and Shortcuts
 
@@ -676,18 +753,18 @@ FLAG 5117: Puzzle 2 Green Orb pressed status (set to 1 after interacting) (68, 9
 FLAG 5118: Puzzle 4 Green Orb pressed status (set to 1 after interacting) (111, 94)
 FLAG 5119: Puzzle 3 Green Orb pressed status (set to 1 after interacting) (83, 91)
 
-FLAG 5150: Puzzle map illumination trigger (which one?)
-FLAG 5151: Puzzle map illumination trigger (which one?)
-FLAG 5152: Puzzle map illumination trigger (which one?)
-FLAG 5153: Puzzle map illumination trigger (which one?)
-FLAG 5154: Puzzle map illumination trigger (which one?)
-FLAG 5155: Puzzle map illumination trigger (which one?)
+FLAG 5150: Puzzle map illumination trigger (87, 70)
+FLAG 5151: Puzzle map illumination trigger (71, 86)
+FLAG 5152: Puzzle map illumination trigger (95, 74)
+FLAG 5153: Puzzle map illumination trigger (76, 95)
+FLAG 5154: Puzzle map illumination trigger (103, 88)
+FLAG 5155: Puzzle map illumination trigger (89, 103)
 
 > Sorrow of the Fragile 2F Treasure Flags
 
-FLAG 5180: Treasure after Kogasa (?)
-FLAG 5181: Treasure after Kogasa (?)
-FLAG 5182: Locked Treasure after Kogasa (
+FLAG 5180: Treasure (Impact-Resistant Polymer Liquid x1) (118, 76)
+FLAG 5181: Treasure (Lockbox Key x1) (77, 117)
+FLAG 5182: Locked Treasure (
   Cloak of the Bat x1
   Mist Piercer x1
   Hoplite's Spear x1
@@ -695,23 +772,23 @@ FLAG 5182: Locked Treasure after Kogasa (
   Krampus Sack x1
   Sea Hunter x1
 ) (97, 66)
-FLAG 5183: Treasure after Kogasa (?)
-FLAG 5184: Treasure after Kogasa (?)
-FLAG 5185: Treasure after Kogasa (?)
-FLAG 5186: Treasure after Kogasa (?)
-FLAG 5187: Treasure after Kogasa (?)
-FLAG 5188: Treasure after Kogasa (?)
-FLAG 5189: Treasure after Kogasa (?)
-FLAG 5190: Treasure after Kogasa (?)
-FLAG 5191: Treasure before Kogasa (?)
-FLAG 5192: Treasure before Kogasa (?)
-FLAG 5193: Treasure before Kogasa (?)
-FLAG 5194: Treasure before Kogasa (?)
-FLAG 5195: Treasure before Kogasa (?)
-FLAG 5196: Treasure before Kogasa (?)
-FLAG 5197: Treasure before Kogasa (?)
-FLAG 5198: Treasure before Kogasa (?)
-FLAG 5199: Treasure before Kogasa (?)
+FLAG 5183: Treasure (Green Dream x1) (50, 113)
+FLAG 5184: Treasure (Illegal LAN-Connected Yakuza Gun x1) (107, 56)
+FLAG 5185: Treasure (Book of Beginnings x1) (58, 105)
+FLAG 5186: Treasure (Star Sunstone x1) (87, 45)
+FLAG 5187: Treasure (Mist Piercer x1) (73, 58)
+FLAG 5188: Treasure (Plague Doctor Mask x1) (59, 72)
+FLAG 5189: Treasure (Unusual Box x1) (46, 86)
+FLAG 5190: Treasure (Dream Soul of the Fragile x1) (85, 78)
+FLAG 5191: Treasure (Venomfly's Scales x1) (58, 57)
+FLAG 5192: Treasure (Blue Moonstone x1) (63, 37)
+FLAG 5193: Treasure (Demon Core x1) (39, 66)
+FLAG 5194: Treasure (Hoplite's Spear x2) (67, 30)
+FLAG 5195: Treasure (Flowing Dress x1) (54, 43)
+FLAG 5196: Treasure (Demon Core x1) (40, 47)
+FLAG 5197: Treasure (Dream of Vitality x1) (31, 66)
+FLAG 5198: Treasure (Lorica Segmentata x2) (34, 33)
+FLAG 5199: Treasure (Double-Barreled Boomstick x1) (27, 26)
 
 > Sorrow of the Fragile 3F Relay Circles and Shortcuts
 
@@ -724,41 +801,41 @@ FLAG 5202: 3F Inner Relay unlock
 
 FLAG 5210: First visit cutscene (set to 1 after 5010)
 FLAG 5211: Reisen boss fight (set to 1 after 5010) (39, 39)
-FLAG 5212: Puzzle hint cutscene (98, 97)
+FLAG 5212: Puzzle hint cutscene (set to 1 when town loads) (98, 97)
 
 > Sorrow of the Fragile 3F Treasure Flags
 
-FLAG 5277: Treasure (?)
-FLAG 5278: Treasure (?)
-FLAG 5279: Treasure (?)
-FLAG 5280: Treasure (?)
-FLAG 5281: Treasure (?)
-FLAG 5282: Treasure (?)
-FLAG 5283: Treasure (?)
-FLAG 5284: Treasure (?)
-FLAG 5285: Treasure (?)
+FLAG 5277: Treasure (Tamahagane Ingot x5) (54, 117)
+FLAG 5278: Treasure (Broken Lead Heart x1) (114, 69)
+FLAG 5279: Treasure (Plague Doctor Mask x1) (109, 80)
+FLAG 5280: Treasure (Dream of Affection x1) (83, 64)
+FLAG 5281: Treasure (Blue Moonstone x1) (78, 67)
+FLAG 5282: Treasure (Green Dream x1) (82, 71)
+FLAG 5283: Treasure (Plague Doctor Mask x1) (100, 87)
+FLAG 5284: Treasure (Impact-Resistant Polymer Liquid x1) (88, 94)
+FLAG 5285: Treasure (Summon Giga Disc x1) (78, 108)
 FLAG 5286: Locked Treasure (
   Summon Giga Disc x1
   Make-or-Break EM Blade x1
 ) (66, 105)
-FLAG 5287: Treasure (?)
-FLAG 5288: Treasure (?)
-FLAG 5289: Treasure (?)
-FLAG 5290: Treasure (?)
-FLAG 5291: Treasure (?)
-FLAG 5292: Treasure (?)
-FLAG 5293: Treasure (?)
+FLAG 5287: Treasure (Leeuwenhoek Lens x1) (71, 80)
+FLAG 5288: Treasure (Star Sunstone x1) (71, 75)
+FLAG 5289: Treasure (Extra Atelier Tools x1) (37, 87)
+FLAG 5290: Treasure (Healing Blossom x1) (46, 84)
+FLAG 5291: Treasure (Book of Guidance x1) (55, 69)
+FLAG 5292: Treasure (Impact-Resistant Polymer Liquid x1) (49, 71)
+FLAG 5293: Treasure (Lockbox Key x1) (61, 56)
 FLAG 5294: Locked Treasure (
   Plague Doctor Mask x2
   Ninja Palm x1
   Mist Piercer x1
   Illegal LAN-Connected Yakuza Gun x1
 ) (52, 52)
-FLAG 5295: Treasure (?)
-FLAG 5296: Treasure (?)
-FLAG 5297: Treasure (?)
-FLAG 5298: Treasure (?)
-FLAG 5299: Treasure (?)
+FLAG 5295: Treasure (Oiran's Lamentation x1) (53, 51)
+FLAG 5296: Treasure (Krampus Sack x1) (71, 39)
+FLAG 5297: Treasure (Lucky Horseshoe x1) (89, 42)
+FLAG 5298: Treasure (Last Leaf x1) (96, 44)
+FLAG 5299: Treasure (Sea Hunter x1) (109, 38)
 
 > Battleground of the Unforgiven 1F Relay Circles and Shortcuts
 
@@ -771,8 +848,8 @@ FLAG 6012: Shortcut miniboss (set to 1 after 6010) (65, 91)
 
 > Battleground of the Unforgiven 1F Treasure Flags
 
-FLAG 6085: Treasure(?)
-FLAG 6086: Treasure(?)
+FLAG 6085: Treasure (Money x1200) (75, 91)
+FLAG 6086: Treasure (Cloak of the Bat x1) (82, 119)
 FLAG 6087: Locked Treasure (
   Sword, Sorcery & Smokepowder Barrel x1
   Phoenix's Arm x1
@@ -781,18 +858,18 @@ FLAG 6087: Locked Treasure (
   Illegal LAN-Connected Yakuza Gun x1
   Blood-Soaked Scoria x1
 ) (71, 117)
-FLAG 6088: Treasure(?)
-FLAG 6089: Treasure(?)
-FLAG 6090: Treasure(?)
-FLAG 6091: Treasure(?)
-FLAG 6092: Treasure(?)
-FLAG 6093: Treasure(?)
-FLAG 6094: Treasure(?)
-FLAG 6095: Treasure(?)
-FLAG 6096: Treasure(?)
-FLAG 6097: Treasure(?)
-FLAG 6098: Treasure(?)
-FLAG 6099: Treasure(?)
+FLAG 6088: Treasure (Star Sunstone x1) (37, 108)
+FLAG 6089: Treasure (Huscarl's Round Shield x1) (48, 89)
+FLAG 6090: Treasure (Extra Atelier Tools x1) (65, 87)
+FLAG 6091: Treasure (Lockbox Key x1) (72, 83)
+FLAG 6092: Treasure (Blue Moonstone x1) (95, 76)
+FLAG 6093: Treasure (Dream of Carnage x1) (51, 71)
+FLAG 6094: Treasure (Champion's Windbomb x1) (98, 50)
+FLAG 6095: Treasure (Pure Sake - Wild Boar x1) (59, 56)
+FLAG 6096: Treasure (Diamond Edge x1) (63, 44)
+FLAG 6097: Treasure (Illegal LAN-Connected Yakuza Gun x1) (51, 53)
+FLAG 6098: Treasure (Dream Soul of the Unforgiven x1) (63, 100)
+FLAG 6099: Treasure (Blood-Soaked Scoria x1) (77, 60)
 
 > Battleground of the Unforgiven 2F Relay Circles and Shortcuts
 
@@ -810,40 +887,40 @@ FLAG 6113: Orange/Yellow Orb pressed status (set to 1 after interacting) (which 
 
 > Battleground of the Unforgiven 2F Treasure Flags
 
-FLAG 6173: Treasure after Kasen (?)
-FLAG 6174: Treasure before Kasen (?)
-FLAG 6175: Treasure after Kasen (?)
-FLAG 6176: Treasure after Kasen (?)
-FLAG 6177: Treasure after Kasen (?)
-FLAG 6178: Treasure after Kasen (?)
-FLAG 6179: Treasure after Kasen (?)
-FLAG 6180: Locked Treasure after Kasen (
+FLAG 6173: Treasure (Money x2400) (30, 54)
+FLAG 6174: Treasure (Phoenix's Arm x1) (96, 49)
+FLAG 6175: Treasure (Dragon's Breath x1) (27, 75)
+FLAG 6176: Treasure (Love Machine 3322 x1) (31, 75)
+FLAG 6177: Treasure (Sword, Sorcery & Smokepowder Barrel x1) (78, 33)
+FLAG 6178: Treasure (Lucky Horseshoe x1) (68, 33)
+FLAG 6179: Treasure (Blood-Soaked Scoria x1) (56, 36)
+FLAG 6180: Locked Treasure (
   Temple Shooter Card x1
   Whirlwind Mixer Blade x1
 ) (41, 66)
-FLAG 6181: Treasure after Kasen (?)
-FLAG 6182: Treasure after Kasen (?)
-FLAG 6183: Treasure after Kasen (?)
-FLAG 6184: Treasure after Kasen (?)
-FLAG 6185: Treasure before Kasen (?)
-FLAG 6187: Treasure before Kasen (?)
-FLAG 6188: Treasure before Kasen (?)
-FLAG 6189: Treasure before Kasen (?)
-FLAG 6190: Treasure before Kasen (?)
-FLAG 6191: Treasure before Kasen (?)
-FLAG 6192: Treasure before Kasen (?)
-FLAG 6193: Locked Treasure before Kasen (
+FLAG 6181: Treasure (Lockbox Key x1) (64, 43)
+FLAG 6182: Treasure (Dream of Hunting x1) (46, 85)
+FLAG 6183: Treasure (Dragon's Breath x1) (83, 48)
+FLAG 6184: Treasure (Make-or-Break EM Blade x1) (85, 57)
+FLAG 6185: Treasure (Lucky Horseshoe x1) (77, 79)
+FLAG 6187: Treasure (Safety Goggles x1) (84, 115)
+FLAG 6188: Treasure (Pure Sake - Wild Boar x1) (73, 98)
+FLAG 6189: Treasure (Lucky Horseshoe x1) (68, 108)
+FLAG 6190: Treasure (Master's Emblem x1) (67, 116)
+FLAG 6191: Treasure (Double-Barreled Boomstick x1) (67, 114)
+FLAG 6192: Treasure (Twinkling Golden Strawberry x1) (81, 62)
+FLAG 6193: Locked Treasure (
   Flying Machine x1
   Last Leaf x1
   Pure Sake - Wild Boar x2
   Twinkling Golden Strawberry x2
 ) (90, 93)
-FLAG 6194: Treasure before Kasen (?)
-FLAG 6195: Treasure before Kasen (?)
-FLAG 6196: Treasure before Kasen (?)
-FLAG 6197: Treasure before Kasen (?)
-FLAG 6198: Treasure before Kasen (?)
-FLAG 6199: Treasure before Kasen (?)
+FLAG 6194: Treasure (Booster 0.8 x1) (91, 92)
+FLAG 6195: Treasure (Blue Moonstone x1) (89, 75)
+FLAG 6196: Treasure (Phantasmagoria Pouch x1) (111, 69)
+FLAG 6197: Treasure (Safety Goggles x1) (111, 59)
+FLAG 6198: Treasure (Momijihime x1) (106, 86)
+FLAG 6199: Treasure (Flying Machine x1) (61, 84)
 
 > Battleground of the Unforgiven 3F Relay Circles and Shortcuts
 
@@ -859,14 +936,14 @@ FLAG 6213: ??? (set to 1 after 6010)
 
 > Battleground of the Unforgiven 3F Treasure Flags
 
-FLAG 6283: Treasure (?)
-FLAG 6284: Treasure (?)
-FLAG 6285: Treasure (?)
-FLAG 6286: Treasure (?)
-FLAG 6287: Treasure (?)
-FLAG 6288: Treasure (?)
-FLAG 6289: Treasure (?)
-FLAG 6290: Treasure (?)
+FLAG 6283: Treasure (Extra Atelier Tools x1) (47, 50)
+FLAG 6284: Treasure (Sword, Sorcery & Smokepowder Barrel x1) (96, 44)
+FLAG 6285: Treasure (Phoenix's Arm x1) (47, 96)
+FLAG 6286: Treasure (Thief Gloves x3) (93, 96)
+FLAG 6287: Treasure (Dragon's Breath x1) (34, 37)
+FLAG 6288: Treasure (Book of Guidance x1) (105, 38)
+FLAG 6289: Treasure (Star Sunstone x1) (105, 89)
+FLAG 6290: Treasure (Immortal Salamander Scale x1) (35, 89)
 FLAG 6291: Locked Treasure (
   Love Machine 3322 x1
   Huscarl's Round Shield x1
@@ -874,14 +951,14 @@ FLAG 6291: Locked Treasure (
   Summon Giga Disc x1
   Battle Dress x1
 ) (86, 78)
-FLAG 6292: Treasure (?)
-FLAG 6293: Treasure (?)
-FLAG 6294: Treasure (?)
-FLAG 6295: Treasure (?)
-FLAG 6296: Treasure (?)
-FLAG 6297: Treasure (?)
-FLAG 6298: Treasure (?)
-FLAG 6299: Treasure (?)
+FLAG 6292: Treasure (Sea Hunter x2) (106, 73)
+FLAG 6293: Treasure (Blue Moonstone x1) (70, 37)
+FLAG 6294: Treasure (Mist Piercer x1) (34, 73)
+FLAG 6295: Treasure (Lockbox Key x1) (54, 68)
+FLAG 6296: Treasure (Battle Dress x1) (70, 109)
+FLAG 6297: Treasure (Sublime Cap x1) (76, 67)
+FLAG 6298: Treasure (Potion of Healing x1) (64, 67)
+FLAG 6299: Treasure (Dream Soul of the Unforgiven x1) (64, 79)
 
 > Prison of the Solitary 1F Event Flags
 
@@ -891,10 +968,10 @@ FLAG 7012: Shortcut miniboss (set to 1 after 7010) (107, 104)
 
 > Prison of the Solitary 1F Treasure Flags
 
-FLAG 7088: Treasure (?)
-FLAG 7089: Treasure (?)
-FLAG 7090: Treasure (?)
-FLAG 7091: Treasure (?)
+FLAG 7088: Treasure (Stomped Hoarfrost of the Tarnished x1) (46, 63)
+FLAG 7089: Treasure (Lockbox Key x1) (63, 46)
+FLAG 7090: Treasure (Book of Guidance x1) (73, 56)
+FLAG 7091: Treasure (Dream of Illusions x1) (55, 77)
 FLAG 7092: Locked Treasure (
   Huscarl's Round Shield x1
   Coagulated Blood Gem x1
@@ -903,13 +980,13 @@ FLAG 7092: Locked Treasure (
   Joy Capsule x1
   Manly Dragon Clothes x1
 ) (65, 65)
-FLAG 7093: Treasure (?)
-FLAG 7094: Treasure (?)
-FLAG 7095: Treasure (?)
-FLAG 7096: Treasure (?)
-FLAG 7097: Treasure (?)
-FLAG 7098: Treasure (?)
-FLAG 7099: Treasure (?)
+FLAG 7093: Treasure (Coagulated Blood Gem x1) (74, 74)
+FLAG 7094: Treasure (Star Sunstone x1) (52, 107)
+FLAG 7095: Treasure (Blue Moonstone x1) (107, 52)
+FLAG 7096: Treasure (Extra Atelier Tools x1) (70, 96)
+FLAG 7097: Treasure (Flowing Dress x1) (96, 70)
+FLAG 7098: Treasure (Coveted Ice Sword x1) (78, 96)
+FLAG 7099: Treasure (Dream Soul of the Solitude x1) (96, 78)
 
 > Prison of the Solitary 2F Relay Circles and Shortcuts
 
@@ -923,11 +1000,11 @@ FLAG 7111: Sakuya boss fight (set to 1 after 7010)
 
 > Prison of the Solitary 2F Treasure Flags
 
-FLAG 7176: Treasure after Sakuya (?)
-FLAG 7177: Treasure after Sakuya (?)
-FLAG 7178: Treasure after Sakuya (?)
-FLAG 7179: Treasure after Sakuya (?)
-FLAG 7180: Locked Treasure after Sakuya (
+FLAG 7176: Treasure (Dream of Wisdom x1) (47, 70)
+FLAG 7177: Treasure (Summon Giga Disc x1) (59, 58)
+FLAG 7178: Treasure (Star Sunstone x1) (41, 62)
+FLAG 7179: Treasure (Blue Moonstone x1) (62, 40)
+FLAG 7180: Locked Treasure (
   Coveted Ice Sword x1
   Blue Chemistry Pack x1
   Stomped Hoarfrost of the Tarnished x1
@@ -935,28 +1012,28 @@ FLAG 7180: Locked Treasure after Sakuya (
   Sublime Cap x1
   Summon Giga Disc x1
 ) (73, 37)
-FLAG 7181: Treasure after Sakuya (?)
-FLAG 7182: Treasure after Sakuya (?)
-FLAG 7183: Treasure after Sakuya (?)
-FLAG 7184: Locked Treasure after Sakuya (
+FLAG 7181: Treasure (Joy Capsule x1) (72, 58)
+FLAG 7182: Treasure (Sublime Cap x1) (80, 58)
+FLAG 7183: Treasure (Plague Doctor Mask x1) (92, 57)
+FLAG 7184: Locked Treasure (
   Lion's Pride x1
   Death God's Rocket Launcher x1
 ) (45, 67)
-FLAG 7185: Treasure after Sakuya (?)
-FLAG 7186: Treasure after Sakuya (?)
-FLAG 7187: Treasure after Sakuya (?)
-FLAG 7188: Treasure after Sakuya (?)
-FLAG 7189: Treasure after Sakuya (?)
-FLAG 7190: Treasure after Sakuya (?)
-FLAG 7191: Treasure before Sakuya (?)
-FLAG 7192: Treasure before Sakuya (?)
-FLAG 7193: Treasure before Sakuya (?)
-FLAG 7194: Treasure before Sakuya (?)
-FLAG 7195: Treasure before Sakuya (?)
-FLAG 7196: Treasure before Sakuya (?)
-FLAG 7197: Treasure before Sakuya (?)
-FLAG 7198: Treasure before Sakuya (?)
-FLAG 7199: Treasure before Sakuya (?)
+FLAG 7185: Treasure (Venomfly's Scales x1) (41, 82)
+FLAG 7186: Treasure (Book of Beginnings x1) (57, 101)
+FLAG 7187: Treasure (Tokyo Metronome x1) (58, 81)
+FLAG 7188: Treasure (Lion's Pride x1) (57, 76)
+FLAG 7189: Treasure (Stomped Hoarfrost of the Tarnished x1) (58, 71)
+FLAG 7190: Treasure (Frozen Eye x1) (40, 44)
+FLAG 7191: Treasure (Ochimizu Flask x3) (79, 79)
+FLAG 7192: Treasure (Blue Chemistry Pack x1) (83, 83)
+FLAG 7193: Treasure (Oiran's Lamentation x1) (83, 107)
+FLAG 7194: Treasure (Stomped Hoarfrost of the Tarnished x1) (107, 83)
+FLAG 7195: Treasure (Lockbox Key x1) (89, 89)
+FLAG 7196: Treasure (Frozen Frog x2) (107, 107)
+FLAG 7197: Treasure (Unusual Box x1) (101, 101)
+FLAG 7198: Treasure (Oiran's Lamentation x1) (100, 119)
+FLAG 7199: Treasure (Coveted Ice Sword x1) (119, 100)
 
 > Prison of the Solitary 3F Relay Circles and Shortcuts
 
@@ -972,18 +1049,18 @@ FLAG 7213: Shortcut miniboss (set to 1 after 7010) (54, 62)
 
 > Prison of the Solitary 3F Treasure Flags
 
-FLAG 7284: Treasure (?)
-FLAG 7285: Treasure (?)
-FLAG 7286: Treasure (?)
-FLAG 7287: Treasure (?)
-FLAG 7288: Treasure (?)
-FLAG 7289: Treasure (?)
-FLAG 7290: Treasure (?)
-FLAG 7291: Treasure (?)
-FLAG 7292: Treasure (?)
-FLAG 7293: Treasure (?)
-FLAG 7294: Treasure (?)
-FLAG 7295: Treasure (?)
+FLAG 7284: Treasure (Whirlwind Mixer Blade x1) (108, 108)
+FLAG 7285: Treasure (Dream of Protection x1) (90, 113)
+FLAG 7286: Treasure (Star Sunstone x1) (92, 79)
+FLAG 7287: Treasure (Blue Moonstone x1) (79, 92)
+FLAG 7288: Treasure (Extra Atelier Tools x1) (82, 95)
+FLAG 7289: Treasure (Venomfly's Scales x1) (105, 58)
+FLAG 7290: Treasure (Lockbox Key x1) (97, 50)
+FLAG 7291: Treasure (Summon Giga Disc x1) (91, 67)
+FLAG 7292: Treasure (Book of Guidance x1) (71, 97)
+FLAG 7293: Treasure (Timekeeping Crystal Oscillator x1) (58, 105)
+FLAG 7294: Treasure (Temple Shooter Card x1) (49, 97)
+FLAG 7295: Treasure (Blue Chemistry Pack x1) (74, 74)
 FLAG 7296: Locked Treasure (
   Flowing Dress x1
   Bangle of the Star Realm x1
@@ -992,9 +1069,9 @@ FLAG 7296: Locked Treasure (
   Summon Giga Disc x1
   Elysium System x1
 ) (71, 54)
-FLAG 7297: Treasure (?)
-FLAG 7298: Treasure (?)
-FLAG 7299: Treasure (?)
+FLAG 7297: Treasure (Black Hole Ocarina x1) (54, 71)
+FLAG 7298: Treasure (Elysium System x1) (90, 106)
+FLAG 7299: Treasure (Dream Soul of the Solitude x1) (101, 94)
 
 > Fleeting Phantasmagoric Utopia 1F Event Flags
 
@@ -1003,15 +1080,16 @@ FLAG 8011: 5 Gaps boss fight (set to 1 after 148) (41, 69)
 FLAG 8012: Red Orb pressed status (set to 1 after interacting) (66, 75)
 FLAG 8013: Green Orb pressed status (set to 1 after interacting) (66, 69)
 FLAG 8014: Blue Orb pressed status (set to 1 after interacting) (66, 63)
-FLAG 8015: ??? (set to 1 after 8010)
-FLAG 8016: ??? (set to 1 after 8010)
+FLAG 8015: Kaguya recruit cutscene (set to 1 after 8010) (41, 64)
+FLAG 8016: Shortcut miniboss (set to 1 after 8010) (42, 74)
 
 > Fleeting Phantasmagoric Utopia 1F Treasure Flags
 
-FLAG 8090: Treasure (?)
-FLAG 8091: Treasure (?)
-FLAG 8092: Treasure (?)
-FLAG 8093: Treasure (?)
+FLAG 8089: Treasure (Divine Vessel x1) (20, 73)
+FLAG 8090: Treasure (Book of Guidance x1) (87, 36)
+FLAG 8091: Treasure (Dream of Energy x1) (87, 102)
+FLAG 8092: Treasure (Blue Moonstone x2) (79, 47)
+FLAG 8093: Treasure (Star Sunstone x2) (79, 91)
 FLAG 8094: Locked Treasure (
   Twinkling Golden Strawberry x1
   Make-or-Break EM Blade x1
@@ -1020,16 +1098,16 @@ FLAG 8094: Locked Treasure (
   Battle Dress x1
   Joy Capsule x1
 ) (53, 36)
-FLAG 8095: Treasure (?)
-FLAG 8096: Treasure (?)
-FLAG 8097: Treasure (?)
-FLAG 8098: Treasure (?)
-FLAG 8099: Treasure (?)
+FLAG 8095: Treasure (Lockbox Key x1) (53, 102)
+FLAG 8096: Treasure (Extra Atelier Tools x1) (38, 78)
+FLAG 8097: Treasure (Joy Capsule x1) (116, 59)
+FLAG 8098: Treasure (Defense Staff x1) (38, 63)
+FLAG 8099: Treasure (Dream Soul of the Paradise-Yearning x2) (107, 69)
 
 > Fleeting Phantasmagoric Utopia 2F Relay Circles and Shortcuts
 
 FLAG 8100: 2F Relay unlock
-FLAG 8109: Shortcut before Byakuren
+FLAG 8109: Shortcut before Byakuren (71, 72)
 
 > Fleeting Phantasmagoric Utopia 2F Event Flags
 
@@ -1040,7 +1118,7 @@ FLAG 8113: Byakuren boss fight (set to 1 after 8010) (67, 67)
 
 > Fleeting Phantasmagoric Utopia 2F Treasure Flags
 
-FLAG 8184: Treasure (?)
+FLAG 8184: Treasure (Spirit Barrier Sign x1) (122, 58)
 FLAG 8185: Locked Treasure (
   Flying Machine x2
   Yin-Yang Shift Stone x2
@@ -1049,27 +1127,27 @@ FLAG 8185: Locked Treasure (
   Heavy EM Worm Cannon x1
   Defense Staff x1
 ) (122, 92)
-FLAG 8186: Treasure (?)
-FLAG 8187: Treasure (?)
-FLAG 8188: Treasure (?)
-FLAG 8189: Treasure (?)
-FLAG 8190: Treasure (?)
-FLAG 8191: Treasure (?)
-FLAG 8192: Treasure (?)
-FLAG 8193: Treasure (?)
-FLAG 8194: Treasure (?)
-FLAG 8195: Treasure (?)
-FLAG 8196: Treasure (?)
-FLAG 8197: Treasure (?)
-FLAG 8198: Treasure (?)
-FLAG 8199: Treasure (?)
+FLAG 8186: Treasure (Phantasmagoria Pouch x1) (108, 75)
+FLAG 8187: Treasure (Dream of Affection x1) (100, 47)
+FLAG 8188: Treasure (Blue Moonstone x2) (100, 103)
+FLAG 8189: Treasure (Flying Machine x1) (84, 93)
+FLAG 8190: Treasure (Safety Goggles x1) (84, 84)
+FLAG 8191: Treasure (Book of Beginnings x1) (80, 72)
+FLAG 8192: Treasure (Book of Discipline x1) (70, 78)
+FLAG 8193: Treasure (838861 Casino Coins x1) (66, 57)
+FLAG 8194: Treasure (Yin-Yang Shift Stone x1) (50, 47)
+FLAG 8195: Treasure (Star Sunstone x2) (50, 103)
+FLAG 8196: Treasure (Heavy EM Worm Cannon x1) (42, 75)
+FLAG 8197: Treasure (Lockbox Key x1) (27, 58)
+FLAG 8198: Treasure (Spirit Barrier Sign x1) (27, 92)
+FLAG 8199: Treasure (Temple Shooter Card x1) (75, 105)
 
 > Fleeting Phantasmagoric Utopia 3F Relay Circles and Shortcuts
 
 FLAG 8200: 3F Relay unlock
 FLAG 8201: 3F Village Relay unlock
 FLAG 8202: 3F Inner Relay unlock
-FLAG 8209: Shortcut before village
+FLAG 8209: Shortcut before village (40, 73)
 
 > Fleeting Phantasmagoric Utopia 3F Event Flags
 
@@ -1080,35 +1158,35 @@ FLAG 8213: Yukari boss fight (set to 1 after 8010) (78, 38)
 
 > Fleeting Phantasmagoric Utopia 3F Treasure Flags
 
-FLAG 8284: Treasure after village (?)
-FLAG 8285: Treasure after village (?)
-FLAG 8286: Treasure after village (?)
-FLAG 8287: Treasure after village (?)
-FLAG 8288: Treasure after village (?)
+FLAG 8284: Treasure (Book of Discipline x1) (110, 47)
+FLAG 8285: Treasure (Blue Moonstone x2) (110, 101)
+FLAG 8286: Treasure (Twinkling Golden Strawberry x1) (123, 74)
+FLAG 8287: Treasure (Extra Atelier Tools x1) (89, 47)
+FLAG 8288: Treasure (Battle Dress x1) (89, 101)
 FLAG 8289: Locked Treasure (
   Glaive of Pain x1
   Ouroboros Loop x1
 ) (91, 74)
-FLAG 8290: Treasure after village (?)
-FLAG 8291: Treasure after village (?)
-FLAG 8292: Treasure after village (?)
-FLAG 8293: Treasure after village (?)
-FLAG 8294: Treasure before village (?)
+FLAG 8290: Treasure (Bangle of the Star Realm x1) (78, 92)
+FLAG 8291: Treasure (Make-or-Break EM Blade x1) (78, 114)
+FLAG 8292: Treasure (Manly Dragon Clothes x1) (55, 58)
+FLAG 8293: Treasure (True Sword of the Forest x1) (55, 91)
+FLAG 8294: Treasure (Lockbox Key x1) (45, 81)
 FLAG 8295: Locked Treasure (
   838861 Casino Coins x1
   Joy Capsule x1
   True Sword of the Forest x2
 ) (44, 56)
-FLAG 8296: Treasure before village (?)
-FLAG 8297: Treasure before village (?)
-FLAG 8298: Treasure before village (?)
-FLAG 8299: Treasure after village (?)
+FLAG 8296: Treasure (Dream of Wisdom x1) (66, 56)
+FLAG 8297: Treasure (Star Sunstone x2) (66, 92)
+FLAG 8298: Treasure (Book of Guidance x1) (44, 92)
+FLAG 8299: Treasure (Dream Soul of the Paradise-Yearning x2) (136, 74)
 
 > Great Nightmare of Phantasmagoria 1F Relay Circles and Shortcuts
 
-FLAG 9006: Shortcut after Sagume recruit (?)
+FLAG 9006: Shortcut after Sagume recruit (53, 83)
 FLAG 9007: Shortcut before Jigokudani fight (75, 84)
-FLAG 9008: Shortcut after Sagume recruit (?)
+FLAG 9008: Shortcut after Sagume recruit (86, 79)
 FLAG 9009: Shortcut before Sagume recruit (84, 75)
 
 > Great Nightmare of Phantasmagoria 1F Event Flags
@@ -1119,90 +1197,90 @@ FLAG 9012: Jigokudani boss fight (set to 1 after 9010) (80, 86)
 
 > Great Nightmare of Phantasmagoria 1F Treasure Flags
 
-FLAG 9072: Treasure before Sagume (?)
-FLAG 9073: Treasure before Sagume (?)
-FLAG 9074: Treasure before Sagume (?)
-FLAG 9075: Treasure before Sagume (?)
-FLAG 9076: Treasure before Sagume (?)
-FLAG 9077: Treasure before Sagume (?)
-FLAG 9078: Treasure before Sagume (?)
-FLAG 9079: Treasure before Sagume (?)
-FLAG 9080: Treasure before Sagume (?)
+FLAG 9072: Treasure (Book of Discipline x1) (53, 66)
+FLAG 9073: Treasure (Dream of Energy x1) (41, 58)
+FLAG 9074: Treasure (Last Leaf x5) (50, 50)
+FLAG 9075: Treasure (Dwarven Axe x1) (55, 55)
+FLAG 9076: Treasure (Master's Emblem x1) (40, 40)
+FLAG 9077: Treasure (Lion's Pride x1) (75, 43)
+FLAG 9078: Treasure (Sword, Sorcery & Smokepowder Barrel x3) (75, 47)
+FLAG 9079: Treasure (Star Sunstone x2) (94, 47)
+FLAG 9080: Treasure (Phoenix's Arm x3) (110, 40)
 FLAG 9081: Locked Treasure (Chaos Fragment x5) (101, 53)
-FLAG 9082: Treasure before Sagume (?)
-FLAG 9083: Treasure before Sagume (?)
-FLAG 9084: Treasure before Sagume (?)
-FLAG 9085: Treasure after Sagume (?)
-FLAG 9086: Treasure after Sagume (?)
-FLAG 9087: Treasure after Sagume (?)
+FLAG 9082: Treasure (Dragon's Breath x1) (91, 59)
+FLAG 9083: Treasure (Dream of Sorcery x1) (75, 66)
+FLAG 9084: Treasure (Illegal LAN-Connected Yakuza Gun x3) (97, 66)
+FLAG 9085: Treasure (Secret Red Shoulder Files x1) (105, 73)
+FLAG 9086: Treasure (Determination Monocrystal x1) (105, 91)
+FLAG 9087: Treasure (Dragon's Breath x1) (88, 88)
 FLAG 9088: Locked Treasure (
   Guiding Moonlight x1
   Leonid Progenitor x1
 ) (98, 98)
-FLAG 9089: Treasure after Sagume (?)
-FLAG 9090: Treasure after Sagume (?)
-FLAG 9091: Treasure after Sagume (?)
-FLAG 9092: Treasure after Sagume (?)
-FLAG 9093: Treasure after Sagume (?)
-FLAG 9094: Treasure after Sagume (?)
-FLAG 9095: Treasure after Sagume (?)
-FLAG 9096: Treasure after Sagume (?)
-FLAG 9097: Treasure after Sagume (?)
-FLAG 9098: Treasure after Sagume (?)
-FLAG 9099: Treasure after Sagume (?)
+FLAG 9089: Treasure (Manly Dragon Clothes x1) (110, 110)
+FLAG 9090: Treasure (Wolfram Steel Ingot x2) (83, 105)
+FLAG 9091: Treasure (Ouroboros Loop x1) (75, 107)
+FLAG 9092: Treasure (Lockbox Key x1) (75, 90)
+FLAG 9093: Treasure (Blue Moonstone x2) (61, 89)
+FLAG 9094: Treasure (Getitup! x1) (44, 85)
+FLAG 9095: Treasure (Book of Guidance x1) (47, 96)
+FLAG 9096: Treasure (Love Machine 3322 x1) (54, 103)
+FLAG 9097: Treasure (Gensokyo Fragment x1) (52, 98)
+FLAG 9098: Treasure (Chaos Fragment x1) (40, 110)
+FLAG 9099: Treasure (Extra Atelier Tools x1) (59, 100)
 
 > Great Nightmare of Phantasmagoria 2F Relay Circles and Shortcuts
 
 FLAG 9100: 2F Relay unlock
 FLAG 9101: 2F Inner Relay unlock
-FLAG 9108: Halfway point shortcut (?)
-FLAG 9109: Halfway point shortcut (?)
+FLAG 9108: Halfway point shortcut (81, 86)
+FLAG 9109: Halfway point shortcut (81, 64)
 
 > Great Nightmare of Phantasmagoria 2F Event Flags
 
 FLAG 9110: Sumireko flashback cutscene (set to 1 after 9010)
-FLAG 9111: Tower of Babel boss fight (75, 75)
+FLAG 9111: Tower of Babel boss fight (set to 1 after 9010) (75, 75)
 
 > Great Nightmare of Phantasmagoria 2F Treasure Flags
 
 FLAG 9165: Locked Treasure (Determination Monocrystal x12) (102, 48)
-FLAG 9166: Treasure before halfway point (?)
-FLAG 9167: Treasure before halfway point (?)
-FLAG 9168: Treasure before halfway point (?)
-FLAG 9169: Treasure before halfway point (?)
-FLAG 9170: Treasure before halfway point (?)
-FLAG 9171: Treasure before halfway point (?)
-FLAG 9172: Treasure before halfway point (?)
-FLAG 9173: Treasure after halfway point (?)
-FLAG 9174: Treasure after halfway point (?)
-FLAG 9175: Treasure after halfway point (?)
-FLAG 9176: Treasure after halfway point (?)
-FLAG 9177: Treasure after halfway point (?)
-FLAG 9178: Treasure after halfway point (?)
-FLAG 9179: Treasure after halfway point (?)
-FLAG 9180: Treasure after halfway point (?)
-FLAG 9181: Treasure after halfway point (?)
-FLAG 9182: Treasure before halfway point (?)
-FLAG 9183: Treasure before halfway point (?)
-FLAG 9184: Treasure before halfway point (?)
-FLAG 9185: Treasure before halfway point (?)
-FLAG 9186: Treasure before halfway point (?)
-FLAG 9187: Treasure before halfway point (?)
-FLAG 9188: Treasure before halfway point (?)
-FLAG 9189: Treasure before halfway point (?)
+FLAG 9166: Treasure (Star Sunstone x2) (86, 27)
+FLAG 9167: Treasure (Blue Moonstone x2) (102, 27)
+FLAG 9168: Treasure (Dream of Illusions x1) (117, 33)
+FLAG 9169: Treasure (Heavy EM Worm Cannon x1) (86, 43)
+FLAG 9170: Treasure (Temple Shooter Card x1) (123, 68)
+FLAG 9171: Treasure (Chaos Fragment x1) (126, 75)
+FLAG 9172: Treasure (Lockbox Key x1) (120, 75)
+FLAG 9173: Treasure (Whirlwind Mixer Blade x1) (75, 25)
+FLAG 9174: Treasure (Book of Beginnings x1) (48, 23)
+FLAG 9175: Treasure (Dream Tree Sap x4) (56, 36)
+FLAG 9176: Treasure (Book of Discipline x1) (39, 39)
+FLAG 9177: Treasure (Determination Monocrystal x1) (19, 56)
+FLAG 9178: Treasure (Tokyo Metronome x1) (27, 44)
+FLAG 9179: Treasure (Enigma Machine x5) (39, 64)
+FLAG 9180: Treasure (Joy Capsule x1) (35, 72)
+FLAG 9181: Treasure (Leonid Progenitor x1) (26, 75)
+FLAG 9182: Treasure (Dream of Vitality x1) (123, 82)
+FLAG 9183: Treasure (Stormy Imperial Topaz x4) (115, 94)
+FLAG 9184: Treasure (Gensokyo Fragment x1) (105, 105)
+FLAG 9185: Treasure (Illegally Modified Stun Gun x1) (121, 100)
+FLAG 9186: Treasure (Momijihime x5) (99, 99)
+FLAG 9187: Treasure (Money x21200) (114, 114)
+FLAG 9188: Treasure (Battle Dress x1) (102, 127)
+FLAG 9189: Treasure (Big Kedama Mustache x3) (82, 123)
 FLAG 9190: Locked Treasure (
   Supreme Snake Oil x1
   Mythical Cluster Rocket Rail x1
 ) (94, 115)
-FLAG 9191: Treasure after halfway point (?)
-FLAG 9192: Treasure after halfway point (?)
-FLAG 9193: Treasure after halfway point (?)
-FLAG 9194: Treasure after halfway point (?)
-FLAG 9195: Treasure after halfway point (?)
-FLAG 9196: Treasure after halfway point (?)
-FLAG 9197: Treasure after halfway point (?)
-FLAG 9198: Treasure after halfway point (?)
-FLAG 9199: Treasure after halfway point (?)
+FLAG 9191: Treasure (Money x23400) (71, 75)
+FLAG 9192: Treasure (Ninja Palm x5) (64, 128)
+FLAG 9193: Treasure (Twinkling Golden Strawberry x1) (56, 124)
+FLAG 9194: Treasure (Juicy Queenbeet x1) (48, 128)
+FLAG 9195: Treasure (Double-Edged Spatha x1) (27, 124)
+FLAG 9196: Treasure (Amrita Flask x2) (40, 110)
+FLAG 9197: Treasure (Dwarven Axe x1) (23, 102)
+FLAG 9198: Treasure (Determination Monocrystal x1) (23, 86)
+FLAG 9199: Treasure (Oni Panties x5) (35, 95)
 
 > Great Nightmare of Phantasmagoria 3F Relay Circles and Shortcuts
 
@@ -1213,93 +1291,97 @@ FLAG 9209: Halfway point shortcut (78, 76)
 > Great Nightmare of Phantasmagoria 3F Event Flags
 
 FLAG 9210: Sumireko flashback cutscene (set to 1 after 9010)
-FLAG 9211: Nazca Lines boss fight (69, 65)
+FLAG 9211: Nazca Lines boss fight (set to 1 after 9010) (69, 65)
 
 > Great Nightmare of Phantasmagoria 3F Treasure Flags
 
-FLAG 9262: Treasure after halfway point (?)
-FLAG 9263: Treasure before halfway point (?)
-FLAG 9264: Treasure before halfway point (?)
-FLAG 9265: Treasure before halfway point (?)
-FLAG 9266: Treasure before halfway point (?)
-FLAG 9267: Treasure before halfway point (?)
-FLAG 9268: Treasure before halfway point (?)
-FLAG 9269: Treasure before halfway point (?)
-FLAG 9270: Treasure before halfway point (?)
-FLAG 9271: Treasure before halfway point (?)
+FLAG 9262: Treasure (Big Kedama Mustache x1) (75, 79)
+FLAG 9263: Treasure (Determination Monocrystal x1) (82, 99)
+FLAG 9264: Treasure (Chaos Fragment x1) (63, 102)
+FLAG 9265: Treasure (Money x24000) (71, 90)
+FLAG 9266: Treasure (Coveted Ice Sword x3) (73, 118)
+FLAG 9267: Treasure (Black Hole Ocarina x1) (82, 120)
+FLAG 9268: Treasure (Flowering Emerald x5) (98, 122)
+FLAG 9269: Treasure (Mythical Cluster Rocket Rail x1) (126, 122)
+FLAG 9270: Treasure (Elysium System x1) (122, 126)
+FLAG 9271: Treasure (Dragon's Whisker x3) (117, 117)
 FLAG 9272: Locked Treasure (Gensokyo Fragment x5) (122, 98)
-FLAG 9273: Treasure before halfway point (?)
-FLAG 9274: Treasure before halfway point (?)
-FLAG 9275: Treasure before halfway point (?)
-FLAG 9276: Treasure before halfway point (?)
-FLAG 9277: Treasure before halfway point (?)
-FLAG 9278: Treasure before halfway point (?)
-FLAG 9279: Treasure before halfway point (?)
-FLAG 9280: Treasure before halfway point (?)
-FLAG 9281: Treasure before halfway point (?)
-FLAG 9282: Treasure after halfway point (?)
-FLAG 9283: Treasure after halfway point (?)
-FLAG 9284: Treasure after halfway point (?)
-FLAG 9285: Treasure after halfway point (?)
-FLAG 9286: Treasure after halfway point (?)
-FLAG 9287: Treasure after halfway point (?)
-FLAG 9288: Treasure after halfway point (?)
-FLAG 9289: Treasure after halfway point (?)
-FLAG 9290: Treasure after halfway point (?)
-FLAG 9291: Treasure after halfway point (?)
-FLAG 9292: Treasure after halfway point (?)
-FLAG 9293: Treasure after halfway point (?)
-FLAG 9294: Treasure after halfway point (?)
-FLAG 9295: Treasure after halfway point (?)
-FLAG 9296: Treasure after halfway point (?)
+FLAG 9273: Treasure (Wolfram Steel Ingot x2) (96, 81)
+FLAG 9274: Treasure (Lockbox Key x1) (108, 81)
+FLAG 9275: Treasure (Manly Dragon Clothes x1) (114, 75)
+FLAG 9276: Treasure (Book of Guidance x1) (118, 74)
+FLAG 9277: Treasure (Blue Moonstone x2) (109, 68)
+FLAG 9278: Treasure (Getitup! x1) (102, 63)
+FLAG 9279: Treasure (Frozen Eye x1) (99, 76)
+FLAG 9280: Treasure (Juicy Queenbeet x1) (84, 74)
+FLAG 9281: Treasure (Gensokyo Fragment x1) (83, 85)
+FLAG 9282: Treasure (Dream of Hunting x1) (37, 75)
+FLAG 9283: Treasure (Stomped Hoarfrost of the Tarnished x3) (49, 67)
+FLAG 9284: Treasure (Freezing Star Sapphire x5) (49, 87)
+FLAG 9285: Treasure (Whirlwind Mixer Blade x1) (21, 59)
+FLAG 9286: Treasure (Unusual Box x2) (33, 47)
+FLAG 9287: Treasure (Dream of Carnage x1) (52, 52)
+FLAG 9288: Treasure (Titan Steel Ingot x4) (40, 40)
+FLAG 9289: Treasure (Star Sunstone x2) (29, 67)
+FLAG 9290: Treasure (Potion of Healing x1) (33, 71)
+FLAG 9291: Treasure (Extra Atelier Tools x1) (27, 27)
+FLAG 9292: Treasure (Make-or-Break EM Blade x1) (47, 33)
+FLAG 9293: Treasure (Money x20000) (59, 21)
+FLAG 9294: Treasure (Lion's Pride x1) (56, 56)
+FLAG 9295: Treasure (Potion of Healing x1) (87, 49)
+FLAG 9296: Treasure (Determination Monocrystal x1) (72, 56)
 FLAG 9297: Locked Treasure (
   Aleksander's Magic Meteor x1
   Victory Cry x1
 ) (78, 56)
-FLAG 9298: Treasure after halfway point (?)
-FLAG 9299: Treasure after halfway point (?)
+FLAG 9298: Treasure (Book of Discipline x1) (73, 42)
+FLAG 9299: Treasure (838861 Casino Coins x1) (81, 33)
 
 > Great Nightmare of Phantasmagoria 4F Relay Circles and Shortcuts
 
 FLAG 9300: 4F Relay unlock
 FLAG 9301: 4F Inner Relay unlock
-FLAG 9308: Blue orb shortcut unlock
-FLAG 9309: Red orb shortcut unlock
+FLAG 9308: Blue orb shortcut unlock (69, 75)
+FLAG 9309: Red orb shortcut unlock (75, 69)
 
 > Great Nightmare of Phantasmagoria 4F Event Flags
 
 FLAG 9310: Sumireko flashback cutscene (set to 1 after 9010)
-FLAG 9311: Sumireko boss fight (?, ?)
+FLAG 9311: Sumireko boss fight (set to 1 after 9010) (14, 14)
 FLAG 9312: Red orb activate event (75, 67)
 FLAG 9313: Blue orb activate event (67, 75)
 
 > Great Nightmare of Phantasmagoria 4F Treasure Flags
 
-FLAG 9378: Treasure (?)
-FLAG 9379: Treasure (?)
-FLAG 9380: Treasure (?)
-FLAG 9381: Treasure (?)
-FLAG 9382: Treasure (?)
-FLAG 9383: Treasure (?)
-FLAG 9384: Treasure (?)
-FLAG 9385: Treasure (?)
+FLAG 9378: Treasure (Last Leaf x1) (41, 41)
+FLAG 9379: Treasure (Gensokyo Fragment x1) (57, 57)
+FLAG 9380: Treasure (Kiss of Blessing x1) (57, 67)
+FLAG 9381: Treasure (Star Sunstone x2) (37, 73)
+FLAG 9382: Treasure (Chaos Fragment x1) (57, 80)
+FLAG 9383: Treasure (Defense Staff x1) (57, 93)
+FLAG 9384: Treasure (Book of Beginnings x1) (75, 115)
+FLAG 9385: Treasure (Book of Discipline x1) (75, 108)
 FLAG 9386: Locked Treasure (
-  Battle Talent x1
-  Battle Prodigy x1
+  Awakening Stone - Battle Talent x1
+  Awakening Stone - Battle Prodigy x1
 ) (75, 103)
-FLAG 9387: Treasure (?)
-FLAG 9388: Treasure (?)
-FLAG 9389: Treasure (?)
-FLAG 9390: Treasure (?)
-FLAG 9391: Treasure (?)
-FLAG 9392: Treasure (?)
-FLAG 9393: Treasure (?)
-FLAG 9394: Treasure (?)
-FLAG 9395: Treasure (?)
-FLAG 9396: Treasure (?)
-FLAG 9397: Treasure (?)
-FLAG 9398: Treasure (?)
-FLAG 9399: Treasure (?)
+FLAG 9387: Treasure (Celestial's Hagoromo x3) (93, 93)
+FLAG 9388: Treasure (Green Dream x2) (97, 110)
+FLAG 9389: Treasure (Dream of Protection x1) (104, 111)
+FLAG 9390: Treasure (Dream of Swiftness x1) (110, 96)
+FLAG 9391: Treasure (Victory Cry x1) (110, 110)
+FLAG 9392: Treasure (Money x25600) (75, 35)
+FLAG 9393: Treasure (Lockbox Key x1) (87, 75)
+FLAG 9394: Treasure (Supreme Snake Oil x1) (91, 75)
+FLAG 9395: Treasure (Blue Moonstone x2) (111, 75)
+FLAG 9396: Treasure (Determination Monocrystal x2) (115, 75)
+FLAG 9397: Treasure (Amrita Flask x2) (101, 53)
+FLAG 9398: Treasure (Determination Monocrystal x2) (109, 41)
+FLAG 9399: Treasure (True Sword of the Forest x1) (93, 57)
+
+> Heart of Chaos 1F Event Flags
+
+FLAG 10010: First visit cutscene (set to 1 after 155)
 
 ===== PGD FILE =====
 
