@@ -119,7 +119,8 @@ Materials:
 - 014 Moonstone x999
   - Farm: Golden Seed
 - 019 Cold Sapphire x4
-  - Oblivion 1F Chest x4
+  - Oblivion 1F Chest x2
+  - Oblivion 1F Chest x2
 - 023 Nature's Green Beryl x999
   - Farm: Sea of Trees Kedama
 - 033 Old Coin Purse x999

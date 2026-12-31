@@ -115,7 +115,8 @@ Materials:
   - Oblivion 1F Chest
   - Oblivion 1F Chest
 - 019 Cold Sapphire x4
-  - Oblivion 1F Chest x4
+  - Oblivion 1F Chest x2
+  - Oblivion 1F Chest x2
 - 023 Nature's Green Beryl x2
   - Oblivion 1F Chest x2
 - 033 Old Coin Purse x2
