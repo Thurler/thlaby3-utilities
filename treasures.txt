@@ -29,12 +29,12 @@
 [Locked-1] (
   Imitation Ootengu Masaie x1
   Steel Shield x1
-  Principal First Edition x1
+  Principia First Edition x1
   Inharmonious Gearset x1
   Counter Scarf x1
 ) (76, 38)
 (Ominous Gemstone x1) (57, 37)
-(Songstress' Apron x1) (57, 41)
+(Songstress's Apron x1) (57, 41)
 (Book of Guidance x1) (76, 46)
 (Aldebaran Memory Stone x1) (63, 56)
 (Lockbox Key x1) (33, 62)
@@ -71,7 +71,7 @@
 (Moonstone x1) (67, 73)
 (Songstress's Apron x1) (57, 74)
 (120 Sen) (86, 82)
-(Farie Walnut x1) (74, 83)
+(Faerie Walnut x1) (74, 83)
 (Moonstone x1) (65, 90)
 (Phantasmagoria Pouch x1) (89, 90)
 (Dream of Wisdom x1) (92, 93)
